@@ -1,6 +1,6 @@
 // Bump SW_VERSION on every deploy — changing these bytes is what tells the
 // browser a new service worker exists and forces installed PWAs to update.
-const SW_VERSION = '2026-11-20-1';
+const SW_VERSION = '2026-12-04-1';
 const CACHE_NAME = 'ahbc-inventory-' + SW_VERSION;
 
 // Precache is a convenience, not a requirement: the fetch handler is network-first
@@ -14,6 +14,17 @@ const ASSETS = [
   './tree-mark.png',
   './icon-192.png',
   './icon-512.png',
+  // Login kit — the sign-in screen is the first thing shown, often offline.
+  './assets/favicon.png',
+  './assets/tree.png',
+  './assets/ghost.png',
+  './assets/texture.jpg',
+  './assets/fonts/montserrat-600.woff2',
+  './assets/fonts/montserrat-700.woff2',
+  './assets/fonts/montserrat-800.woff2',
+  './assets/fonts/opensans-400.woff2',
+  './assets/fonts/opensans-600.woff2',
+  './assets/fonts/opensans-700.woff2',
   'https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap',
   'https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js',
   'https://unpkg.com/@zxing/library@0.19.1/umd/index.min.js'

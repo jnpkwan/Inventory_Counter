@@ -13,7 +13,7 @@
 <title>Inventory Count · Acacia</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" href="icon-192.png">
-<link rel="icon" href="logo.png">
+<link rel="icon" href="assets/favicon.png">
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
 <script src="https://unpkg.com/@zxing/library@0.19.1/umd/index.min.js"></script>
@@ -183,22 +183,107 @@
   .inv-del-btn { background: var(--danger-light); border: none; color: var(--danger); cursor: pointer; width: 30px; height: 30px; border-radius: 8px; font-size: 13px; font-weight: 700; line-height: 1; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
 
   /* AUTH GATE */
-  .auth-gate { position: fixed; inset: 0; background: var(--gradient-dark); z-index: 1000; display: flex; flex-direction: column; align-items: center; justify-content: center; padding: 32px 24px; transition: opacity 0.3s ease; overflow: hidden; }
-  .auth-gate::before { content: ''; position: absolute; top: 50%; left: 50%; transform: translate(-50%, -58%); width: 520px; height: 520px; max-width: 130vw; background-image: var(--tree); background-size: contain; background-repeat: no-repeat; background-position: center; filter: brightness(0) invert(1); opacity: 0.05; pointer-events: none; }
-  .auth-gate.hidden { display: none; }
-  .auth-title { font-family: 'Montserrat', sans-serif; font-size: 26px; font-weight: 800; letter-spacing: -0.02em; color: #fff; margin-bottom: 6px; text-align: center; line-height: 1.15; position: relative; }
-  .auth-sub { font-size: 13px; color: rgba(255,255,255,0.6); margin-bottom: 36px; text-align: center; position: relative; }
-  .auth-card { background: rgba(255,255,255,0.07); border: 1px solid rgba(255,255,255,0.12); border-radius: 20px; padding: 28px 24px; width: 100%; max-width: 360px; position: relative; backdrop-filter: blur(8px); }
-  .auth-label { font-family: 'Montserrat', sans-serif; font-size: 11px; font-weight: 700; color: rgba(255,255,255,0.55); text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 8px; display: block; }
-  .auth-input { width: 100%; background: rgba(255,255,255,0.1); border: 1.5px solid rgba(255,255,255,0.2); border-radius: 12px; color: #fff; font-family: 'Montserrat', sans-serif; font-size: 22px; font-weight: 700; padding: 14px 16px; outline: none; letter-spacing: 3px; text-transform: uppercase; transition: border-color 0.15s, background 0.15s; text-align: center; -webkit-appearance: none; box-sizing: border-box; }
-  .auth-input::placeholder { color: rgba(255,255,255,0.25); font-size: 14px; letter-spacing: 0; font-weight: 500; }
-  .auth-input:focus { border-color: var(--accent); background: rgba(255,255,255,0.15); }
-  .auth-input.shake { animation: authShake 0.4s ease; }
-  @keyframes authShake { 0%,100%{transform:translateX(0)} 20%{transform:translateX(-8px)} 40%{transform:translateX(8px)} 60%{transform:translateX(-5px)} 80%{transform:translateX(5px)} }
-  .auth-btn { width: 100%; margin-top: 16px; padding: 15px; background: var(--gradient); color: #fff; border: none; border-radius: 12px; font-family: 'Montserrat', sans-serif; font-size: 16px; font-weight: 800; cursor: pointer; transition: transform 0.1s, box-shadow 0.15s; box-shadow: 0 8px 22px rgba(27,77,160,0.4); letter-spacing: 0.01em; }
-  .auth-btn:active { transform: scale(0.97); }
-  .auth-error { margin-top: 12px; text-align: center; font-size: 13px; font-weight: 600; color: #F09A8E; min-height: 20px; position: relative; }
-  .auth-footer { margin-top: 32px; font-family: 'Montserrat', sans-serif; font-size: 10px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: rgba(255,255,255,0.3); text-align: center; position: relative; }
+  /* ===== LOGIN — Acacia hub login kit (LOGIN_SCREEN.md) =====
+     Values are the kit's, unchanged. Everything is scoped to #login so the
+     kit's global rules (body, .field, .hidden, button/input) can't leak into
+     the app. .auth-gate is only the overlay that sits over the app. */
+  @font-face{font-family:Montserrat;font-weight:600;font-display:swap;src:url(assets/fonts/montserrat-600.woff2) format('woff2')}
+  @font-face{font-family:Montserrat;font-weight:700;font-display:swap;src:url(assets/fonts/montserrat-700.woff2) format('woff2')}
+  @font-face{font-family:Montserrat;font-weight:800;font-display:swap;src:url(assets/fonts/montserrat-800.woff2) format('woff2')}
+  @font-face{font-family:'Open Sans';font-weight:400;font-display:swap;src:url(assets/fonts/opensans-400.woff2) format('woff2')}
+  @font-face{font-family:'Open Sans';font-weight:600;font-display:swap;src:url(assets/fonts/opensans-600.woff2) format('woff2')}
+  @font-face{font-family:'Open Sans';font-weight:700;font-display:swap;src:url(assets/fonts/opensans-700.woff2) format('woff2')}
+
+  .auth-gate{position:fixed;inset:0;z-index:1000;overflow-y:auto;-webkit-overflow-scrolling:touch;background:#10213B}
+  .auth-gate.hidden{display:none}
+
+  #login{
+    --ink:#10213B;--white:#FFFFFF;--green:#22A749;--blue:#1B4DA0;
+    --b100:#D6DFEE;--b300:#A8BBDB;--g300:#ABDEBA;
+    --ease:cubic-bezier(.4,0,.2,1);
+    --mont:Montserrat,Arial,sans-serif;--os:'Open Sans',Arial,sans-serif;
+    font:400 16px/1.6 var(--os);-webkit-font-smoothing:antialiased;
+  }
+  #login,#login *{box-sizing:border-box}
+  #login button,#login input{font:inherit;color:inherit}
+  #login .hidden{display:none!important}
+  #login .company{font:700 11px/1.3 var(--mont);letter-spacing:.18em;text-transform:uppercase}
+
+  /* Page */
+  #login{min-height:100vh;min-height:100dvh;display:flex;flex-direction:column;background:var(--ink) url(assets/texture.jpg) center/cover;position:relative;overflow:hidden}
+  #login .ghost{position:absolute;right:-12%;bottom:-6%;width:min(980px,120vw);pointer-events:none}
+  #login .wrap{flex:1;position:relative;z-index:1;display:flex;flex-direction:column;justify-content:space-between;padding:calc(32px + env(safe-area-inset-top)) 24px 0;max-width:1120px;width:100%;margin:0 auto}
+  #login .brand{display:flex;flex-direction:column;align-items:center;gap:16px;color:var(--white)}
+  #login .brand img{width:96px}
+  #login .panel{display:grid;grid-template-columns:1fr;gap:48px;align-items:center;padding:64px 0}
+  #login .lg-name{margin:0;font:800 clamp(64px,9vw,124px)/.92 var(--mont);letter-spacing:-.035em;color:#fff;white-space:normal}
+  #login .lead{color:var(--b100);max-width:24ch;margin:18px 0 0;font-size:clamp(19px,1.9vw,24px);line-height:1.4}
+
+  /* Sign-in card: frosted blue glass over the tree */
+  #login form{position:relative;overflow:hidden;max-width:460px;width:100%;padding:40px 40px 32px;border-radius:30px;color:#fff;
+    background:linear-gradient(165deg,rgba(124,142,184,.30),rgba(70,88,136,.20) 50%,rgba(40,56,100,.28));border:1px solid rgba(255,255,255,.18);
+    -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%);
+    box-shadow:0 40px 80px -30px rgba(4,10,30,.7),inset 0 1px 0 rgba(255,255,255,.12)}
+  @supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){#login form{background:rgba(38,56,98,.94)}}
+  #login .form>*+*{margin-top:16px}
+  #login .field{display:block}
+  /* The app styles every label, .field and .btn globally. Undo just the parts
+     that reach into the kit's markup, so it renders as the kit specifies. */
+  #login .field{margin-bottom:0;color:inherit;font:inherit;letter-spacing:normal}
+  #login form .btn{gap:0;padding:0 16px}
+  #login .field>span{display:block;font:700 13px/1.3 var(--mont);letter-spacing:.2em;text-transform:uppercase;color:#B4C3DD;margin-bottom:8px}
+  #login form input{width:100%;min-height:62px;padding:12px 16px;border-radius:16px;border:1.5px solid rgba(255,255,255,.2);background:rgba(255,255,255,.11);color:#fff;font-size:18px;text-align:center;outline:0;transition:border-color .2s,box-shadow .25s,background .2s}
+  #login form input::placeholder{color:rgba(206,216,236,.62)}
+  #login form input:hover{background:rgba(255,255,255,.13)}
+  #login form input:focus{border-color:#5BC06A;background:rgba(255,255,255,.14);box-shadow:0 0 0 4px rgba(91,192,106,.22)}
+  #login form input:-webkit-autofill{-webkit-text-fill-color:#fff;-webkit-box-shadow:0 0 0 60px #34466e inset;caret-color:#fff}
+  #login #authCodeInput{text-transform:uppercase}
+
+  /* Sign in button: green-to-blue gradient, lift, sheen and arrow on hover */
+  #login form .btn{position:relative;overflow:hidden;display:flex;align-items:center;justify-content:center;width:100%;min-height:64px;margin-top:14px;border:0;border-radius:16px;cursor:pointer;
+    background:linear-gradient(100deg,#4FA65B 0%,#3D8A6A 45%,#2C57A6 100%);color:#fff;font:800 18px var(--mont);letter-spacing:.01em;
+    box-shadow:0 18px 36px -18px rgba(44,87,166,.9);transition:transform .25s var(--ease),box-shadow .25s var(--ease),filter .25s}
+  #login form .btn .arw{display:inline-block;margin-left:10px;font:700 21px/1 var(--mont);transition:transform .3s var(--ease)}
+  #login form .btn:hover{transform:translateY(-2px);filter:brightness(1.08);box-shadow:0 24px 44px -18px rgba(44,87,166,1)}
+  #login form .btn:hover .arw{transform:translateX(6px)}
+  #login form .btn:active{transform:scale(.98)}
+  #login form .btn::after{content:"";position:absolute;inset:0;background:linear-gradient(110deg,transparent 30%,rgba(255,255,255,.28) 50%,transparent 70%);transform:translateX(-120%);transition:transform .8s var(--ease)}
+  #login form .btn:hover::after{transform:translateX(120%)}
+  #login form .btn[disabled]{opacity:.6;pointer-events:none}
+  #login form .btn:focus-visible,#forgotBtn:focus-visible{outline:3px solid var(--g300);outline-offset:3px}
+
+  /* Forgot pill and message box. The box hides itself when empty; .note is the
+     calm variant for help text, so a reminder never looks like an error. */
+  #login .forgot{margin:16px 0 0}
+  #forgotBtn{display:inline-flex;align-items:center;min-height:38px;padding:0 16px;border-radius:999px;cursor:pointer;background:rgba(255,255,255,.08);color:#DCE6F7;border:1px solid rgba(255,255,255,.14);font:700 14px/1 var(--mont);transition:background .2s var(--ease),color .2s var(--ease)}
+  #forgotBtn:hover{background:rgba(255,255,255,.16);color:#fff}
+  #login form .err{border-radius:12px;padding:12px 16px;font-size:14px;background:rgba(192,57,43,.22);color:#FFD9D4;border:1px solid rgba(255,140,128,.35)}
+  #login form .err:empty{display:none}
+  #login form .err.note{background:rgba(255,255,255,.08);color:var(--b100);border-color:rgba(255,255,255,.16)}
+
+  /* Footer bar */
+  #login .base{position:relative;z-index:1;background:var(--ink);color:var(--b300);padding:16px 24px calc(16px + env(safe-area-inset-bottom));display:flex;flex-wrap:wrap;gap:6px 24px;justify-content:space-between;align-items:baseline}
+  #login .base .tag{font:800 14px var(--mont);color:var(--white)}
+
+  /* Two columns from 860px */
+  @media(min-width:860px){#login .panel{grid-template-columns:minmax(0,1fr) minmax(340px,460px);padding:96px 0}#login .wrap{padding:calc(48px + env(safe-area-inset-top)) 64px 0}}
+
+  /* Motion: in on load, out on sign-in. Off when reduced motion is on. */
+  @keyframes up{from{opacity:0;transform:translateY(16px)}to{opacity:1;transform:none}}
+  @keyframes pop{from{opacity:0;transform:translateY(14px) scale(.97)}}
+  @keyframes rise{from{opacity:0;transform:translateY(48px) scale(.94)}}
+  @keyframes lift{to{opacity:0;transform:translateY(-32px)}}
+  @keyframes bloom{to{opacity:0;transform:translateY(-60px) scale(1.3)}}
+  @keyframes authShake{0%,100%{transform:translateX(0)}20%{transform:translateX(-8px)}40%{transform:translateX(8px)}60%{transform:translateX(-5px)}80%{transform:translateX(5px)}}
+  @media(prefers-reduced-motion:no-preference){
+    #login .panel>div:first-child>*{animation:up .7s var(--ease) both}
+    #login .panel>div:first-child>*:nth-child(2){animation-delay:.08s}
+    #login form{animation:pop .7s .22s var(--ease) both}
+    #login .ghost{animation:rise 1.6s var(--ease) both}
+    #login.exit .panel>div:first-child,#login.exit form{animation:lift .42s var(--ease) forwards}
+    #login.exit .ghost{animation:bloom .7s var(--ease) forwards}
+    #login form input.shake{animation:authShake .4s ease}
+  }
 
   /* STICKY ADD PANEL — count page only */
   #pageCount .add-panel {
@@ -459,25 +544,28 @@
 </head>
 <body>
 
-<!-- AUTH GATE -->
+<!-- AUTH GATE — Acacia hub login kit. .auth-gate is the overlay; #login is the kit's page. -->
 <div class="auth-gate" id="authGate">
-  <img src="logo.png" alt="AcaciaHBC Home Builders" style="width:180px;height:auto;margin-bottom:22px;object-fit:contain;position:relative;filter:drop-shadow(0 8px 24px rgba(0,0,0,0.3));" />
-  <div class="auth-title">Inventory System</div>
-  <div class="auth-sub">Enter your name and access code to continue</div>
-  <div class="auth-card">
-    <label class="auth-label" for="authNameInput">Full Name</label>
-    <input type="text" class="auth-input" id="authNameInput"
-      placeholder="Your full name" maxlength="60"
-      autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false"
-      style="font-size:16px;letter-spacing:0.5px;margin-bottom:14px;" />
-    <label class="auth-label" for="authCodeInput">Access Code</label>
-    <input type="text" class="auth-input" id="authCodeInput"
-      placeholder="AHBC-XXXX" maxlength="9"
-      autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false" />
-    <button class="auth-btn" id="authBtn" onclick="submitCode()" disabled>Loading...</button>
-    <div class="auth-error" id="authError"></div>
+<section id="login">
+  <img class="ghost" alt="" src="assets/ghost.png">
+  <div class="wrap">
+    <div class="brand"><img alt="Acacia Home Builders" src="assets/tree.png"><span class="company">Acacia Home Builders Corporation</span></div>
+    <div class="panel">
+      <div>
+        <h1 class="lg-name">Inventory Count</h1>
+        <p class="lead">Your shelf counts and deliveries, in one place.</p>
+      </div>
+      <form id="loginForm" class="form" autocomplete="off" novalidate>
+        <label class="field"><span>Full name</span><input id="authNameInput" name="name" placeholder="your full name" maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false"></label>
+        <label class="field"><span>Access code</span><input id="authCodeInput" name="code" placeholder="AHBC-XXXX" maxlength="9" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false"></label>
+        <div id="authError" class="err" role="alert"></div>
+        <button class="btn block auth-btn" id="authBtn" type="submit" disabled>Loading…</button>
+        <p class="forgot"><button type="button" id="forgotBtn">Forgot your code?</button></p>
+      </form>
+    </div>
   </div>
-  <div class="auth-footer">AcaciaHBC · Authorised Personnel Only</div>
+  <div class="base"><span class="company">Acacia Home Builders Corporation</span><span class="tag">Bold. Rooted. Trusted.</span></div>
+</section>
 </div>
 
 <!-- HEADER -->
@@ -962,8 +1050,8 @@ function loadAuth() {
       AUTH_USERS = data.users || [];
       console.log('[AUTH] Loaded', AUTH_USERS.length, 'users');
       // Enable the login button once auth is loaded
-      const btn = document.querySelector('.auth-btn');
-      if (btn) { btn.disabled = false; btn.textContent = 'Enter →'; }
+      const btn = document.getElementById('authBtn');
+      if (btn) { btn.disabled = false; btn.innerHTML = 'Sign in<span class="arw" aria-hidden="true">→</span>'; }
     })
     .catch(err => {
       console.warn('[AUTH] Failed to load auth.json:', err);
@@ -971,7 +1059,7 @@ function loadAuth() {
       // Show error on the auth gate
       const errEl = document.getElementById('authError');
       if (errEl) errEl.textContent = 'Could not load user list. Check your internet connection and reload the app.';
-      const btn = document.querySelector('.auth-btn');
+      const btn = document.getElementById('authBtn');
       if (btn) { btn.disabled = true; btn.textContent = 'Loading failed — reload app'; }
     });
 }
@@ -982,6 +1070,7 @@ function submitCode() {
   const errorEl = document.getElementById('authError');
   const codeEl = document.getElementById('authCodeInput');
   const nameEl = document.getElementById('authNameInput');
+  errorEl.classList.remove('note');
 
   if (!rawName) { errorEl.textContent = 'Please enter your full name.'; nameEl.focus(); return; }
   if (!rawCode) { errorEl.textContent = 'Please enter your access code.'; codeEl.focus(); return; }
@@ -990,7 +1079,7 @@ function submitCode() {
   if (rawCode === MASTER_CODE) {
     currentUser = MASTER_USER;
     _saveSession(MASTER_CODE);
-    _dismissAuthGate();
+    _enterApp();
     return;
   }
 
@@ -1025,7 +1114,34 @@ function submitCode() {
   // Both match
   currentUser = userByCode;
   _saveSession(userByCode.code);
-  _dismissAuthGate();
+  _enterApp();
+}
+
+// Kit exit motion on a typed sign-in: everything lifts away, then the app.
+// A same-day stored session skips this and opens instantly.
+function _enterApp() {
+  const login = document.getElementById('login');
+  const btn = document.getElementById('authBtn');
+  document.getElementById('authError').textContent = '';
+  const done = () => { _dismissAuthGate(); if (login) login.classList.remove('exit'); if (btn) btn.disabled = false; };
+  if (!login || matchMedia('(prefers-reduced-motion: reduce)').matches) { done(); return; }
+  if (btn) btn.disabled = true;
+  login.classList.add('exit');
+  setTimeout(done, 430);
+}
+
+// Kit: the wordmark is as big as the design allows and shrinks only when its
+// longest word would not fit the column. Re-run whenever the gate is shown.
+function fitLoginName() {
+  const h = document.querySelector('#login .lg-name'); if (!h) return;
+  h.style.fontSize = '';
+  const room = h.parentElement.clientWidth; if (!room) return;   // gate hidden
+  const max = parseFloat(getComputedStyle(h).fontSize), probe = document.createElement('span');
+  probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;font:inherit;letter-spacing:inherit';
+  h.appendChild(probe);
+  const widest = Math.max(...h.firstChild.textContent.trim().split(/\s+/).map(w => { probe.textContent = w; return probe.getBoundingClientRect().width; }));
+  probe.remove();
+  if (widest > room) h.style.fontSize = Math.floor(max * room / widest * 0.98) + 'px';
 }
 
 function _saveSession(code) {
@@ -1077,11 +1193,15 @@ function _dismissAuthGate() {
 function logout() {
   // Show the auth gate again — session is preserved so same-day re-login is instant
   document.getElementById('authGate').classList.remove('hidden');
+  const login = document.getElementById('login');
+  if (login) login.classList.remove('exit');
+  fitLoginName();
   // Pre-fill name if we know the user — so they just need to re-enter code
   const nameEl = document.getElementById('authNameInput');
   if (nameEl && currentUser && currentUser.name) nameEl.value = currentUser.name;
   document.getElementById('authCodeInput').value = '';
-  document.getElementById('authError').textContent = '';
+  const errEl = document.getElementById('authError');
+  errEl.textContent = ''; errEl.classList.remove('note');
   setTimeout(() => { document.getElementById('authCodeInput').focus(); }, 100);
 }
 function onStoreChanged(select) {
@@ -1108,10 +1228,23 @@ function onStoreChanged(select) {
   renderHub();
 }
 document.addEventListener("DOMContentLoaded", () => {
+  const form = document.getElementById("loginForm");
   const nameInp = document.getElementById("authNameInput");
   const codeInp = document.getElementById("authCodeInput");
-  if (nameInp) nameInp.addEventListener("keydown", e => { if (e.key === "Enter") codeInp && codeInp.focus(); });
-  if (codeInp) codeInp.addEventListener("keydown", e => { if (e.key === "Enter") submitCode(); });
+  // The form owns submit (button tap or Enter in the code field).
+  if (form) form.addEventListener("submit", e => { e.preventDefault(); submitCode(); });
+  // Enter in the name field moves on to the code instead of submitting half a login.
+  if (nameInp) nameInp.addEventListener("keydown", e => { if (e.key === "Enter") { e.preventDefault(); codeInp && codeInp.focus(); } });
+  // No self-service reset here: codes are issued by the Sales Coordinator.
+  const forgot = document.getElementById("forgotBtn");
+  if (forgot) forgot.addEventListener("click", () => {
+    const err = document.getElementById("authError");
+    err.classList.add("note");
+    err.textContent = "Ask your Sales Coordinator for your access code.";
+  });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLoginName);
+  addEventListener("resize", fitLoginName);
+  fitLoginName();
 });
 // Load products from JSON
 function loadProducts() {
