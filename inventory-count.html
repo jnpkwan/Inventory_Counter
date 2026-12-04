@@ -7,7 +7,7 @@
 <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
 <meta name="apple-mobile-web-app-title" content="Inventory Count">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="theme-color" content="#1B4DA0">
+<meta name="theme-color" content="#10213B">
 <meta name="application-name" content="Inventory Count">
 <meta name="description" content="Acacia inventory count and incoming order check">
 <title>Inventory Count · Acacia</title>
@@ -55,6 +55,10 @@
      up (<html class="login-on">, toggled in JS). */
   html, body { background: var(--bg); }
   html.login-on, html.login-on body { background: #10213B !important; }
+  /* Safari tints its top and bottom bars from bars pinned to the page edges.
+     While sign-in is up, the app's own white header and tab bar sit pinned
+     underneath it; take them out so nothing but navy can be picked. */
+  html.login-on .header, html.login-on .nav-tabs { display: none !important; }
   @media print { html, body { background: #fff !important; } }
 
   /* HEADER */
@@ -1189,8 +1193,14 @@ function _checkStoredSession() {
   } catch(e) { return false; }
 }
 
-// Page behind the app matches whatever full-screen view is on top.
-function _setLoginOn(on) { document.documentElement.classList.toggle('login-on', on); }
+// Page behind the app matches whatever full-screen view is on top, and so
+// does the browser's top bar (theme-color): navy on sign-in, white to match
+// the app's header once it opens.
+function _setLoginOn(on) {
+  document.documentElement.classList.toggle('login-on', on);
+  const tc = document.querySelector('meta[name="theme-color"]');
+  if (tc) tc.setAttribute('content', on ? '#10213B' : '#FFFFFF');
+}
 
 function _dismissAuthGate() {
   document.getElementById('authGate').classList.add('hidden');
