@@ -555,7 +555,7 @@
         <h1 class="lg-name">Inventory Count</h1>
         <p class="lead">Your shelf counts and deliveries, in one place.</p>
       </div>
-      <form id="loginForm" class="form" autocomplete="off" novalidate>
+      <form id="loginForm" class="form" autocomplete="off" novalidate onsubmit="event.preventDefault()">
         <label class="field"><span>Full name</span><input id="authNameInput" name="name" placeholder="your full name" maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false"></label>
         <label class="field"><span>Access code</span><input id="authCodeInput" name="code" placeholder="AHBC-XXXX" maxlength="9" autocomplete="off" autocorrect="off" autocapitalize="characters" spellcheck="false"></label>
         <div id="authError" class="err" role="alert"></div>
@@ -1101,7 +1101,7 @@ function submitCode() {
   }
 
   // Now verify name matches — case-insensitive, trimmed
-  const nameMatch = userByCode.name.trim().toLowerCase() === rawName.toLowerCase();
+  const nameMatch = _normName(userByCode.name) === _normName(rawName);
   if (!nameMatch) {
     errorEl.textContent = 'Name does not match this access code. Please check and try again.';
     nameEl.value = '';
@@ -1144,9 +1144,21 @@ function fitLoginName() {
   if (widest > room) h.style.fontSize = Math.floor(max * room / widest * 0.98) + 'px';
 }
 
+// Calendar day in Manila (UTC+8, no daylight saving). The UTC date used before
+// rolled over at 8:00 AM local, signing everyone out mid-morning.
+function _manilaDate() { return new Date(Date.now() + 8 * 3600e3).toISOString().slice(0, 10); }
+
+// Names are matched forgivingly: ñ = n, periods/commas and extra spaces ignored,
+// capitals ignored. "Elizer Anover III" and "Rodrigo Baja Jr" both get in.
+// The access code still has to be exact.
+function _normName(s) {
+  return String(s || '').normalize('NFD').replace(/[\u0300-\u036f]/g, '')
+    .replace(/[.,]/g, '').replace(/\s+/g, ' ').trim().toLowerCase();
+}
+
 function _saveSession(code) {
   try {
-    const today = new Date().toISOString().slice(0, 10); // YYYY-MM-DD
+    const today = _manilaDate(); // YYYY-MM-DD, Manila
     localStorage.setItem('sc_session', JSON.stringify({ code, date: today }));
   } catch(e) {}
 }
@@ -1156,8 +1168,8 @@ function _checkStoredSession() {
     const raw = localStorage.getItem('sc_session');
     if (!raw) return false;
     const session = JSON.parse(raw);
-    const today = new Date().toISOString().slice(0, 10);
-    // Expire if it's a new calendar day
+    const today = _manilaDate();
+    // Expire if it's a new calendar day (Manila)
     if (session.date !== today) {
       localStorage.removeItem('sc_session');
       return false;
