@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" class="login-on">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover">
@@ -49,6 +49,13 @@
   }
   * { box-sizing: border-box; margin: 0; padding: 0; -webkit-tap-highlight-color: transparent; }
   body { font-family: 'Open Sans', sans-serif; background: var(--bg); color: var(--text); min-height: 100vh; overflow-x: hidden; -webkit-font-smoothing: antialiased; -webkit-overflow-scrolling: touch; }
+  /* No white strip on phones. What shows under Safari's floating toolbar and
+     past the bottom when you scroll is the page behind the app, so html and
+     body carry the app's colour, and Acacia navy while the sign-in screen is
+     up (<html class="login-on">, toggled in JS). */
+  html, body { background: var(--bg); }
+  html.login-on, html.login-on body { background: #10213B !important; }
+  @media print { html, body { background: #fff !important; } }
 
   /* HEADER */
   .header { background: var(--white); border-bottom: 1px solid var(--border); padding: 0 18px; padding-top: env(safe-area-inset-top); height: calc(60px + env(safe-area-inset-top)); display: flex; align-items: flex-end; padding-bottom: 0; justify-content: space-between; position: sticky; top: 0; z-index: 100; box-shadow: var(--shadow-sm); }
@@ -1182,8 +1189,12 @@ function _checkStoredSession() {
   } catch(e) { return false; }
 }
 
+// Page behind the app matches whatever full-screen view is on top.
+function _setLoginOn(on) { document.documentElement.classList.toggle('login-on', on); }
+
 function _dismissAuthGate() {
   document.getElementById('authGate').classList.add('hidden');
+  _setLoginOn(false);
   if (currentUser) {
     // Always set name and store from credential
     settings.name = currentUser.name || settings.name;
@@ -1205,6 +1216,7 @@ function _dismissAuthGate() {
 function logout() {
   // Show the auth gate again — session is preserved so same-day re-login is instant
   document.getElementById('authGate').classList.remove('hidden');
+  _setLoginOn(true);
   const login = document.getElementById('login');
   if (login) login.classList.remove('exit');
   fitLoginName();
