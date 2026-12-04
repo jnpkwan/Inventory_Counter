@@ -1,6 +1,6 @@
 // Bump SW_VERSION on every deploy — changing these bytes is what tells the
 // browser a new service worker exists and forces installed PWAs to update.
-const SW_VERSION = '2026-12-04-2';
+const SW_VERSION = '2026-12-04-3';
 const CACHE_NAME = 'ahbc-inventory-' + SW_VERSION;
 
 // Precache is a convenience, not a requirement: the fetch handler is network-first
@@ -9,6 +9,11 @@ const ASSETS = [
   './inventory-count.html',
   './instruction-manual.html',
   './deliveries.json',
+  // Sign-in needs these. Without them in the new cache, the first offline open
+  // after an update could not load the user list and nobody could log in.
+  './auth.json',
+  './products.json',
+  './locations.json',
   './manifest.json',
   './logo.png',
   './tree-mark.png',
@@ -36,7 +41,9 @@ self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(cache =>
       Promise.allSettled(
-        ASSETS.map(url => cache.add(url).catch(() => null))
+        // cache:'reload' skips the browser's HTTP cache, so a fresh deploy
+        // precaches the files just published, not a copy from minutes ago.
+        ASSETS.map(url => cache.add(new Request(url, { cache: 'reload' })).catch(() => null))
       )
     )
   );
@@ -46,22 +53,43 @@ self.addEventListener('install', event => {
 // Filtering on CACHE_NAME is load-bearing — without it the fresh precache is
 // deleted milliseconds after it is written, and only files the page happens to
 // request end up cached (the instruction manual never would).
+// Before an old cache goes, anything the new one lacks is carried over. If a
+// file failed to precache on a weak signal, the phone keeps its last good copy
+// rather than losing it, so an update can never leave someone unable to sign in.
 self.addEventListener('activate', event => {
-  event.waitUntil(
-    caches.keys().then(keys =>
-      Promise.all(keys.filter(k => k !== CACHE_NAME).map(k => caches.delete(k)))
-    ).then(() => self.clients.claim())
-  );
+  event.waitUntil((async () => {
+    const fresh = await caches.open(CACHE_NAME);
+    for (const key of await caches.keys()) {
+      if (key === CACHE_NAME) continue;
+      try {
+        const old = await caches.open(key);
+        for (const req of await old.keys()) {
+          if (req.url.includes('?ts=')) continue;      // one-off checks at export
+          if (await fresh.match(req)) continue;        // the new copy wins
+          const res = await old.match(req);
+          if (res) await fresh.put(req, res);
+        }
+      } catch (e) { /* carrying over is best-effort; never block activation */ }
+      await caches.delete(key);
+    }
+    await self.clients.claim();
+  })());
 });
 
-// Fetch: network first, fall back to cache only if offline
+// Fetch: network first, fall back to cache if offline or the server errors.
+// Only good responses are cached: a 404 or 500 must never overwrite the last
+// good copy of a file (the user list above all), or a server hiccup could lock
+// phones out the next time they are offline.
 self.addEventListener('fetch', event => {
   event.respondWith(
     fetch(event.request)
       .then(response => {
-        const clone = response.clone();
-        caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
-        return response;
+        if (response.ok || response.type === 'opaque') {
+          const clone = response.clone();
+          caches.open(CACHE_NAME).then(cache => cache.put(event.request, clone));
+          return response;
+        }
+        return caches.match(event.request).then(cached => cached || response);
       })
       .catch(() => caches.match(event.request))
   );
