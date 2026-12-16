@@ -1,6 +1,6 @@
 // Bump SW_VERSION on every deploy — changing these bytes is what tells the
 // browser a new service worker exists and forces installed PWAs to update.
-const SW_VERSION = '2026-12-16-1';
+const SW_VERSION = '2026-12-16-2';
 const CACHE_NAME = 'ahbc-inventory-' + SW_VERSION;
 
 // Precache is a convenience, not a requirement: the fetch handler is network-first
@@ -43,9 +43,11 @@ self.addEventListener('install', event => {
   event.waitUntil(
     caches.open(CACHE_NAME).then(cache =>
       Promise.allSettled(
-        // cache:'reload' skips the browser's HTTP cache, so a fresh deploy
-        // precaches the files just published, not a copy from minutes ago.
-        ASSETS.map(url => cache.add(new Request(url, { cache: 'reload' })).catch(() => null))
+        // Our own files skip the browser's HTTP cache (cache:'reload'), so a
+        // deploy precaches what was just published. The CDN libraries are
+        // pinned to a version and never change, so they come from the HTTP
+        // cache when they can instead of re-downloading ~1.5 MB per deploy.
+        ASSETS.map(url => cache.add(url.startsWith('http') ? url : new Request(url, { cache: 'reload' })).catch(() => null))
       )
     )
   );

@@ -14,9 +14,18 @@
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
 <link rel="icon" href="assets/favicon.png">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
-<script src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
-<script src="https://unpkg.com/@zxing/library@0.19.1/umd/index.min.js"></script>
+<!-- The sign-in screen is the first paint: fetch its fonts and background
+     ahead of everything else, so a slow connection shows it whole instead of
+     a half-drawn texture and a headline sized for the wrong font. -->
+<link rel="preload" href="assets/fonts/montserrat-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/montserrat-700.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/opensans-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/texture.jpg" as="image">
+<!-- Google Fonts adds the app's extra weights (500, 900, italic). Loaded without
+     blocking: the sign-in screen has its own local fonts and must not wait on it. -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Montserrat:wght@500;600;700;800;900&family=Open+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&display=swap" media="print" onload="this.media='all'">
+<script defer src="https://cdnjs.cloudflare.com/ajax/libs/exceljs/4.3.0/exceljs.min.js"></script>
+<script defer src="https://unpkg.com/@zxing/library@0.19.1/umd/index.min.js"></script>
 <style>
   :root {
     /* ACACIA BRAND SYSTEM v2.0 — light. Variable names preserved for JS compatibility. */
@@ -578,6 +587,30 @@
   <div class="base"><span class="company">Acacia Home Builders Corporation</span><span class="tag">Bold. Rooted. Trusted.</span></div>
 </section>
 </div>
+<script>
+// Runs here, right after the sign-in markup, not at the end of the page: on a
+// slow connection the screen is drawn seconds before the rest arrives.
+// Kit: the wordmark is as big as the design allows and shrinks only when its
+// longest word would not fit the column. Re-run whenever the gate is shown.
+function fitLoginName() {
+  const h = document.querySelector('#login .lg-name'); if (!h) return;
+  h.style.fontSize = '';
+  const room = h.parentElement.clientWidth; if (!room) return;   // gate hidden
+  const max = parseFloat(getComputedStyle(h).fontSize), probe = document.createElement('span');
+  probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;font:inherit;letter-spacing:inherit';
+  h.appendChild(probe);
+  const widest = Math.max(...h.firstChild.textContent.trim().split(/\s+/).map(w => { probe.textContent = w; return probe.getBoundingClientRect().width; }));
+  probe.remove();
+  if (widest > room) h.style.fontSize = Math.floor(max * room / widest * 0.98) + 'px';
+}
+fitLoginName();
+if (document.fonts) {
+  if (document.fonts.ready) document.fonts.ready.then(fitLoginName);
+  if (document.fonts.addEventListener) document.fonts.addEventListener("loadingdone", fitLoginName);
+}
+addEventListener("resize", fitLoginName);
+addEventListener("load", fitLoginName);
+</script>
 
 <!-- HEADER -->
 <div class="header">
@@ -1052,7 +1085,7 @@ function userStores() {
 }
 
 function loadAuth() {
-  return fetch('auth.json', { cache: 'no-store' })
+  return fetch('auth.json', { cache: 'no-store', priority: 'high' })
     .then(r => {
       if (!r.ok) throw new Error('HTTP ' + r.status);
       return r.json();
@@ -1141,19 +1174,6 @@ function _enterApp() {
   setTimeout(done, 430);
 }
 
-// Kit: the wordmark is as big as the design allows and shrinks only when its
-// longest word would not fit the column. Re-run whenever the gate is shown.
-function fitLoginName() {
-  const h = document.querySelector('#login .lg-name'); if (!h) return;
-  h.style.fontSize = '';
-  const room = h.parentElement.clientWidth; if (!room) return;   // gate hidden
-  const max = parseFloat(getComputedStyle(h).fontSize), probe = document.createElement('span');
-  probe.style.cssText = 'position:absolute;visibility:hidden;white-space:nowrap;font:inherit;letter-spacing:inherit';
-  h.appendChild(probe);
-  const widest = Math.max(...h.firstChild.textContent.trim().split(/\s+/).map(w => { probe.textContent = w; return probe.getBoundingClientRect().width; }));
-  probe.remove();
-  if (widest > room) h.style.fontSize = Math.floor(max * room / widest * 0.98) + 'px';
-}
 
 // Calendar day in Manila (UTC+8, no daylight saving). The UTC date used before
 // rolled over at 8:00 AM local, signing everyone out mid-morning.
@@ -1276,9 +1296,6 @@ document.addEventListener("DOMContentLoaded", () => {
     err.classList.add("note");
     err.textContent = "Ask your Sales Coordinator for your access code.";
   });
-  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLoginName);
-  addEventListener("resize", fitLoginName);
-  fitLoginName();
 });
 // Load products from JSON
 function loadProducts() {
@@ -1414,7 +1431,7 @@ function saveToStorage() { try { localStorage.setItem('sc_inventory', JSON.strin
 function loadFromStorage() { try { const inv = localStorage.getItem('sc_inventory'); const dmg = localStorage.getItem('sc_damages'); const set = localStorage.getItem('sc_settings'); if (inv) inventory = JSON.parse(inv); if (dmg) damages = JSON.parse(dmg); if (set) settings = { ...settings, ...JSON.parse(set) }; settings.period = getCurrentPeriod(); } catch(e) {} }
 
 function loadDeliveries() {
-  return fetch('deliveries.json', { cache: 'no-store' })
+  return fetch('deliveries.json', { cache: 'no-store', priority: 'low' })
     .then(r => { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
     .then(data => {
       DELIVERIES = Array.isArray(data.deliveries) ? data.deliveries : [];
