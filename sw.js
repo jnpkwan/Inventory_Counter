@@ -1,6 +1,6 @@
 // Bump SW_VERSION on every deploy — changing these bytes is what tells the
 // browser a new service worker exists and forces installed PWAs to update.
-const SW_VERSION = '2026-12-04-4';
+const SW_VERSION = '2026-12-16-1';
 const CACHE_NAME = 'ahbc-inventory-' + SW_VERSION;
 
 // Precache is a convenience, not a requirement: the fetch handler is network-first
@@ -17,8 +17,10 @@ const ASSETS = [
   './manifest.json',
   './logo.png',
   './tree-mark.png',
-  './icon-192.png?v=2',
-  './icon-512.png?v=2',
+  './apple-touch-icon.png?v=3',
+  './icon-192.png?v=3',
+  './icon-512.png?v=3',
+  './icon-512-maskable.png?v=3',
   // Login kit — the sign-in screen is the first thing shown, often offline.
   './assets/favicon.png',
   './assets/tree.png',
