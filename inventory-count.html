@@ -9,7 +9,7 @@
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="theme-color" content="#10213B">
 <meta name="application-name" content="Inventory Count">
-<meta name="description" content="Acacia inventory count and incoming order check">
+<meta name="description" content="Acacia inventory count">
 <title>Inventory Count · Acacia</title>
 <link rel="manifest" href="manifest.json">
 <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png?v=3">
@@ -129,12 +129,13 @@
 
   /* SESSION BANNER */
   .session-banner { background: var(--gradient); padding: 20px; display: grid; grid-template-columns: 1fr 1fr; gap: 4px 14px; position: sticky; top: var(--hdr-h); z-index: 99; overflow: hidden; transition: padding 0.18s cubic-bezier(0.4,0,0.2,1); }
-  /* Compact on scroll — matches the Order Check header. Store and period stay; they are what you check against while counting. */
+  /* Compact on scroll — matches the Order Check header. Store and batch stay; they are what you check against while counting. */
   .session-banner.compact { padding: 9px 20px; gap: 0 14px; }
   .session-banner.compact::before, .session-banner.compact::after { opacity: 0; }
   .session-banner.compact > div { padding: 0; }
-  .session-banner.compact > div:nth-child(1), .session-banner.compact > div:nth-child(4) { display: none; }
-  .session-banner.compact > div:nth-child(3) { order: -1; }
+  .session-banner.compact > .sb-hide, .session-banner.compact .sb-change { display: none; }
+  .session-banner.compact > .sb-store { order: -1; }
+  .session-banner.compact > .sb-list { grid-column: auto; }
   .session-banner.compact .sb-label { display: none; }
   .session-banner.compact .sb-value { font-size: 13px; }
   .session-banner::before { content: ''; position: absolute; left: -18px; bottom: -34px; width: 118px; height: 118px; background-image: var(--tree); background-size: contain; background-repeat: no-repeat; background-position: center; filter: brightness(0) invert(1); opacity: 0.08; pointer-events: none; }
@@ -142,7 +143,11 @@
   .sb-label { font-family: 'Montserrat', sans-serif; font-size: 9px; font-weight: 700; color: rgba(255,255,255,0.5); text-transform: uppercase; letter-spacing: 0.13em; margin-bottom: 4px; position: relative; }
   .sb-value { font-family: 'Montserrat', sans-serif; font-size: 14px; font-weight: 700; color: #fff; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; position: relative; }
   .sb-value.green { color: #6EE29A; }
-  .session-banner > div { position: relative; padding: 6px 0; }
+  .session-banner > div { position: relative; padding: 6px 0; min-width: 0; }
+  .session-banner > .sb-list { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+  .session-banner:not(.compact) > .sb-list .sb-value { font-size: 22px; font-weight: 800; letter-spacing: -0.02em; line-height: 1.15; }
+  .sb-list > div { min-width: 0; }
+  .sb-change { flex-shrink: 0; background: rgba(255,255,255,0.16); border: none; color: #fff; font-family: 'Montserrat', sans-serif; font-size: 11.5px; font-weight: 700; padding: 9px 14px; border-radius: 20px; cursor: pointer; }
 
   /* ADD PANEL */
   .add-panel { background: var(--white); border-radius: var(--radius); border: 1px solid var(--border); box-shadow: var(--shadow); padding: 18px; margin-bottom: 16px; position: relative; overflow: hidden; }
@@ -384,17 +389,10 @@
 
 
   /* ===== ORDER CHECK ===== */
-  .oc-banner { width:100%; text-align:left; background:var(--oc-amber-light); border:1.5px solid var(--oc-amber-border); border-radius:var(--radius); padding:15px 16px; margin-bottom:14px; display:flex; align-items:center; gap:13px; box-shadow:var(--shadow-sm); cursor:pointer; font-family:inherit; }
-  .oc-banner.quiet { background:var(--white); border-color:var(--border); cursor:default; }
-  .oc-banner.err { background:var(--danger-light); border-color:#EFC9C4; cursor:default; }
   .oc-ico { width:40px; height:40px; border-radius:11px; background:var(--oc-amber); display:flex; align-items:center; justify-content:center; flex-shrink:0; }
-  .oc-banner.quiet .oc-ico { background:var(--border2); }
-  .oc-banner.err .oc-ico { background:var(--danger); }
   .oc-ico svg { width:20px; height:20px; stroke:#fff; stroke-width:2.2; fill:none; }
   .oc-body { flex:1; min-width:0; }
   .oc-kicker { font-family:'Montserrat',sans-serif; font-size:9.5px; font-weight:800; letter-spacing:0.14em; text-transform:uppercase; color:var(--oc-amber); margin-bottom:3px; }
-  .oc-banner.quiet .oc-kicker { color:var(--text3); }
-  .oc-banner.err .oc-kicker { color:var(--danger); }
   .oc-head { font-family:'Montserrat',sans-serif; font-size:16px; font-weight:800; letter-spacing:-0.01em; color:var(--text); line-height:1.2; }
   .oc-sub { font-size:12px; color:var(--text2); margin-top:3px; }
   .oc-chev { stroke:var(--oc-amber); stroke-width:2.4; fill:none; width:17px; height:17px; flex-shrink:0; }
@@ -423,6 +421,11 @@
   .nav-tabs[data-mode="count"] .nav-tab:not([data-mode~="count"]) { display:none; }
   .nav-tabs[data-mode="order"] .nav-tab:not([data-mode~="order"]) { display:none; }
   body[data-mode="hub"] .page { padding-bottom:24px; }
+  .hub-pick .oc-pill { flex-shrink:0; }
+  .hub-pick .bt-bar { height:4px; border-radius:999px; background:var(--border); overflow:hidden; margin-top:10px; }
+  .hub-pick .bt-fill { display:block; height:100%; border-radius:999px; background:var(--accent-dark); }
+  .oc-pill.idle { background:var(--bg); color:var(--text2); border-color:var(--border2); }
+  .oc-old { background:var(--oc-amber-light); border:1px solid var(--oc-amber-border); border-radius:var(--radius-sm); padding:11px 14px; margin-bottom:14px; font-size:12.5px; line-height:1.5; color:var(--text); }
   .oc-asof { font-size:10.5px; color:var(--text3); margin:-8px 2px 14px; font-style:italic; }
 
   /* Pinned under the brand header; compacts on scroll. */
@@ -451,14 +454,6 @@
   .oc-pill { font-family:'Montserrat',sans-serif; font-size:9.5px; font-weight:800; letter-spacing:0.1em; text-transform:uppercase; background:var(--oc-amber-light); color:var(--oc-amber); padding:5px 10px; border-radius:20px; white-space:nowrap; border:1px solid var(--oc-amber-border); }
   .oc-pill.done { background:var(--accent-light); color:var(--accent-dark); border-color:#CDE9D6; }
   .oc-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:11px; padding-top:13px; border-top:1px solid var(--border); }
-  .oc-trans { display:inline-flex; align-items:center; gap:6px; margin-top:6px; font-family:'Montserrat',sans-serif; font-size:9.5px; font-weight:800; letter-spacing:0.07em; text-transform:uppercase; padding:4px 10px; border-radius:20px; border:1px solid; }
-  .oc-trans::before { content:''; width:6px; height:6px; border-radius:50%; background:currentColor; flex-shrink:0; }
-  /* Stage 1 — still being picked. Faintest. */
-  .oc-trans.t1 { background:var(--blue-light); color:var(--blue-dark); border-color:#CFDBEC; }
-  /* Stage 2 — packed, waiting on a truck. */
-  .oc-trans.t2 { background:#D6DFEE; color:var(--blue-dark); border-color:#B9C8E0; }
-  /* Stage 3 — on the road. Loudest, because this is the one worth acting on. */
-  .oc-trans.t3 { background:var(--blue); color:#fff; border-color:var(--blue); }
   .oc-g-l { font-family:'Montserrat',sans-serif; font-size:9px; font-weight:700; letter-spacing:0.12em; text-transform:uppercase; color:var(--text3); margin-bottom:4px; }
   .oc-g-v { font-family:'Montserrat',sans-serif; font-size:14.5px; font-weight:700; color:var(--text); }
   .oc-note { background:var(--blue-light); border-radius:var(--radius-sm); padding:13px 14px; font-size:12.5px; color:var(--text2); line-height:1.55; margin-bottom:14px; }
@@ -573,7 +568,7 @@
     <div class="panel">
       <div>
         <h1 class="lg-name">Inventory Count</h1>
-        <p class="lead">Your shelf counts and deliveries, in one place.</p>
+        <p class="lead">Your shelf counts, in one place.</p>
       </div>
       <form id="loginForm" class="form" autocomplete="off" novalidate onsubmit="event.preventDefault()">
         <label class="field"><span>Full name</span><input id="authNameInput" name="name" placeholder="your full name" maxlength="60" autocomplete="off" autocorrect="off" autocapitalize="words" spellcheck="false"></label>
@@ -648,13 +643,13 @@ addEventListener("load", fitLoginName);
       </div>
     </div>
 
-    <div class="hub-group">What are you doing today?</div>
+    <div class="hub-group" id="hubAsk">What are you doing today?</div>
     <div id="hubOrdersWrap"></div>
-    <button class="hub-pick green" onclick="enterCycleCount()">
+    <button class="hub-pick green" id="hubCount" onclick="enterCycleCount()">
       <div class="oc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg></div>
       <div class="oc-body">
         <div class="oc-kicker">Cycle count</div>
-        <div class="oc-head">Count stock on shelf</div>
+        <div class="oc-head" id="hubCountHead">Count stock on shelf</div>
         <div class="oc-sub" id="hubCountSub">—</div>
       </div>
       <svg class="oc-chev" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
@@ -676,22 +671,35 @@ addEventListener("load", fitLoginName);
   </div>
 </div>
 
+<!-- PAGE: BATCHES — pick which list to count -->
+<div class="page" id="pageBatches">
+  <div class="oc-head-hero">
+    <button class="oc-back" onclick="showPage('hub')"><svg viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg> Home</button>
+    <div class="oc-title">Choose a batch<span class="light" id="btSub">—</span></div>
+  </div>
+  <div class="section"><div id="btBody"></div></div>
+</div>
+
 <!-- PAGE 2: COUNT -->
 <div class="page" id="pageCount">
   <div class="session-banner">
-      <div>
+      <div class="sb-list">
+        <div><div class="sb-label">Counting</div><div class="sb-value" id="siList">—</div></div>
+        <button class="sb-change" onclick="showPage('batches')">Change</button>
+      </div>
+      <div class="sb-hide">
         <div class="sb-label">Merchandiser</div>
         <div class="sb-value" id="siName">— not set —</div>
       </div>
-      <div>
+      <div class="sb-hide">
         <div class="sb-label">Count Period</div>
         <div class="sb-value" id="siPeriod">—</div>
       </div>
-      <div>
+      <div class="sb-store">
         <div class="sb-label">Location</div>
         <div class="sb-value" id="siLocation">—</div>
       </div>
-      <div>
+      <div class="sb-hide">
         <div class="sb-label">Date & Time</div>
         <div class="sb-value" id="siDateTime">—</div>
       </div>
@@ -701,6 +709,7 @@ addEventListener("load", fitLoginName);
       <div class="add-panel-title">
         <div class="add-icon">+</div>
         Add Item
+        <span class="inv-badge" id="addList" style="margin-left:auto;">—</span>
       </div>
       <button class="scan-btn" onclick="openScanner('count')">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:18px;height:18px;stroke-width:2.2"><path d="M3 7V5a2 2 0 012-2h2M17 3h2a2 2 0 012 2v2M21 17v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12" stroke-width="2.5"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="15" x2="17" y2="15"/></svg>
@@ -757,19 +766,23 @@ addEventListener("load", fitLoginName);
 <!-- PAGE 3: DAMAGES -->
 <div class="page" id="pageDamages">
   <div class="session-banner">
-      <div>
+      <div class="sb-list">
+        <div><div class="sb-label">Counting</div><div class="sb-value" id="dmList">—</div></div>
+        <button class="sb-change" onclick="showPage('batches')">Change</button>
+      </div>
+      <div class="sb-hide">
         <div class="sb-label">Merchandiser</div>
         <div class="sb-value" id="dmName">— not set —</div>
       </div>
-      <div>
+      <div class="sb-hide">
         <div class="sb-label">Count Period</div>
         <div class="sb-value" id="dmPeriod">—</div>
       </div>
-      <div>
+      <div class="sb-store">
         <div class="sb-label">Location</div>
         <div class="sb-value" id="dmLocation">—</div>
       </div>
-      <div>
+      <div class="sb-hide">
         <div class="sb-label">Date & Time</div>
         <div class="sb-value" id="dmDateTime">—</div>
       </div>
@@ -779,6 +792,7 @@ addEventListener("load", fitLoginName);
       <div class="add-panel-title">
         <div class="add-icon">⚠️</div>
         Record Damaged Item
+        <span class="inv-badge" id="addDmgList" style="margin-left:auto;">—</span>
       </div>
       <button class="scan-btn" onclick="openScanner('damages')">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:18px;height:18px;stroke-width:2.2"><path d="M3 7V5a2 2 0 012-2h2M17 3h2a2 2 0 012 2v2M21 17v2a2 2 0 01-2 2h-2M7 21H5a2 2 0 01-2-2v-2"/><line x1="7" y1="12" x2="17" y2="12" stroke-width="2.5"/><line x1="7" y1="9" x2="17" y2="9"/><line x1="7" y1="15" x2="17" y2="15"/></svg>
@@ -858,6 +872,7 @@ addEventListener("load", fitLoginName);
 
     <div class="card">
       <div class="card-title">Session</div>
+      <div class="stat-row"><div class="stat-label">Batch</div><div class="stat-value" id="sumList">—</div></div>
       <div class="stat-row"><div class="stat-label">Merchandiser</div><div class="stat-value" id="sumName">—</div></div>
       <div class="stat-row"><div class="stat-label">Location</div><div class="stat-value" id="sumLocation">—</div></div>
       <div class="stat-row"><div class="stat-label">Count Period</div><div class="stat-value" id="sumPeriod">—</div></div>
@@ -1010,7 +1025,7 @@ addEventListener("load", fitLoginName);
     <div class="modal-handle"></div>
     <div style="font-size:34px;text-align:center;margin-bottom:8px;">⚠️</div>
     <div class="modal-title" style="text-align:center;">Clear All Data?</div>
-    <div class="modal-body" style="text-align:center;">This will permanently delete all counted items and cannot be undone.</div>
+    <div class="modal-body" style="text-align:center;">This deletes everything counted for <b id="clearListName">this batch</b>. Other batches are not affected. It cannot be undone.</div>
     <div class="btn-row">
       <button class="btn btn-secondary" onclick="closeModal('clearModal')">Cancel</button>
       <button class="btn" onclick="clearAll()" style="background:var(--danger);color:#fff;flex:1;">Clear All</button>
@@ -1023,11 +1038,23 @@ addEventListener("load", fitLoginName);
     <div class="modal-handle"></div>
     <div style="font-size:34px;text-align:center;margin-bottom:8px;">⚠️</div>
     <div class="modal-title" style="text-align:center;">Clear All Damages?</div>
-    <div class="modal-body" style="text-align:center;">This will permanently delete all damage records and cannot be undone.</div>
+    <div class="modal-body" style="text-align:center;">This deletes every damage record for <b id="clearDmgListName">this batch</b>. Other batches are not affected. It cannot be undone.</div>
     <div class="btn-row">
       <button class="btn btn-secondary" onclick="closeModal('clearDamagesModal')">Cancel</button>
       <button class="btn" onclick="clearAllDamages()" style="background:var(--danger);color:#fff;flex:1;">Clear All</button>
     </div>
+  </div>
+</div>
+
+<!-- ALREADY EXPORTED — asked when an exported batch is opened again -->
+<div class="modal-overlay" id="againModal">
+  <div class="modal">
+    <div class="modal-handle"></div>
+    <div class="modal-title" id="againTitle">—</div>
+    <div class="modal-body" id="againBody">—</div>
+    <button class="btn btn-green" id="againNew" style="margin-bottom:10px;">Start a new count</button>
+    <button class="btn btn-secondary" id="againOpen" style="margin-bottom:10px;">Open the exported count</button>
+    <button class="btn btn-secondary" onclick="closeModal('againModal')">Cancel</button>
   </div>
 </div>
 
@@ -1062,7 +1089,9 @@ addEventListener("load", fitLoginName);
 <script>
 
 // Data loaded from JSON files
-let PRODUCTS = [];
+let LISTS = [];             // every active count list, from batches.json
+let listsMeta = { ok: false, loaded: false };
+let PRODUCTS = [];          // products of the list being counted now
 let LOCATIONS = [];
 let AUTH_USERS = [];
 let currentUser = null;
@@ -1270,8 +1299,8 @@ function onStoreChanged(select) {
   const label = newVal || 'all stores';
   if (currentVal) {
     const msg = 'Change store to "' + label + '"?\n\n' +
-      '\u2022 Incoming Orders and Cycle Count will both switch to ' + label + '.\n' +
-      '\u2022 Your cycle count data will NOT be cleared \u2014 it stays as counted, under the new store.';
+      (SHOW_INCOMING_ORDERS ? 'Incoming Orders and Cycle Count will both switch to ' + label + '.\n\n' : '') +
+      'Your counts are kept. If you export one you started at ' + currentVal + ', it goes out as ' + label + '.';
     if (!confirm(msg)) { select.value = currentVal; return; }
   }
 
@@ -1297,37 +1326,22 @@ document.addEventListener("DOMContentLoaded", () => {
     err.textContent = "Ask your Sales Coordinator for your access code.";
   });
 });
-// Load products from JSON
-function loadProducts() {
-  return fetch('products.json', { cache: 'no-store' })
-    .then(response => response.json())
+// Every active list ships in one file, so a phone has all of them or none.
+// If it can't be read the app says so: it never shows a stand-in list.
+function loadLists() {
+  return fetch('batches.json', { cache: 'no-store' })
+    .then(r => { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
     .then(data => {
-      PRODUCTS = data.products || [];
+      LISTS = (Array.isArray(data.lists) ? data.lists : [])
+        .filter(l => l && l.id && l.name && Array.isArray(l.products) && l.products.length);
+      if (!LISTS.length) throw new Error('no lists in batches.json');
+      LISTS.forEach(l => { l.skus = new Set(l.products.map(p => p.sku)); });
+      listsMeta = { ok: true, loaded: true };
     })
-    .catch(error => {
-      console.log('Products data not loaded — loading demo data');
-      PRODUCTS = [
-        { id: 'P001', name: 'VANILLA CLASSIC SCOOP 1.5L', category: 'Classic Flavors', sku: '2080100000001' },
-        { id: 'P002', name: 'CHOCOLATE FUDGE SCOOP 1.5L', category: 'Classic Flavors', sku: '2080100000002' },
-        { id: 'P003', name: 'STRAWBERRY FRESH SCOOP 1.5L', category: 'Classic Flavors', sku: '2080100000003' },
-        { id: 'P004', name: 'COOKIES AND CREAM SCOOP 1.5L', category: 'Classic Flavors', sku: '2080100000004' },
-        { id: 'P005', name: 'BUTTER PECAN SCOOP 1.5L', category: 'Classic Flavors', sku: '2080100000005' },
-        { id: 'P006', name: 'MANGO SORBET 1.0L', category: 'Sorbet', sku: '2080100000006' },
-        { id: 'P007', name: 'LEMON SORBET 1.0L', category: 'Sorbet', sku: '2080100000007' },
-        { id: 'P008', name: 'RASPBERRY SORBET 1.0L', category: 'Sorbet', sku: '2080100000008' },
-        { id: 'P009', name: 'MATCHA GREEN TEA 1.5L', category: 'Premium Flavors', sku: '2080100000009' },
-        { id: 'P010', name: 'SALTED CARAMEL SWIRL 1.5L', category: 'Premium Flavors', sku: '2080100000010' },
-        { id: 'P011', name: 'DARK CHOCOLATE TRUFFLE 1.5L', category: 'Premium Flavors', sku: '2080100000011' },
-        { id: 'P012', name: 'UBE HALAYA 1.5L', category: 'Premium Flavors', sku: '2080100000012' },
-        { id: 'P013', name: 'ROCKY ROAD 1.5L', category: 'Premium Flavors', sku: '2080100000013' },
-        { id: 'P014', name: 'MINT CHOCOLATE CHIP 1.5L', category: 'Premium Flavors', sku: '2080100000014' },
-        { id: 'P015', name: 'NEAPOLITAN 1.5L', category: 'Classic Flavors', sku: '2080100000015' },
-        { id: 'P016', name: 'SINGLE CONE VANILLA', category: 'Cones and Bars', sku: '2080100000016' },
-        { id: 'P017', name: 'SINGLE CONE CHOCOLATE', category: 'Cones and Bars', sku: '2080100000017' },
-        { id: 'P018', name: 'CHOCO BAR DARK 90ML', category: 'Cones and Bars', sku: '2080100000018' },
-        { id: 'P019', name: 'CHOCO BAR MILK 90ML', category: 'Cones and Bars', sku: '2080100000019' },
-        { id: 'P020', name: 'STRAWBERRY SUNDAE CUP 120ML', category: 'Cones and Bars', sku: '2080100000020' },
-      ];
+    .catch(err => {
+      console.warn('[LISTS] Failed to load batches.json:', err);
+      LISTS = [];
+      listsMeta = { ok: false, loaded: true };
     });
 }
 
@@ -1343,12 +1357,22 @@ function loadLocations() {
     });
 }
 
+// Every count on this phone lives in savedCounts / savedDamages, each entry
+// tagged with its list (batch) and store. inventory / damages are the entries
+// of the list that is open. A product is always identified by its SKU.
+let savedCounts = [];
+let savedDamages = [];
+let exportsLog = {};        // { listId: { at, store } } — last export of each list
 let inventory = [];
 let damages = [];
-let selectedProductId = null;
-let selectedProductIdDamages = null;
-let settings = { name: '', location: '', email: '', period: '' };
+let selectedSku = null;
+let selectedSkuDamages = null;
+let settings = { name: '', location: '', email: '', period: '', batch: '' };
 let lastExportedFile = null;
+// Incoming Orders is hidden for now. Set to true to bring back the Home card, the
+// delivery list and its data. Also restore './deliveries.json' to ASSETS in sw.js
+// and remove the .orders-off rule in the manual. Saved order checks are kept.
+const SHOW_INCOMING_ORDERS = false;
 let DELIVERIES = [];        // from deliveries.json
 let deliveriesMeta = { updated: null, ok: false, loaded: false };
 let ocChecks = {};          // { cdf: { lines:{code:{good,dmg,note}}, extras:[...] } }
@@ -1387,18 +1411,21 @@ function populateLocationDropdown() {
 }
 
 function init() {
+  // Read saved counts before anything can write. Signing in saves settings, and
+  // on a slow connection that can happen before the lists have downloaded.
+  loadFromStorage();
   loadAuth().then(() => {
     const hasSession = _checkStoredSession();
     if (!hasSession) {
       // Show gate — load data in background so app is ready after auth
       setTimeout(() => { document.getElementById('authCodeInput').focus(); }, 100);
     }
-    Promise.all([loadProducts(), loadLocations(), loadDeliveries()]).then(() => {
-      loadFromStorage();
+    Promise.all([loadLists(), loadLocations(), loadDeliveries()]).then(() => {
+      assignListsToCounts();
+      clearOldExports();
+      openList(settings.batch);
       loadOcChecks();
-      checkAndClearOldData();
-      renderInventory();
-      renderDamages();
+      clearOldOrderChecks();
       initSwipeNames();
       updateDateTime();
       setInterval(updateDateTime, 30000);
@@ -1427,10 +1454,112 @@ function updateDateTime() {
   document.getElementById('setDateTime').value = str;
 }
 
-function saveToStorage() { try { localStorage.setItem('sc_inventory', JSON.stringify(inventory)); localStorage.setItem('sc_damages', JSON.stringify(damages)); localStorage.setItem('sc_settings', JSON.stringify(settings)); } catch(e) {} }
-function loadFromStorage() { try { const inv = localStorage.getItem('sc_inventory'); const dmg = localStorage.getItem('sc_damages'); const set = localStorage.getItem('sc_settings'); if (inv) inventory = JSON.parse(inv); if (dmg) damages = JSON.parse(dmg); if (set) settings = { ...settings, ...JSON.parse(set) }; settings.period = getCurrentPeriod(); } catch(e) {} }
+// The list being counted, or null when none is open. Tracked apart from
+// settings.batch (the last one used): at startup that batch is remembered but its
+// counts are not loaded yet, and saving then would write an empty count over it.
+let openListId = '';
+function curList() { return LISTS.find(l => l.id === openListId) || null; }
+
+function saveToStorage() {
+  const list = curList();
+  // Without an open list, inventory is empty because nothing is loaded, not
+  // because nothing was counted. Only settings are written then.
+  if (list) {
+    savedCounts = savedCounts.filter(i => i.batch !== list.id).concat(inventory);
+    savedDamages = savedDamages.filter(i => i.batch !== list.id).concat(damages);
+  }
+  try {
+    localStorage.setItem('sc_inventory', JSON.stringify(savedCounts));
+    localStorage.setItem('sc_damages', JSON.stringify(savedDamages));
+    localStorage.setItem('sc_exports', JSON.stringify(exportsLog));
+    localStorage.setItem('sc_settings', JSON.stringify(settings));
+    return true;
+  } catch(e) {
+    showToast('Could not save on this phone — free up storage before you continue', 'error');
+    return false;
+  }
+}
+
+function loadFromStorage() {
+  const read = (key, fallback) => {
+    try { const v = JSON.parse(localStorage.getItem(key)); return v === null ? fallback : v; } catch(e) { return fallback; }
+  };
+  const asArray = v => Array.isArray(v) ? v : [];
+  savedCounts = asArray(read('sc_inventory', []));
+  savedDamages = asArray(read('sc_damages', []));
+  exportsLog = read('sc_exports', {}) || {};
+  settings = { ...settings, ...read('sc_settings', {}) };
+  settings.period = getCurrentPeriod();
+}
+
+// Give every saved entry a list that exists. Counts from before batches were
+// selectable carry no list; a list can also be renamed. Either way the SKU says
+// where the entry belongs. An entry no active list has is kept, not deleted.
+function assignListsToCounts() {
+  if (!listsMeta.ok) return;
+  const ids = new Set(LISTS.map(l => l.id));
+  const loose = savedCounts.concat(savedDamages).filter(i => !ids.has(i.batch));
+  if (loose.length) {
+    // A SKU can be on a batch and a special list: prefer the list matching most of the group.
+    const ranked = LISTS.map(l => ({ l, n: loose.filter(i => l.skus.has(i.sku)).length })).sort((a, b) => b.n - a.n).map(x => x.l);
+    const taken = new Set(savedCounts.filter(i => ids.has(i.batch)).map(i => i.batch + '|' + i.sku));
+    const lastExport = localStorage.getItem('sc_lastClearDate');
+    savedCounts.forEach(i => {
+      if (ids.has(i.batch)) return;
+      const home = ranked.find(l => l.skus.has(i.sku) && !taken.has(l.id + '|' + i.sku));
+      if (home) { i.batch = home.id; taken.add(home.id + '|' + i.sku); noteOldExport(i, lastExport); }
+    });
+    savedDamages.forEach(i => {
+      if (ids.has(i.batch)) return;
+      const home = ranked.find(l => l.skus.has(i.sku));
+      if (home) { i.batch = home.id; noteOldExport(i, lastExport); }
+    });
+  }
+  localStorage.removeItem('sc_lastClearDate');
+  saveToStorage();
+}
+// The old app kept one export date for the whole phone. Anything entered before it was exported.
+function noteOldExport(item, lastExport) {
+  if (lastExport && item.addedAt && item.addedAt <= lastExport && !exportsLog[item.batch]) {
+    exportsLog[item.batch] = { at: lastExport, store: settings.location || '' };
+  }
+}
+
+// Point the app at one list. An unknown or blank id closes whatever was open.
+function openList(id) {
+  if (curList()) saveToStorage();
+  const list = LISTS.find(l => l.id === id) || null;
+  openListId = settings.batch = list ? list.id : '';
+  PRODUCTS = list ? list.products : [];
+  inventory = list ? savedCounts.filter(i => i.batch === list.id) : [];
+  damages = list ? savedDamages.filter(i => i.batch === list.id) : [];
+  saveToStorage();
+  clearSelection();
+  clearSelectionDamages();
+  renderInventory();
+  renderDamages();
+  const name = list ? list.name : '—';
+  ['siList', 'dmList', 'sumList', 'addList', 'addDmgList'].forEach(k => { document.getElementById(k).textContent = name; });
+  ['clearListName', 'clearDmgListName'].forEach(k => { document.getElementById(k).textContent = name; });
+}
+
+// True when a list holds anything entered after its last export.
+function hasUnsent(id) {
+  const ex = exportsLog[id];
+  return savedCounts.concat(savedDamages).some(i => i.batch === id && (!ex || !i.addedAt || i.addedAt > ex.at));
+}
+
+function listStatus(l) {
+  const mine = savedCounts.filter(i => i.batch === l.id && l.skus.has(i.sku));
+  const dmg = savedDamages.filter(i => i.batch === l.id).length;
+  const total = l.products.length, done = mine.length, ex = exportsLog[l.id] || null;
+  const away = [...new Set(mine.map(i => i.store).filter(v => v && settings.location && v !== settings.location))];
+  const key = (!done && !dmg) ? 'new' : (ex && !hasUnsent(l.id)) ? 'sent' : done >= total ? 'ready' : 'open';
+  return { key, done, total, ex, away };
+}
 
 function loadDeliveries() {
+  if (!SHOW_INCOMING_ORDERS) return Promise.resolve();   // not loaded, so the Home card stays empty
   return fetch('deliveries.json', { cache: 'no-store', priority: 'low' })
     .then(r => { if (!r.ok) throw new Error('http ' + r.status); return r.json(); })
     .then(data => {
@@ -1444,7 +1573,11 @@ function loadDeliveries() {
     });
 }
 
-function saveOcChecks() { try { localStorage.setItem('sc_ordercheck', JSON.stringify(ocChecks)); } catch(e) {} }
+function saveOcChecks() {
+  if (ocCurrentCdf && ocChecks[ocCurrentCdf]) ocChecks[ocCurrentCdf].at = new Date().toISOString();
+  try { localStorage.setItem('sc_ordercheck', JSON.stringify(ocChecks)); }
+  catch(e) { showToast('Could not save on this phone — free up storage before you continue', 'error'); }
+}
 function loadOcChecks() { try { const v = localStorage.getItem('sc_ordercheck'); if (v) ocChecks = JSON.parse(v) || {}; } catch(e) { ocChecks = {}; } }
 
 // ONE source of truth for the store: settings.location, set by the hub dropdown.
@@ -1456,21 +1589,12 @@ function ocVisibleDeliveries() {
   return pick ? DELIVERIES.filter(d => d.store === pick) : DELIVERIES.slice();
 }
 
-// Tracker status -> what a merchandiser reads. Only "on the way" is coloured;
-// the rest are informational. An unrecognised value renders as-is rather than
-// disappearing — a silent drop would look identical to no data at all.
-const OC_TRANSIT = {
-  'whs prepare order':{ label: 'Being prepared',   tier: 't1' },
-  'pending dispatch': { label: 'Pending dispatch', tier: 't2' },
-  'in transit':       { label: 'In transit',       tier: 't3' }
-};
-
-function ocTransitChip(status) {
-  if (!status) return '';
-  const m = OC_TRANSIT[String(status).toLowerCase()];
-  // An unrecognised status is still a real one — show it at the faintest tier
-  // rather than inventing a meaning for it.
-  return '<div class="oc-trans ' + (m ? m.tier : 't1') + '">' + ocEsc(m ? m.label : status) + '</div>';
+// The list is refreshed weekly. Past two weeks it can't be trusted to be complete.
+function ocOldListNote() {
+  const days = deliveriesMeta.updated ? Math.floor((Date.now() - new Date(deliveriesMeta.updated)) / 864e5) : 0;
+  return days > 14
+    ? '<div class="oc-old"><b>This delivery list is ' + days + ' days old.</b> Newer orders may be missing. Check with your Sales Coordinator.</div>'
+    : '';
 }
 
 function ocFmtDate(iso) {
@@ -1487,30 +1611,33 @@ function ocFmtStamp(iso) {
   return ocFmtDate(iso.slice(0,10)) + ', ' + hh + ':' + mm;
 }
 
-function checkAndClearOldData() {
-  try {
-    const lastClearDate = localStorage.getItem('sc_lastClearDate');
-    const now = new Date();
-    
-    if (lastClearDate) {
-      const lastClear = new Date(lastClearDate);
-      const daysSinceLastClear = Math.floor((now - lastClear) / (1000 * 60 * 60 * 24));
-      
-      if (daysSinceLastClear >= 20) {
-        // Clear all inventory and damage data after 20 days
-        inventory = [];
-        damages = [];
-        saveToStorage();
-        localStorage.setItem('sc_lastClearDate', now.toISOString());
-        showToast('Data cleared — ready for new count cycle', 'success');
-      }
-    } else {
-      // First time - set the clear date
-      localStorage.setItem('sc_lastClearDate', now.toISOString());
-    }
-  } catch(e) {
-    console.log('Error checking clear date:', e);
-  }
+// 20 days after a list was exported its numbers are cleared, so the next count
+// starts clean. A list with anything not yet exported is never touched.
+function clearOldExports() {
+  if (!listsMeta.ok) return;
+  const old = Object.keys(exportsLog).filter(id =>
+    (Date.now() - new Date(exportsLog[id].at)) / 864e5 >= 20 && !hasUnsent(id) &&
+    savedCounts.concat(savedDamages).some(i => i.batch === id));
+  if (!old.length) return;
+  savedCounts = savedCounts.filter(i => !old.includes(i.batch));
+  savedDamages = savedDamages.filter(i => !old.includes(i.batch));
+  saveToStorage();
+  showToast('Counts exported over 20 days ago were cleared', 'success');
+}
+
+// An order check goes only when its CDF has left the list and nobody has
+// touched it for 45 days. Checks saved before dates were kept start counting now.
+function clearOldOrderChecks() {
+  if (!deliveriesMeta.ok || !DELIVERIES.length) return;
+  const live = new Set(DELIVERIES.map(d => d.cdf));
+  const now = Date.now();
+  Object.keys(ocChecks).forEach(cdf => {
+    const c = ocChecks[cdf];
+    if (!c) { delete ocChecks[cdf]; return; }
+    if (!c.at) c.at = new Date(now).toISOString();
+    if (!live.has(cdf) && (now - new Date(c.at)) / 864e5 > 45) delete ocChecks[cdf];
+  });
+  saveOcChecks();
 }
 
 // ===== ORDER CHECK: status derivation =====
@@ -1580,9 +1707,9 @@ function renderDeliveryBanner() {
       '<div class="hub-pick grey">' +
         '<div class="oc-ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor"><path d="M20 6L9 17l-5-5"/></svg></div>' +
         '<div class="oc-body"><div class="oc-kicker">Incoming orders</div>' +
-        '<div class="oc-head">Nothing on the way</div>' +
+        '<div class="oc-head">Nothing to check</div>' +
         '<div class="oc-sub">No pending orders for ' + esc(scope) + '</div></div>' +
-      '</div>' + asOf;
+      '</div>' + asOf + ocOldListNote();
     return;
   }
 
@@ -1593,7 +1720,7 @@ function renderDeliveryBanner() {
       '<div class="oc-body"><div class="oc-kicker">Incoming orders</div>' +
       '<div class="oc-head">' + list.length + ' order' + (list.length > 1 ? 's' : '') + ' to check</div>' +
       '<div class="oc-sub">' + sub + '</div></div>' + chev +
-    '</button>' + asOf;
+    '</button>' + asOf + ocOldListNote();
 }
 
 function ocEsc(v) {
@@ -1620,7 +1747,7 @@ function renderDeliveryList() {
     return;
   }
   if (list.length === 0) {
-    body.innerHTML = '<div class="oc-empty"><div class="oc-empty-ico"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div><div class="oc-empty-h">All clear</div><p class="oc-empty-p">No pending deliveries for ' + esc(scope) + '.</p></div>';
+    body.innerHTML = ocOldListNote() + '<div class="oc-empty"><div class="oc-empty-ico"><svg viewBox="0 0 24 24"><path d="M20 6L9 17l-5-5"/></svg></div><div class="oc-empty-h">All clear</div><p class="oc-empty-p">No pending deliveries for ' + esc(scope) + '.</p></div>';
     return;
   }
 
@@ -1643,11 +1770,11 @@ function renderDeliveryList() {
       html += '<div class="oc-card" onclick="openOrderCheck(\'' + esc(d.cdf).replace(/'/g,"\\'") + '\')">' +
         '<div class="oc-card-top"><div><div class="oc-cdf">' + esc(d.cdf) + '</div>' +
         (showGroups ? '' : '<div class="oc-store">' + esc(d.store) + '</div>') +
-        ocTransitChip(d.status) + '</div>' + pill + '</div>' +
+        '</div>' + pill + '</div>' +
         '<div class="oc-grid">' + cells.join('') + '</div></div>';
     });
   });
-  body.innerHTML = html;
+  body.innerHTML = ocOldListNote() + html;
 }
 
 
@@ -1882,17 +2009,21 @@ function showPage(page) {
   
   // 'settings' is the old Store Info route — it is now the hub.
   if (page === 'settings') page = 'hub';
+  if (!SHOW_INCOMING_ORDERS && (page === 'deliveries' || page === 'ordercheck')) page = 'hub';
+  // Nothing to count until a batch is open.
+  if ((page === 'count' || page === 'damages' || page === 'summary') && !curList()) page = 'batches';
 
   document.querySelectorAll('.page').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.nav-tab').forEach(t => t.classList.remove('active'));
   if (page === 'hub') { document.getElementById('pageHub').classList.add('active'); renderHub(); }
+  else if (page === 'batches') { document.getElementById('pageBatches').classList.add('active'); renderBatches(); }
   else if (page === 'count') { document.getElementById('pageCount').classList.add('active'); document.getElementById('tabCount').classList.add('active'); }
   else if (page === 'damages') { document.getElementById('pageDamages').classList.add('active'); document.getElementById('tabDamages').classList.add('active'); updateDamagesBanner(); }
   else if (page === 'summary') { document.getElementById('pageSummary').classList.add('active'); document.getElementById('tabSummary').classList.add('active'); updateSummary(); }
   else if (page === 'deliveries') { document.getElementById('pageDeliveries').classList.add('active'); document.getElementById('tabDeliveries').classList.add('active'); renderDeliveryList(); }
   else if (page === 'ordercheck') { document.getElementById('pageOrderCheck').classList.add('active'); document.getElementById('tabDeliveries').classList.add('active'); renderOrderCheck(); }
 
-  setNavMode(page === 'hub' ? 'hub'
+  setNavMode((page === 'hub' || page === 'batches') ? 'hub'
            : (page === 'deliveries' || page === 'ordercheck') ? 'order'
            : 'count');
   window.scrollTo(0, 0);
@@ -1911,14 +2042,53 @@ function setNavMode(mode) {
 function enterCycleCount() {
   const location = document.getElementById('setLocation').value;
   if (!location) { showToast('Please select a store first', 'error'); return; }
-  const locationChanged = settings.location !== location;
+  if (!listsMeta.ok) { showToast('Product lists not loaded — connect to the internet and reopen the app', 'error'); return; }
   settings.name = (currentUser && currentUser.name) ? currentUser.name : settings.name;
   settings.location = location;
   settings.period = getCurrentPeriod();
   saveToStorage();
   populateSettingsForm();
-  if (locationChanged && inventory.length > 0) renderInventory();
-  showPage('count');
+  if (LISTS.length === 1) pickList(LISTS[0].id); else showPage('batches');
+}
+
+// ===== Batch picker =====
+function renderBatches() {
+  document.getElementById('btSub').textContent = (settings.location || 'No store') + ' \u00b7 ' + (settings.period || getCurrentPeriod());
+  const pills = { new: ['idle', 'Not started'], open: ['', 'In progress'], ready: ['', 'Ready to export'], sent: ['done', 'Exported'] };
+  document.getElementById('btBody').innerHTML = LISTS.map(l => {
+    const s = listStatus(l);
+    const exported = s.ex ? ocFmtDate(s.ex.at) + (s.ex.store ? ' \u00b7 ' + s.ex.store : '') : '';
+    const sub = s.key === 'new' ? s.total + ' products' + (exported ? ' \u00b7 last exported ' + ocFmtDate(s.ex.at) : '')
+      : s.key === 'sent' ? 'Exported ' + exported
+      : s.done + ' of ' + s.total + ' counted' + (s.away.length ? ' \u00b7 started at ' + s.away.join(', ') : '');
+    const bar = (s.key === 'open' || s.key === 'ready')
+      ? '<div class="bt-bar"><span class="bt-fill" style="width:' + Math.round(s.done / s.total * 100) + '%"></span></div>' : '';
+    return '<button class="hub-pick" data-list="' + ocEsc(l.id) + '" onclick="pickList(this.dataset.list)">' +
+      '<div class="oc-body"><div class="oc-head">' + ocEsc(l.name) + '</div><div class="oc-sub">' + ocEsc(sub) + '</div>' + bar + '</div>' +
+      '<span class="oc-pill ' + pills[s.key][0] + '">' + pills[s.key][1] + '</span></button>';
+  }).join('');
+}
+
+// Opening a batch that was already exported asks first, so last time's numbers
+// are never sent again as a new count.
+function pickList(id) {
+  const l = LISTS.find(x => x.id === id);
+  if (!l) return;
+  const s = listStatus(l);
+  const go = () => { closeModal('againModal'); openList(id); showPage('count'); };
+  if (s.key !== 'sent') { go(); return; }
+  document.getElementById('againTitle').textContent = l.name + ' was already exported';
+  document.getElementById('againBody').textContent = 'Exported ' + ocFmtDate(s.ex.at) + (s.ex.store ? ' for ' + s.ex.store : '') +
+    '. Starting a new count clears those numbers from this phone.';
+  document.getElementById('againOpen').onclick = go;
+  document.getElementById('againNew').onclick = () => {
+    openList(id);
+    inventory = []; damages = [];
+    saveToStorage();
+    renderInventory(); renderDamages();
+    go();
+  };
+  document.getElementById('againModal').classList.add('open');
 }
 
 // The hub dropdown already persists the store, so this only navigates.
@@ -1938,12 +2108,20 @@ function renderHub() {
       : (!userStores().length) ? 'All stores \u00b7 ' + period
       : 'Select your store below';
   }
-  if (subEl) {
-    const skus = new Set(PRODUCTS.map(p => p.sku)).size;
-    subEl.textContent = skus
-      ? (settings.period || getCurrentPeriod()) + ' \u00b7 ' + skus + ' SKUs loaded'
-      : (settings.period || getCurrentPeriod());
+  const card = document.getElementById('hubCount');
+  const failed = listsMeta.loaded && !listsMeta.ok;
+  card.classList.toggle('err', failed);
+  card.classList.toggle('green', !failed);
+  document.getElementById('hubCountHead').textContent = failed ? "Can't load the product lists" : 'Count stock on shelf';
+  if (failed) subEl.textContent = 'Connect to the internet and reopen the app. Counts on this phone are safe.';
+  else if (!listsMeta.loaded) subEl.textContent = 'Loading product lists\u2026';
+  else {
+    const busy = LISTS.map(l => ({ l, s: listStatus(l) })).filter(x => x.s.key === 'open' || x.s.key === 'ready');
+    subEl.textContent = busy.length === 1 ? busy[0].l.name + ' in progress \u00b7 ' + busy[0].s.done + ' of ' + busy[0].s.total
+      : busy.length > 1 ? busy.map(x => x.l.name).join(', ') + ' in progress'
+      : period + ' \u00b7 ' + (LISTS.length === 1 ? LISTS[0].name : LISTS.length + ' batches to choose from');
   }
+  document.getElementById('hubAsk').style.display = SHOW_INCOMING_ORDERS ? '' : 'none';   // one card is not a choice
   renderDeliveryBanner();
 }
 
@@ -1954,11 +2132,18 @@ function ocSyncHero() {
 }
 window.addEventListener('scroll', ocSyncHero, { passive: true });
 
+// A search with no result says which batch has the item, if one does.
+function noMatchText(q) {
+  const here = curList();
+  const on = LISTS.filter(l => l !== here && l.products.some(p => p.name.toLowerCase().includes(q) || p.sku.includes(q)));
+  return on.length ? 'Not in ' + (here ? here.name : 'this batch') + '. Found in ' + on.map(l => l.name).join(', ') + '.' : 'No products found';
+}
+
 function onSearch() {
   const q = document.getElementById('searchInput').value.toLowerCase().trim();
   const dropdown = document.getElementById('productDropdown');
   const countedMap = {};
-  inventory.forEach(i => { countedMap[i.productId] = i; });
+  inventory.forEach(i => { countedMap[i.sku] = i; });
   const categories = {};
   PRODUCTS.forEach(p => {
     const textMatch = !q || p.name.toLowerCase().includes(q) || p.sku.toLowerCase().includes(q) || p.category.toLowerCase().includes(q);
@@ -1966,25 +2151,25 @@ function onSearch() {
   });
   const keys = Object.keys(categories);
   if (keys.length === 0) {
-    dropdown.innerHTML = `<div style="padding:16px;text-align:center;color:var(--text3);font-size:14px;">No products found</div>`;
+    dropdown.innerHTML = `<div style="padding:16px;text-align:center;color:var(--text3);font-size:14px;">${ocEsc(noMatchText(q))}</div>`;
     dropdown.classList.add('open');
     return;
   }
   let html = '';
   keys.forEach(cat => {
-    html += `<div class="cat-header">${cat}</div>`;
+    html += `<div class="cat-header">${ocEsc(cat)}</div>`;
     categories[cat].forEach(p => {
-      const counted = countedMap[p.id];
+      const counted = countedMap[p.sku];
       if (counted) {
-        html += `<div class="product-option" onclick="selectProduct('${p.id}')">
+        html += `<div class="product-option" onclick="selectProduct('${p.sku}')">
           <div>
-            <div style="display:flex;align-items:center;gap:6px;">${p.name}<span style="font-size:11px;font-weight:700;color:var(--accent-dark);background:var(--accent-light);border-radius:4px;padding:1px 6px;">✓ ${counted.count} — tap to edit</span></div>
+            <div style="display:flex;align-items:center;gap:6px;">${ocEsc(p.name)}<span style="font-size:11px;font-weight:700;color:var(--accent-dark);background:var(--accent-light);border-radius:4px;padding:1px 6px;">✓ ${counted.count} — tap to edit</span></div>
             <div class="sku">${p.sku}</div>
           </div>
           <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:15px;height:15px;stroke-width:2;color:var(--text3)"><path d="M9 18l6-6-6-6"/></svg>
         </div>`;
       } else {
-        html += `<div class="product-option" onclick="selectProduct('${p.id}')"><div><div>${p.name}</div><div class="sku">${p.sku}</div></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:15px;height:15px;stroke-width:2;color:var(--text3)"><path d="M9 18l6-6-6-6"/></svg></div>`;
+        html += `<div class="product-option" onclick="selectProduct('${p.sku}')"><div><div>${ocEsc(p.name)}</div><div class="sku">${p.sku}</div></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:15px;height:15px;stroke-width:2;color:var(--text3)"><path d="M9 18l6-6-6-6"/></svg></div>`;
       }
     });
   });
@@ -1994,11 +2179,11 @@ function onSearch() {
 
 function closeDropdown() { document.getElementById('productDropdown').classList.remove('open'); }
 
-function selectProduct(id) {
-  const p = PRODUCTS.find(x => x.id === id);
+function selectProduct(sku) {
+  const p = PRODUCTS.find(x => x.sku === sku);
   if (!p) return;
-  selectedProductId = id;
-  const existing = inventory.find(x => x.productId === id);
+  selectedSku = sku;
+  const existing = inventory.find(x => x.sku === sku);
   document.getElementById('selName').textContent = p.name;
   document.getElementById('selCat').textContent = `${p.category} · ${p.sku}`;
   document.getElementById('selectedProduct').classList.add('show');
@@ -2017,7 +2202,7 @@ function selectProduct(id) {
 }
 
 function clearSelection() {
-  selectedProductId = null;
+  selectedSku = null;
   document.getElementById('selectedProduct').classList.remove('show');
   document.getElementById('searchInput').value = '';
   document.getElementById('countInput').value = '';
@@ -2033,24 +2218,26 @@ function adjustCount(delta) {
 }
 
 function addItem() {
-  if (!selectedProductId) { showToast('Please select a product first', 'error'); return; }
+  if (!selectedSku) { showToast('Please select a product first', 'error'); return; }
   const raw = document.getElementById('countInput').value.trim();
   const countVal = parseInt(raw, 10);
   if (raw === '' || isNaN(countVal) || countVal < 0) { showToast('Please enter a valid quantity (0 or more)', 'error'); return; }
   if (!Number.isInteger(countVal)) { showToast('Quantity must be a whole number', 'error'); return; }
-  const p = PRODUCTS.find(x => x.id === selectedProductId);
-  const existingIdx = inventory.findIndex(x => x.productId === selectedProductId);
+  if (countVal > 99999) { showToast('That looks like a barcode, not a quantity', 'error'); return; }
+  const p = PRODUCTS.find(x => x.sku === selectedSku);
+  const existingIdx = inventory.findIndex(x => x.sku === selectedSku);
   const scrollY = window.scrollY;
   if (existingIdx !== -1) {
     // Update existing entry in place
     inventory[existingIdx].count = countVal;
     inventory[existingIdx].addedAt = new Date().toISOString();
+    inventory[existingIdx].store = settings.location;
     showToast(`${p.name} updated to ${countVal} ✓`, 'success');
   } else {
-    inventory.push({ id: Date.now(), productId: selectedProductId, name: p.name, category: p.category, sku: p.sku, count: countVal, addedAt: new Date().toISOString() });
+    inventory.push({ id: Date.now(), batch: settings.batch, store: settings.location, name: p.name, category: p.category, sku: p.sku, count: countVal, addedAt: new Date().toISOString() });
     showToast(`${p.name} added ✓`, 'success');
   }
-  saveToStorage();
+  if (!saveToStorage()) return;
   renderInventory();
   clearSelection();
   // Reset Add button label
@@ -2061,13 +2248,14 @@ function addItem() {
 
 function renderInventory() {
   const list = document.getElementById('inventoryList');
-  const countedCount = inventory.length;
+  const onList = new Set(PRODUCTS.map(p => p.sku));
+  const countedCount = inventory.filter(i => onList.has(i.sku)).length;
   const totalCount = PRODUCTS.length;
   document.getElementById('invBadge').textContent = `${countedCount} / ${totalCount}`;
 
-  // Build a map of productId -> inventory entry for quick lookup
+  // Build a map of SKU -> inventory entry for quick lookup
   const countedMap = {};
-  inventory.forEach(item => { countedMap[item.productId] = item; });
+  inventory.forEach(item => { countedMap[item.sku] = item; });
 
   // Group ALL products by category
   const groups = {};
@@ -2078,14 +2266,14 @@ function renderInventory() {
 
   let html = '';
   Object.keys(groups).sort().forEach(cat => {
-    html += `<div class="cat-group-label">${cat}</div>`;
+    html += `<div class="cat-group-label">${ocEsc(cat)}</div>`;
     groups[cat].forEach(p => {
-      const counted = countedMap[p.id];
+      const counted = countedMap[p.sku];
       if (counted) {
         // Counted — green border, show count
         html += `<div class="inv-item" style="border-left:3px solid var(--accent);">
           <div class="inv-item-info">
-            <div class="inv-item-name swipeable">${counted.name}</div>
+            <div class="inv-item-name swipeable">${ocEsc(p.name)}</div>
             <div class="inv-item-sku">${counted.sku}</div>
           </div>
           <div class="inv-item-right">
@@ -2096,9 +2284,9 @@ function renderInventory() {
         </div>`;
       } else {
         // Not yet counted — muted style with "tap to count" affordance
-        html += `<div class="inv-item inv-item-pending" onclick="prefillProduct('${p.id}')" style="border-left:3px solid var(--border2);cursor:pointer;opacity:0.72;">
+        html += `<div class="inv-item inv-item-pending" onclick="prefillProduct('${p.sku}')" style="border-left:3px solid var(--border2);cursor:pointer;opacity:0.72;">
           <div class="inv-item-info">
-            <div class="inv-item-name swipeable">${p.name}</div>
+            <div class="inv-item-name swipeable">${ocEsc(p.name)}</div>
             <div class="inv-item-sku">${p.sku}</div>
           </div>
           <div class="inv-item-right">
@@ -2117,8 +2305,8 @@ function renderInventory() {
 function deleteItem(id) { inventory = inventory.filter(i => i.id !== id); saveToStorage(); renderInventory(); showToast('Item removed'); }
 
 // Tapping a pending row pre-selects the product and scrolls to the add panel
-function prefillProduct(productId) {
-  selectProduct(productId);
+function prefillProduct(sku) {
+  selectProduct(sku);
   document.getElementById('countInput').value = 0;
 }
 
@@ -2188,12 +2376,12 @@ function onSearchDamages() {
     if (match) { if (!categories[p.category]) categories[p.category] = []; categories[p.category].push(p); }
   });
   const keys = Object.keys(categories);
-  if (keys.length === 0) { dropdown.innerHTML = '<div style="padding:16px;text-align:center;color:var(--text3);font-size:14px;">No products found</div>'; dropdown.classList.add('open'); return; }
+  if (keys.length === 0) { dropdown.innerHTML = '<div style="padding:16px;text-align:center;color:var(--text3);font-size:14px;">' + ocEsc(noMatchText(q)) + '</div>'; dropdown.classList.add('open'); return; }
   let html = '';
   keys.forEach(cat => {
-    html += `<div class="cat-header">${cat}</div>`;
+    html += `<div class="cat-header">${ocEsc(cat)}</div>`;
     categories[cat].forEach(p => {
-      html += `<div class="product-option" onclick="selectProductDamages('${p.id}')"><div><div>${p.name}</div><div class="sku">${p.sku}</div></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:15px;height:15px;stroke-width:2;color:var(--text3)"><path d="M9 18l6-6-6-6"/></svg></div>`;
+      html += `<div class="product-option" onclick="selectProductDamages('${p.sku}')"><div><div>${ocEsc(p.name)}</div><div class="sku">${p.sku}</div></div><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" style="width:15px;height:15px;stroke-width:2;color:var(--text3)"><path d="M9 18l6-6-6-6"/></svg></div>`;
     });
   });
   dropdown.innerHTML = html;
@@ -2202,10 +2390,10 @@ function onSearchDamages() {
 
 function closeDropdownDamages() { document.getElementById('productDropdownDamages').classList.remove('open'); }
 
-function selectProductDamages(id) {
-  const p = PRODUCTS.find(x => x.id === id);
+function selectProductDamages(sku) {
+  const p = PRODUCTS.find(x => x.sku === sku);
   if (!p) return;
-  selectedProductIdDamages = id;
+  selectedSkuDamages = sku;
   document.getElementById('selNameDamages').textContent = p.name;
   document.getElementById('selCatDamages').textContent = `${p.category} · ${p.sku}`;
   document.getElementById('selectedProductDamages').classList.add('show');
@@ -2216,7 +2404,7 @@ function selectProductDamages(id) {
 }
 
 function clearSelectionDamages() { 
-  selectedProductIdDamages = null; 
+  selectedSkuDamages = null; 
   document.getElementById('selectedProductDamages').classList.remove('show'); 
   document.getElementById('searchInputDamages').value = ''; 
   document.getElementById('countInputDamages').value = 1;
@@ -2229,17 +2417,19 @@ function adjustCountDamages(delta) {
 }
 
 function addDamageItem() {
-  if (!selectedProductIdDamages) { showToast('Please select a product first', 'error'); return; }
+  if (!selectedSkuDamages) { showToast('Please select a product first', 'error'); return; }
   const countVal = parseFloat(document.getElementById('countInputDamages').value);
   if (isNaN(countVal) || countVal <= 0) { showToast('Quantity damaged must be at least 1', 'error'); return; }
   if (!Number.isInteger(countVal)) { showToast('Quantity damaged must be a whole number', 'error'); return; }
+  if (countVal > 99999) { showToast('That looks like a barcode, not a quantity', 'error'); return; }
   const notes = document.getElementById('damageNotes').value.trim();
   if (!notes) { showToast('Please describe the damage', 'error'); return; }
-  const p = PRODUCTS.find(x => x.id === selectedProductIdDamages);
+  const p = PRODUCTS.find(x => x.sku === selectedSkuDamages);
   
   damages.push({ 
     id: Date.now(), 
-    productId: selectedProductIdDamages, 
+    batch: settings.batch, 
+    store: settings.location, 
     name: p.name, 
     category: p.category, 
     sku: p.sku, 
@@ -2269,10 +2459,10 @@ function renderDamages() {
 
   let html = '';
   Object.keys(groups).sort().forEach(cat => {
-    html += `<div class="cat-group-label">${cat}</div>`;
+    html += `<div class="cat-group-label">${ocEsc(cat)}</div>`;
     groups[cat].forEach(item => {
-      const notesHtml = item.notes ? `<div class="inv-item-notes">${item.notes}</div>` : '';
-      html += `<div class="inv-item" style="border-left:3px solid var(--danger);"><div class="inv-item-info"><div class="inv-item-name swipeable">${item.name}</div><div class="inv-item-sku">${item.sku}</div>${notesHtml}</div><div class="inv-item-right"><div><div class="inv-item-count" style="color:var(--danger);">${item.count}</div><div class="inv-item-unit">damaged</div></div></div><button class="inv-del-btn" onclick="deleteDamageItem(${item.id})">✕</button></div>`;
+      const notesHtml = item.notes ? `<div class="inv-item-notes">${ocEsc(item.notes)}</div>` : '';
+      html += `<div class="inv-item" style="border-left:3px solid var(--danger);"><div class="inv-item-info"><div class="inv-item-name swipeable">${ocEsc(item.name)}</div><div class="inv-item-sku">${item.sku}</div>${notesHtml}</div><div class="inv-item-right"><div><div class="inv-item-count" style="color:var(--danger);">${item.count}</div><div class="inv-item-unit">damaged</div></div></div><button class="inv-del-btn" onclick="deleteDamageItem(${item.id})">✕</button></div>`;
     });
   });
   list.innerHTML = html;
@@ -2309,18 +2499,6 @@ function populateSettingsForm() {
   document.getElementById('siLocation').textContent = settings.location || '—';
   document.getElementById('siPeriod').textContent = settings.period || period;
   document.getElementById('siPeriod').style.color = '';
-}
-
-function saveSettings() {
-  const location = document.getElementById("setLocation").value;
-  if (!location) { showToast("Please select a store", "error"); return; }
-  const locationChanged = settings.location !== location;
-  settings.name = (currentUser && currentUser.name) ? currentUser.name : settings.name;
-  settings.location = location;
-  settings.period = getCurrentPeriod();
-  saveToStorage(); populateSettingsForm();
-  if (locationChanged && inventory.length > 0) renderInventory();
-  showToast("Details saved ✓", "success"); showPage("count");
 }
 
 function getCurrentPeriod() {
@@ -2373,14 +2551,16 @@ function saveProgress() { saveToStorage(); showToast('All data auto-saved ✓', 
 function openSubmitModal() {
   if (!settings.name || !settings.location) { showToast('Set your store on the home page first', 'error'); showPage('hub'); return; }
 
+  // A count started at one store must not go out under another by accident.
+  const from = [...new Set(inventory.concat(damages).map(i => i.store).filter(v => v && v !== settings.location))];
+  if (from.length && !confirm('This count was started at ' + from.join(', ') + ', but the file will say ' + settings.location + '.\n\nExport it as ' + settings.location + '?')) return;
+
   // Master code bypasses ALL checks — go straight to export
   if (currentUser && currentUser.code === MASTER_CODE) {
     _openSubmitModalBody(); return;
   }
 
   // Block if any products haven't been counted yet.
-  // Match on sku (the unique barcode), not id — product ids are not reliably unique
-  // across the merged batch files, which let uncounted SKUs slip past this check.
   const countedSkus = new Set(inventory.map(i => i.sku));
   const missing = PRODUCTS.filter(p => !countedSkus.has(p.sku));
   if (missing.length > 0) {
@@ -2420,7 +2600,7 @@ function _openSubmitModalBody() {
   div1.style.marginBottom = '12px';
   div1.style.fontSize = '14px';
   div1.style.color = 'var(--text2)';
-  div1.textContent = `You're about to export ${inventory.length} line item(s) totalling ${totalUnits} units.`;
+  div1.textContent = `You're about to export ${curList().name}: ${inventory.length} line item(s) totalling ${totalUnits} units.`;
   modalBody.appendChild(div1);
   
   const grid = document.createElement('div');
@@ -2496,6 +2676,7 @@ function submitCount() {
   ws.addRow(['Location:', settings.location || '']);
   ws.addRow(['Count Period:', settings.period || '—']);
   ws.addRow(['Date/Time:', dateStr]);
+  ws.addRow(['Batch:', curList().name]);
   ws.addRow([]); // Blank row
   
   // Column headers - make bold
@@ -2507,12 +2688,13 @@ function submitCount() {
   ws.getCell('A3').font = boldFont;
   ws.getCell('A4').font = boldFont;
   ws.getCell('A5').font = boldFont;
+  ws.getCell('A6').font = boldFont;
   
   // Build a lookup map from SKU -> counted item for quick access
   const countedMap = {};
   inventory.forEach(item => { countedMap[item.sku] = item; });
 
-  // Loop over ALL products in products.json order, grouped by category with sub-headers
+  // Loop over ALL products of the batch, in list order, grouped by category with sub-headers
   let rowNum = 0;
   let currentCat = null;
   let totalCounted = 0;
@@ -2569,6 +2751,7 @@ function submitCount() {
   wsD.addRow(['Location:', settings.location || '']);
   wsD.addRow(['Count Period:', settings.period || '—']);
   wsD.addRow(['Date/Time:', dateStr]);
+  wsD.addRow(['Batch:', curList().name]);
   wsD.addRow([]); // Blank row
   
   // Column headers - make bold
@@ -2580,6 +2763,7 @@ function submitCount() {
   wsD.getCell('A3').font = boldFont;
   wsD.getCell('A4').font = boldFont;
   wsD.getCell('A5').font = boldFont;
+  wsD.getCell('A6').font = boldFont;
   
   if (damages.length > 0) {
     const sortedDamages = [...damages].sort((a, b) => a.category.localeCompare(b.category));
@@ -2611,11 +2795,13 @@ function submitCount() {
   ];
   
   // ===== GENERATE FILE =====
+  // The batch goes after the date: the hub reads the store from what comes before it.
+  const list = curList();
   const now = new Date();
   const safeLoc = (settings.location || 'inventory').replace(/[^a-z0-9 ]/gi, '').trim().replace(/\s+/g, ' ');
   const day = String(now.getDate()).padStart(2,'0');
   const mon = ['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'][now.getMonth()];
-  const filename = `IC_${safeLoc}_${day}${mon}${now.getFullYear()}_${String(now.getHours()).padStart(2,'0')}${String(now.getMinutes()).padStart(2,'0')}.xlsx`;
+  const filename = `IC_${safeLoc}_${day}${mon}${now.getFullYear()}_${String(now.getHours()).padStart(2,'0')}${String(now.getMinutes()).padStart(2,'0')}_${list.name.replace(/[^a-z0-9 ]/gi, '')}.xlsx`;
   
   wb.xlsx.writeBuffer().then(buffer => {
     const blob = new Blob([buffer], { type: 'application/vnd.openxmlformats-officedocument.spreadsheetml.sheet' });
@@ -2629,8 +2815,9 @@ function submitCount() {
     a.click();
     document.body.removeChild(a);
     
-    // Reset the 20-day auto-clear timer after successful export
-    localStorage.setItem('sc_lastClearDate', new Date().toISOString());
+    // This batch's numbers are now exported; they clear 20 days from here.
+    exportsLog[list.id] = { at: new Date().toISOString(), store: settings.location };
+    saveToStorage();
     
     document.getElementById('doneFilename').textContent = filename;
     const shareBtn = document.getElementById('shareBtn');
@@ -2876,11 +3063,11 @@ function _onCode(code) {
     closeScanner();
     if (ctx === 'count') {
       showPage('count');
-      selectProduct(product.id);
+      selectProduct(product.sku);
       showToast(product.name + ' scanned ✓', 'success');
     } else if (ctx === 'damages') {
       showPage('damages');
-      selectProductDamages(product.id);
+      selectProductDamages(product.sku);
       showToast(product.name + ' scanned ✓', 'success');
       const panel = document.querySelector('#pageDamages .add-panel');
       if (panel) panel.scrollIntoView({ behavior: 'smooth', block: 'start' });
@@ -2889,7 +3076,9 @@ function _onCode(code) {
   } else {
     // Not found — show error inside the scanner overlay
     if (navigator.vibrate) navigator.vibrate([80, 60, 80]);
-    _showScannerError('❌  SKU not found: ' + code);
+    const here = curList(), other = LISTS.find(l => l.skus.has(code));
+    _showScannerError(other ? 'This item is in ' + other.name + ', not ' + (here ? here.name : 'this batch')
+                            : '❌  SKU not found: ' + code);
     setTimeout(() => {
       _hideScannerError();
       _scanLock = false;
