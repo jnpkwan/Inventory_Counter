@@ -1,0 +1,3558 @@
+{
+ "updated": "2026-12-28T13:38:52+08:00",
+ "lists": [
+  {
+   "id": "batch-1",
+   "name": "Batch 1",
+   "products": [
+    {
+     "sku": "2080100909371",
+     "name": "BATTERY KIT EINHELL 18V 2.0AH PXC2",
+     "category": "Batteries and Chargers"
+    },
+    {
+     "sku": "2080100909395",
+     "name": "BATTERY EINHELL 18V 4.0AH PXC2",
+     "category": "Batteries and Chargers"
+    },
+    {
+     "sku": "2080100909906",
+     "name": "CHARGER EINHELL 18V 4.0AH FAST PXC",
+     "category": "Batteries and Chargers"
+    },
+    {
+     "sku": "2080100909456",
+     "name": "STARTER KIT EINHELL 4.0AH",
+     "category": "Batteries and Chargers"
+    },
+    {
+     "sku": "2080100909463",
+     "name": "STARTER KIT EINHELL 18V 2.5AH PXC",
+     "category": "Batteries and Chargers"
+    },
+    {
+     "sku": "2080100909685",
+     "name": "CORDLESS DRILL EINHELL TC-CD 18/35 LI (1X1.5 AH)",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100980318",
+     "name": "CORDLESS DRILL EINHELL TC-CD 18/35 LI (1X1.5 AH) + HSS BUNDLE",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909135",
+     "name": "CORDLESS IMPACT DRILL EINHELL TE-CD 18/48 LI-I (2X2,0Ah)",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100980332",
+     "name": "CORDLESS IMPACT DRILL EINHELL TE-CD 18/48 LI-I (2X2.0Ah) + MASONRY BUNDLE",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100908961",
+     "name": "CORDLESS IMPACT DRILL EINHELL TE-CD 18 LI-I BRUSHLESS-SOLO",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100980349",
+     "name": "CORDLESS IMPACT DRILL EINHELL TE-CD 18 LI-I BRUSHLESS-SOLO + MASONRY BUNDLE",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909586",
+     "name": "CORDLESS CIRCULAR SAW EINHELL TE-CS 18/165-1 LI-SOLO",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909524",
+     "name": "CORDLESS ALL PURPOSE SAW EINHELL TE-AP 18 LI-SOLO",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909425",
+     "name": "CORDLESS JIG SAW EINHELL TC-JS 18 LI-SOLO",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909630",
+     "name": "CORDLESS BLOWER EINHELL TE-CB 18/180 LI-SOLO",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909470",
+     "name": "CORDLESS STAPLER AND NAILER EINHELL TE-CN 18 LI SOLO",
+     "category": "Cordless"
+    },
+    {
+     "sku": "2080100909623",
+     "name": "IMPACT DRILL EINHELL TH-ID 550/1",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100980363",
+     "name": "IMPACT DRILL EINHELL TH-ID 550/1 + MASONRY BUNDLE",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080101031231",
+     "name": "IMPACT DRILL EINHELL TE-ID 500 E",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080101056265",
+     "name": "IMPACT DRILL EINHELL TE-ID 500 E + MASONRY BUNDLE",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909531",
+     "name": "IMPACT DRILL EINHELL TC-ID 710 E",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100980370",
+     "name": "IMPACT DRILL EINHELL TC-ID 710 E + MASONRY BUNDLE",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100908985",
+     "name": "ANGLE GRINDER EINHELL TC-AG 100",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100980462",
+     "name": "ANGLE GRINDER EINHELL TC-AG 100 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909494",
+     "name": "ANGLE GRINDER EINHELL TE-AG 100",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100980479",
+     "name": "ANGLE GRINDER EINHELL TE-AG 100 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909487",
+     "name": "ANGLE GRINDER EINHELL TC-AG 100/750",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100980486",
+     "name": "ANGLE GRINDER EINHELL TC-AG 100/750 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909500",
+     "name": "DEMOLITION HAMMER EINHELL TE-DH 12",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080101031255",
+     "name": "DEMOLITION HAMMER EINHEL TC-DH 1600/1",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080101031262",
+     "name": "ROTARY HAMMER EINHELL 4257995 TC-RH 620 4F",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909692",
+     "name": "PLANER EINHELL TC-PL 750",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909579",
+     "name": "JIG SAW EINHELL TC-JS 60 E",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909647",
+     "name": "ALL PURPOSE SAW EINHELL TE-AP 750 E",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080101031248",
+     "name": "CIRCULAR SAW EINHELL TE-CS 190/1",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909739",
+     "name": "HOT AIR GUN EINHELL TH-HA 2000/1",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909609",
+     "name": "MULTI-SANDER EINHELL TE-OS 1320",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909548",
+     "name": "PAINT SPRAY GUN EINHELL TC-SY 500",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100909661",
+     "name": "ROUTER KIT EINHELL E TC-RO 1155",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100941401",
+     "name": "GLUE GUN EINHELL TC-GG 30",
+     "category": "Corded"
+    },
+    {
+     "sku": "2080100908503",
+     "name": "CIRCULAR SAW BLADE KWB 160x20MM 20T 65MN",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908510",
+     "name": "CIRCULAR SAW BLADE KWB 160x20MM 20T MED",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908480",
+     "name": "CIRCULAR SAW BLADE KWB 210x30MM 30T TCT MID",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908497",
+     "name": "CIRCULAR SAW BLADE KWB 210x30MM 30T",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908589",
+     "name": "CIRCULAR SAW BLADE KWB 250X30MM 42T",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908541",
+     "name": "SABER SAW BLADE KWB POWERBOX 3 PCS",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908848",
+     "name": "MULTITOOL KWB 3PCS SET",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908558",
+     "name": "MULTITOOL FLOOR INSTALLATION SET KWB SET 4PCS",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100908886",
+     "name": "MULTITOOL KWB 17PCS SET",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100909296",
+     "name": "ACCESSORIES NAILER EINHELL NAILS 32MM 3000's",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100909340",
+     "name": "ACCESSORIES NAILER EINHELL STAPLE CLIP 19MM 3000's",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100909777",
+     "name": "ACCESSORIES SANDER EINHELL 150X100MM 15PCS TRIANGLE",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100909401",
+     "name": "ROUTER EINHELL 15 PCS ACCESSORIES",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941326",
+     "name": "CUTTING DISC KWB 105X1.0X16MM THIN",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941333",
+     "name": "DIAMOND DISC KWB 105MM TURBO",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941340",
+     "name": "DIAMOND DISC KWB 105MM SEGMENTED",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941357",
+     "name": "DIAMOND DISC KWB 105MM CONTINUOUS",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941364",
+     "name": "PLANER BLADES EINHELL 82MM REVERSIBLE",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941371",
+     "name": "DRILL BIT KWB HSS METAL 5 PCS",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100941388",
+     "name": "DRILL BIT KWB MASONRY 5 PCS",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100963793",
+     "name": "CUTTING DISC KWB 105X1.0X16MM 5PCS.",
+     "category": "Accessories"
+    },
+    {
+     "sku": "2080100909593",
+     "name": "MITRE SAW EINHELL TC-MS 2112",
+     "category": "Stationary Tools"
+    },
+    {
+     "sku": "2080100909814",
+     "name": "SLIDING MITRE SAW EINHELL TC-SM 2534 DUAL",
+     "category": "Stationary Tools"
+    },
+    {
+     "sku": "2080100909838",
+     "name": "TABLE SAW EINHELL TC-TS 2025/2 U",
+     "category": "Stationary Tools"
+    },
+    {
+     "sku": "2080100909760",
+     "name": "METAL CUTTING EINHELL TC-MC 355",
+     "category": "Stationary Tools"
+    },
+    {
+     "sku": "2080100909234",
+     "name": "BENCH DRILL EINHELL TC-BD 630 PH",
+     "category": "Stationary Tools"
+    },
+    {
+     "sku": "2080100909364",
+     "name": "BENCH GRINDER EINHELL TC-BG 150 BIVOLT",
+     "category": "Stationary Tools"
+    },
+    {
+     "sku": "2080100941418",
+     "name": "PRESSURE WASHER EINHELL TC-HP 90",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080101031279",
+     "name": "PRESSURE WASHER EINHELL TC-HP 130",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080101031286",
+     "name": "VACUUM CLEANER EINHELL TE-VC 2230 SACL",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909616",
+     "name": "VACUUM CLEANER EINHELL TC-VC 1820 S 20L",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909746",
+     "name": "VACUUM CLEANER EINHELL TC-VC 1930 S 30L",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909449",
+     "name": "VACUUM CLEANER EINHELL TC-VC 1812 S 12L",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080101165882",
+     "name": "VACUUM CLEANER EINHELL TC-VC 1240 S RED/BLACK STAINLESS STEEL 12L 35X35X44CM",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080101165899",
+     "name": "VACUUM CLEANER EINHELL TC-VC 2045 S RED/BLACK STAINLESS STEEL 20L 30X30X49CM",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080101165905",
+     "name": "VACUUM CLEANER EINHELL TC-VC 3055 S RED/BLACK STAINLESS STEEL 30L 36.5X36.5X64CM",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909678",
+     "name": "VACUUM CLEANER EINHELL TE-VC 18 LI-SOLO CORDLESS",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909128",
+     "name": "ACCESSORIES VACUUM CLEANER EINHELL PLEATER FILTER WITH LID",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909418",
+     "name": "ACCESSORIES VACUUM CLEANER EINHELL DIRT BAG FILTER 20L",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100908923",
+     "name": "ACCESSORIES VACUUM CLEANER EINHELL DUST BAG 12I (5 PCS.)",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100908930",
+     "name": "ACCESSORIES VACUUM CLEANER EINHELL DIRT BAG FILTER 30I (5 PCS.)",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909753",
+     "name": "ACCESSORIES VACUUM CLEANER EINHELL NOZZLES SET 3PCS",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100909722",
+     "name": "ACCESSORIES VACUUM CLEANER EINHELL SUCTION HOSE",
+     "category": "Cleaning"
+    },
+    {
+     "sku": "2080100908947",
+     "name": "+BATTERY EINHELL 18V 2.0AH PXC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909388",
+     "name": "+BATTERY KIT EINHELL 18V 4.0AH PXC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909654",
+     "name": "+CHARGER EINHELL 18V BIVOLT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909708",
+     "name": "+CORDLESS DRILL EINHELL TE-CD 18/2 LI KIT (2X1.5 AH)",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980325",
+     "name": "CORDLESS DRILL EINHELL TE-CD 18/2 LI KIT (2X1.5 AH) + HSS BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909432",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL TE-AG 18/100 LI-SOLO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980394",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL TE-AG 18/100 LI-SOLO + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909067",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL LI KIT TE-AG 18/100",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980400",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL LI KIT TE-AG 18/100 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909562",
+     "name": "+CORDLESS ROTARY HAMMER EINHELL TE-HD 18 LI-SOLO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100908992",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL TE-AG 18/115 LI-SOLO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980448",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL TE-AG 18/115 LI-SOLO + 5 PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909074",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL TE-AG 18/115 LI-KIT (1X3.0 AH)",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980455",
+     "name": "+CORDLESS ANGLE GRINDER EINHELL TE-AG 18/115 LI-KIT (1X3.0 AH) + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909098",
+     "name": "+CORDLESS IMPACT DRILL EINHELLTE-CD 18/48 LI-I (1X2.0 AH)",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980356",
+     "name": "+CORDLESS IMPACT DRILL EINHELL TE-CD 18/48 LI-I (1X2.0 AH) + MASONRY BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909555",
+     "name": "+CORDLESS MULTIFUNCTION TOOL EINHELL VARRITO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100941395",
+     "name": "+CORDLESS SCREWDRIVER EINHELL TC-SD 3.6",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909791",
+     "name": "+CORDLESS LEAF BLOWER EINHELL GE-CL 18 18V LI E-SOLO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909517",
+     "name": "+CORDLESS SHEARS EINHELL GE-CG 18/100 18V LI-SOLO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909715",
+     "name": "+IMPACT DRILL EINHELL TE-ID 750/1 E",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980387",
+     "name": "+IMPACT DRILL EINHELL TE-ID 750/1 E + MASONRY BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100908954",
+     "name": "+ANGLE GRINDER EINHELL TC-AG 115",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980431",
+     "name": "+ANGLE GRINDER EINHELL TC-AG 115/750 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909050",
+     "name": "+ANGLE GRINDER EINHELL TE-AG 115",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980424",
+     "name": "+ANGLE GRINDER EINHELL TE-AG 115 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909043",
+     "name": "+ANGLE GRINDER EINHELL TC-AG 115/750",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100980417",
+     "name": "+ANGLE GRINDER EINHELL TC-AG 115/750 + 5PCS CUTTING DISC KWB BUNDLE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909784",
+     "name": "+CIRCULAR SAW EINHELL TC-CS 1400/1",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909197",
+     "name": "+BENCH DRILL EINHELL TC-BD 630",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909012",
+     "name": "+MULTIFUNCTION TOOL EINHELL TC-MG 220/1 E; EX; BR; 220; 60",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100908879",
+     "name": "+OTP-CUTTING STAND EINHELL TS 125/115",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100909807",
+     "name": "+TABLE SAW EINHELL TC-TS 2025/1 U",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101021232",
+     "name": "SPRAY GUN HAUSMANN ESGS032021 Q1P-CX31-380",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019697",
+     "name": "ROTARY HAMMER HAUSMANN SK RH1806 18MM 650W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019628",
+     "name": "ELECTRIC DRILL HAUSMANN DZ131/HED13 710W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101090153",
+     "name": "ELECTRIC DRILL HAUSMANN DZ131/HED13 710W BUNDLE",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019635",
+     "name": "HEAT GUN HAUSMANN HGHS032021 RF20001",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019642",
+     "name": "IMPACT DRILL HAUSMANN SK CZ132 13MM 710W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101090160",
+     "name": "IMPACT DRILL HAUSMANN SK CZ132 13MM 710W BUNDLE",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019482",
+     "name": "CHOP SAW HAUSMANN HCOS355 PROF.355MM 2300W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019529",
+     "name": "CIRCULAR SAW HAUSMANN HCS190 PROF. 190MM 1300W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019420",
+     "name": "ANGLE GRINDER HAUSMANN SK JM1002 100MM 720W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101090146",
+     "name": "ANGLE GRINDER HAUSMANN SK JM1002 100MM 720W BUNDLE",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101019437",
+     "name": "BLOWER HAUSMANN EBHS032021 CF302E",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101145419",
+     "name": "PLANER HAUSMANN HEP600 YELLOW 600W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101145426",
+     "name": "DEMOLITION HAMMER HAUSMANN HCH25 YELLOW 12500W",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101161068",
+     "name": "JIGSAW HAUSMANN HJS650 YELLOW 650W 25X8X22CM",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101161082",
+     "name": "SANDER HAUSMANN HOS220100 YELLOW 220W 28X10X18CM",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101161099",
+     "name": "PALM ROUTER HAUSMANN HPR6006 YELLOW 600W 20X12X18CM",
+     "category": "Powertools"
+    },
+    {
+     "sku": "2080101021300",
+     "name": "+ELECTRIC SPRAY GUN HAUSMANN HSG-HVLP400/JS-HH15A 800ML",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101021317",
+     "name": "+HEAT GUN HAUSMANN JS-HG12C 2000W WITH LED LIGHT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101021218",
+     "name": "SCB-HEAT GUN HAUSMANN JS-HG12C 2000W WITH LED LIGHT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101021263",
+     "name": "+ELECTRIC BLOWER HAUSMANN JS-EB15B 600W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020884",
+     "name": "+CIRCULAR SAW HAUSMANN SK M1Y-HW01-190 190MM 1300W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020891",
+     "name": "+CORDLESS DRILL HAUSMANN SK HCD108A 10.8V",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020907",
+     "name": "+CUT-OFF SAW HAUSMANN GC3559 2000W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020914",
+     "name": "+CUT-OFF SAW HAUSMANN SK J1G-HW03-355 355MM 2300W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020921",
+     "name": "+DRILL HAUSMANN SK 1201/C2-1201SRECN-420/35 420W CROSS ROTARY HAMMER",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020938",
+     "name": "+IMPACT DRILL HAUSMANN SK CZ131 13MM 600W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020945",
+     "name": "+PLANER HAUSMANN SK YH10-82 900W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101020952",
+     "name": "+ROTARY HAMMER HAUSMANN SK RH1807 18MM 750W",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101019321",
+     "name": "+NUT SETTER MAGNETIC HAUSMANN CT-NS6P8 8MM/45MM CR-V 6PT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101019338",
+     "name": "+SCREWDRIVER HAUSMANN CT-PSS6 PRECISION SET CARBON STEEL 6PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101019345",
+     "name": "+SCREWDRIVER BIT SET HAUSMANN CT-10BS25 25MM PHILIPS DOUBLE END S2 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101019352",
+     "name": "+SCREWDRIVER BIT SET HAUSMANN CT-10DEPBS 45MM PHILIPS DOUBLE END S2 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101019369",
+     "name": "+SCREWDRIVER BIT SET HAUSMANN CT-2DEPBS 65MM PHILIPS DOUBLE END S2 2PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938289",
+     "name": "+BLADE GOLD ELEPHANT BW1102020-30 110X20 ALLOY FOR WOOD",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938296",
+     "name": "+BLADE GOLD ELEPHANT BW1802425-40 180X25 ALLOY FOR WOOD",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938302",
+     "name": "+BLADE GOLD ELEPHANT BW3053230-100 305X30 ALLOY FOR WOOD",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938319",
+     "name": "+BLADE GOLD ELEPHANT BW3553230-60 355X30 ALLOY FOR WOOD",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938326",
+     "name": "+BRUSHES GOLD ELEPHANT BS75M1015 3IN.XM10X1.5 CUP CRIMPED WIRE",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938333",
+     "name": "+BRUSHES GOLD ELEPHANT S75M101550 3IN.X25XM10X1.5 BOWL CUP TWISTED KNOT",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938340",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41A1002516EA 100X2.5X16MM FOR METAL",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938357",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41A1051216 105X1.2X16MM FOR STEEL AND S/S",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938364",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41A1251022 125X1.0X22MM FOR STEEL AND S/S",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938371",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41A1803022EA 180X3.0X22MM FOR METAL",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938388",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41A3503025EA 350X3.0X25MM FOR METAL",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938395",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41AA1002016EA 100X2.0X16MM FOR STEEL AND S/S",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938401",
+     "name": "+DISC CUTTING GOLD ELEPHANT 41AA1051016 105X1.0X16MM FOR S/S AND METAL",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938418",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A10016Y #120D 100X16MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938425",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A10016Y #40D 100X16MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938432",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A10016Y #60D 100X16MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938449",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A10016Y #80D 100X16MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938456",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A12522Y #120D 125X22.2MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938463",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A12522Y #40D 125X22.2MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938470",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A12522Y #60D 125X22.2MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938487",
+     "name": "+DISC FLAP GOLD ELEPHANT 27A12522Y #80D 125X22.2MM",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938494",
+     "name": "+DISC GRINDING GOLD ELEPHANT 27A1006016 100X6.0X16MM FOR METAL",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938500",
+     "name": "+DISC GRINDING GOLD ELEPHANT 27A1006016R 100X6.0X16MM FOR METAL",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938517",
+     "name": "+DISC GRINDING GOLD ELEPHANT 27AA1004016EA 100X4.0X16MM FOR S/S",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938524",
+     "name": "+DISC GRINDING GOLD ELEPHANT 27GC1023016W 4X1/8X5/8 FOR STONE AND GLASS",
+     "category": "Powertool Accessories"
+    },
+    {
+     "sku": "2080100938531",
+     "name": "+DISC GRINDING GOLD ELEPHANT 27WA1023016W 102X3X16MM FOR S/S",
+     "category": "Powertool Accessories"
+    }
+   ]
+  },
+  {
+   "id": "batch-2",
+   "name": "Batch 2",
+   "products": [
+    {
+     "sku": "2080100936988",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 1.5MM METAL 2S",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100936995",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 2MM METAL 2S",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937534",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS 2.5MM METAL 2S",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937008",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 3MM METAL 2S",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937565",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS 3.5MM METAL 2S",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937589",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS 4MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937015",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 4.5MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937022",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 5MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937039",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 6MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937046",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 7MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937602",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS 8MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937053",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS 9MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937527",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS 10MM METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937503",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS (2,3,4,5,6,8MM) 6S METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937480",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS (1-10MM) 10S METAL",
+     "category": "Metal Drill Bit"
+    },
+    {
+     "sku": "2080100937442",
+     "name": "DRILL BIT HAUSMANN LI 3MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937459",
+     "name": "DRILL BIT HAUSMANN LI 4MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937404",
+     "name": "DRILL BIT HAUSMANN LI  5MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937411",
+     "name": "DRILL BIT HAUSMANN LI  6MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937466",
+     "name": "DRILL BIT HAUSMANN LI 7MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937473",
+     "name": "DRILL BIT HAUSMANN LI 8MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100936971",
+     "name": "BIT DRILL HAUSMANN LI  9MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100936940",
+     "name": "BIT DRILL HAUSMANN LI  10MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937435",
+     "name": "DRILL BIT HAUSMANN LI 11MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100936957",
+     "name": "BIT DRILL HAUSMANN LI  12MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100936964",
+     "name": "BIT DRILL HAUSMANN LI  13MM MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937428",
+     "name": "DRILL BIT HAUSMANN LI (4,5,6,8,10MM) 5S MASONRY",
+     "category": "Masonry Drill Bit"
+    },
+    {
+     "sku": "2080100937060",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS-COBALT 1.5MM METAL 2S",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937626",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 2MM METAL 2S",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937077",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS-COBALT 2.5MM METAL 2S",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937084",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS-COBALT 3MM METAL 2S",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937633",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 3.5MM METAL 2S",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937640",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 4MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937091",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS-COBALT 4.5MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937657",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 5MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937664",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 6MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937107",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS-COBALT 7MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937671",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 8MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937114",
+     "name": "BIT DRILL HAUSMANN LI DIN338 HSS-COBALT 9MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937619",
+     "name": "DRILL BIT HAUSMANN LI DIN338 HSS-COBALT 10MM METAL",
+     "category": "Cobalt Drill Bit"
+    },
+    {
+     "sku": "2080100937121",
+     "name": "BIT FORSTNER  HAUSMANN 15MM",
+     "category": "Forstner Bit"
+    },
+    {
+     "sku": "2080100937138",
+     "name": "BIT FORSTNER  HAUSMANN 22MM",
+     "category": "Forstner Bit"
+    },
+    {
+     "sku": "2080100937145",
+     "name": "BIT FORSTNER  HAUSMANN 25MM",
+     "category": "Forstner Bit"
+    },
+    {
+     "sku": "2080100937152",
+     "name": "BIT FORSTNER  HAUSMANN 35MM",
+     "category": "Forstner Bit"
+    },
+    {
+     "sku": "2080100937169",
+     "name": "BIT FORSTNER  HAUSMANN 54MM",
+     "category": "Forstner Bit"
+    },
+    {
+     "sku": "2080100937176",
+     "name": "BIT WOOD FLAT HAUSMANN 16MM HEX SHANK",
+     "category": "Spade/Flat Bit"
+    },
+    {
+     "sku": "2080100937183",
+     "name": "BIT WOOD FLAT HAUSMANN 19MM HEX SHANK",
+     "category": "Spade/Flat Bit"
+    },
+    {
+     "sku": "2080100937190",
+     "name": "BIT WOOD FLAT HAUSMANN 22MM HEX SHANK",
+     "category": "Spade/Flat Bit"
+    },
+    {
+     "sku": "2080100937206",
+     "name": "BIT WOOD FLAT HAUSMANN 25MM HEX SHANK",
+     "category": "Spade/Flat Bit"
+    },
+    {
+     "sku": "2080100937336",
+     "name": "DRILL BIT  HAUSMANN 3MM HEX SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100937343",
+     "name": "DRILL BIT  HAUSMANN 4MM HEX SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100937350",
+     "name": "DRILL BIT  HAUSMANN 5MM HEX SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100937367",
+     "name": "DRILL BIT  HAUSMANN 6MM HEX SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100937398",
+     "name": "DRILL BIT HAUSMANN 8MM HEX SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100937374",
+     "name": "DRILL BIT HAUSMANN 10MM TRIANGLE SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100937381",
+     "name": "DRILL BIT HAUSMANN 12MM TRIANGLE SHANK TIN COATED GLASS",
+     "category": "Ceramic/Glass/Tile Bit"
+    },
+    {
+     "sku": "2080100936926",
+     "name": "BIT  SCREWDRIVER HAUSMANN DOUBLE ENDED PH2X50MM 10s",
+     "category": "Screwdriver Bit"
+    },
+    {
+     "sku": "2080100936933",
+     "name": "BIT  SCREWDRIVER HAUSMANN DOUBLE ENDED PH2X65MM 3s",
+     "category": "Screwdriver Bit"
+    },
+    {
+     "sku": "2080100937770",
+     "name": "NUT SETTER  HAUSMANN M8X50MM",
+     "category": "Nut Setter"
+    },
+    {
+     "sku": "2080100937787",
+     "name": "NUT SETTER  HAUSMANN M8X65MM",
+     "category": "Nut Setter"
+    },
+    {
+     "sku": "2080100937763",
+     "name": "LOCK INSTALLATION KIT HAUSMANN CARBON STEEL 54MM",
+     "category": "Lock Installation Kit"
+    },
+    {
+     "sku": "2080100937213",
+     "name": "BLADE DIAMOND HAUSMANN  105X1.2/2.2X7.5X20 TURBO",
+     "category": "Diamond Blade"
+    },
+    {
+     "sku": "2080100937220",
+     "name": "BLADE DIAMOND HAUSMANN 105X1.0/1.4X7.5X20  SUPER THIN",
+     "category": "Diamond Blade"
+    },
+    {
+     "sku": "2080100937237",
+     "name": "BLADE DIAMOND HAUSMANN 105X1.2/1.7X5X20  CONTINUOUS",
+     "category": "Diamond Blade"
+    },
+    {
+     "sku": "2080100937244",
+     "name": "BLADE DIAMOND HAUSMANN 105X1.2/1.7X7.5X20  SEGMENTED",
+     "category": "Diamond Blade"
+    },
+    {
+     "sku": "2080100937251",
+     "name": "BLADE DIAMOND HAUSMANN 105X1.2/2.2X7.5X20 DE LUXE",
+     "category": "Diamond Blade"
+    },
+    {
+     "sku": "2080100937312",
+     "name": "CUTTING DISC HAUSMANN CDHLX721-60801103 100X2.0X16MM",
+     "category": "Cutting Disc"
+    },
+    {
+     "sku": "2080100937305",
+     "name": "CUTTING DISC HAUSMANN CDHLX721-60801102 100X2.5X16MM",
+     "category": "Cutting Disc"
+    },
+    {
+     "sku": "2080100937329",
+     "name": "CUTTING DISC HAUSMANN CDHLX721-60802350 350X3.0X25MM",
+     "category": "Cutting Disc"
+    },
+    {
+     "sku": "2080100937794",
+     "name": "SUPER THIN CUTTING DISC HAUSMANN CDHLX721-60801100 105X1.2X16MM",
+     "category": "Super Thin Cutting Disc"
+    },
+    {
+     "sku": "2080100937800",
+     "name": "SUPER THIN CUTTING DISC HAUSMANN CDHLX721-60801101 105X1.01X16MM FOR SS AND METAL",
+     "category": "Super Thin Cutting Disc"
+    },
+    {
+     "sku": "2080100937817",
+     "name": "SUPER THIN CUTTING DISC HAUSMANN CDHLX721-60801125 125X1.0X22MM",
+     "category": "Super Thin Cutting Disc"
+    },
+    {
+     "sku": "2080100937725",
+     "name": "FLEXIBLE GRINDING DISC HAUSMANN GDHLX721-60801105 102X3X16MM T-27 FOR STONE",
+     "category": "Grinding Disc"
+    },
+    {
+     "sku": "2080100937732",
+     "name": "FLEXIBLE GRINDING DISC HAUSMANN GDHLX721-60801106 102X3X16MM T-27 FOR METAL",
+     "category": "Grinding Disc"
+    },
+    {
+     "sku": "2080100937749",
+     "name": "GRINDING DISC HAUSMANN GDHLX721-60801104 100X6.0X16MM METAL",
+     "category": "Grinding Disc"
+    },
+    {
+     "sku": "2080100937756",
+     "name": "GRINDING DISC HAUSMANN GDHLX721-60801115 100X4X16MM FOR STAINLESS STEEL",
+     "category": "Grinding Disc"
+    },
+    {
+     "sku": "2080100937268",
+     "name": "CIRCULAR BLADE HAUSMANN ABHLX721-61311002 30 110X20 FOR WOOD",
+     "category": "Circular Saw Blade for Wood"
+    },
+    {
+     "sku": "2080100937275",
+     "name": "CIRCULAR BLADE HAUSMANN ABHLX721-61318009 40 180X25 FOR WOOD",
+     "category": "Circular Saw Blade for Wood"
+    },
+    {
+     "sku": "2080100937688",
+     "name": "FLAP DISC HAUSMANN FDHLX721-80201001 #40D 100X16MM",
+     "category": "Flap Disc"
+    },
+    {
+     "sku": "2080100937695",
+     "name": "FLAP DISC HAUSMANN FDHLX721-80201002 #60D 100X16MM",
+     "category": "Flap Disc"
+    },
+    {
+     "sku": "2080100937701",
+     "name": "FLAP DISC HAUSMANN FDHLX721-80201003 #80D 100X16MM",
+     "category": "Flap Disc"
+    },
+    {
+     "sku": "2080100937718",
+     "name": "FLAP DISC HAUSMANN FDHLX721-80201004 #120D 100X16MM",
+     "category": "Flap Disc"
+    },
+    {
+     "sku": "2080100937282",
+     "name": "CUP BRUSH HAUSMANN BOWL CUP BRUSH-TWIST KNOT",
+     "category": "Cup Brush"
+    },
+    {
+     "sku": "2080100937299",
+     "name": "CUP BRUSH HAUSMANN CUP BRUSH-CRIMPED",
+     "category": "Cup Brush"
+    },
+    {
+     "sku": "2080101161518",
+     "name": "DIAMOND CUP WHEEL HAUSMANN 4IN SINGLE ROW METALLIC SILVER 102X102X25MM",
+     "category": "Diamond Cup Wheel"
+    },
+    {
+     "sku": "2080101161525",
+     "name": "DIAMOND CUP WHEEL HAUSMANN 4IN DOUBLE ROW METALLIC SILVER 102X102X25MM",
+     "category": "Diamond Cup Wheel"
+    },
+    {
+     "sku": "2080101161532",
+     "name": "DIAMOND CUP WHEEL HAUSMANN 4IN TURBO METALLIC SILVER 102X102X25MM",
+     "category": "Diamond Cup Wheel"
+    },
+    {
+     "sku": "2080101161549",
+     "name": "GRINDING WHEEL HAUSMANN HALF DARK GRAY 75X75X20MM",
+     "category": "Grinding Wheel"
+    },
+    {
+     "sku": "2080101161556",
+     "name": "GRINDING WHEEL HAUSMANN FULL DARK GRAY 75X75X20MM",
+     "category": "Grinding Wheel"
+    },
+    {
+     "sku": "2080101161587",
+     "name": "PLANER BLADE HAUSMANN HSS METALLIC SILVER 82X29X3MM",
+     "category": "Planer Blade"
+    },
+    {
+     "sku": "2080101161594",
+     "name": "PLANER BLADE HAUSMANN DISPOSABLE METALLIC SILVER 82X5.5X1.2MM",
+     "category": "Planer Blade"
+    },
+    {
+     "sku": "2080101161600",
+     "name": "JIGSAW BLADE HAUSMANN 8TPI HCS METALLIC SILVER 10X0.8X1.2MM",
+     "category": "Jigsaw Blade"
+    },
+    {
+     "sku": "2080101161617",
+     "name": "JIGSAW BLADE HAUSMANN 6TPI HCS METALLIC SILVER 100X8X1.2CM",
+     "category": "Jigsaw Blade"
+    },
+    {
+     "sku": "2080101161624",
+     "name": "JIGSAW BLADE HAUSMANN 24TPI HCS METALLIC SILVER 100X8X1.2MM",
+     "category": "Jigsaw Blade"
+    },
+    {
+     "sku": "2080101161631",
+     "name": "CHISEL HAUSMANN SDS MAX FLAT BLACK 250X20X20MM",
+     "category": "Chisel"
+    },
+    {
+     "sku": "2080101161648",
+     "name": "CHISEL HAUSMANN SDS MAX POINTED BLACK 250X25X25MM",
+     "category": "Chisel"
+    },
+    {
+     "sku": "2080100937824",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 10.0MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937831",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 2.5MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937848",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 3.0MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937855",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 3.2MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937862",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 5.0MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937879",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 6.5MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937893",
+     "name": "+BIT DRILL HAUSMANN LT HCS YG8 5-PCS SET MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937886",
+     "name": "+BIT DRILL HAUSMANN LT  DIN338 HSS 8.0MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937909",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 10.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937923",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 13.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937930",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 3.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937947",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 4.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937954",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 5.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937961",
+     "name": "+BIT DRILL HAUSMANN LT HCS YG8 5.5MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937978",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 6.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937985",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 6.5MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100937992",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 7.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938005",
+     "name": "+BIT DRILL HAUSMANN LT  HCS YG8 8.0MM MASONRY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938012",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 10.0MM  METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938029",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 10-PCS SET METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938036",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 2.5MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938043",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 3.0MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938050",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 3.2MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938067",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 4.0MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938074",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 4.0MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938081",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 5.0MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938098",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 6.0MM COBALT",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938104",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 6.0MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938111",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 6.5MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938128",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 6-PCS SET METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938135",
+     "name": "+BIT DRILL HAUSMANN LT DIN338 HSS 8.0MM METAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938142",
+     "name": "+DRILL BIT HAUSMANN FH COBALT-M35 HSS 3MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938159",
+     "name": "+DRILL BIT HAUSMANN FH COBALT-M35 HSS 4MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938166",
+     "name": "+DRILL BIT HAUSMANN FH COBALT-M35 HSS 5MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938173",
+     "name": "+DRILL BIT HAUSMANN FH MASONRY 4MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938180",
+     "name": "+DRILL BIT HAUSMANN FH MASONRY 5MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938197",
+     "name": "+DRILL BIT HAUSMANN FH MASONRY 6MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938203",
+     "name": "+DRILL BIT HAUSMANN FH STEEL-M2 HSS 3MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938210",
+     "name": "+DRILL BIT HAUSMANN FH STEEL-M2 HSS 4MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938227",
+     "name": "+DRILL BIT HAUSMANN FH STEEL-M2 HSS 5MM BOX OF 10PCS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938234",
+     "name": "+BLADE DIAMOND HAUSMANN WT 105X1.0/1.4X7.5X20MM  SUPER THIN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938241",
+     "name": "+BLADE DIAMOND HAUSMANN WT 105X1.2/1.7X5X16MM CONTINUOUS RIM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938258",
+     "name": "+BLADE DIAMOND HAUSMANN WT 105X1.2/1.7X7.5X20MM   SEGMENTED",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938265",
+     "name": "+BLADE DIAMOND HAUSMANN WT 105X1.2/2.2X7.5X20MM  DE LUXE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080100938272",
+     "name": "+BLADE DIAMOND HAUSMANN WT 105X1.2/2.2X7X20MM  TURBO",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008752",
+     "name": "NFS-DOOR SEAL HAUSMANN FD B2 RUBBER 1MX39MM WHITE ALU.HOLDER",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008738",
+     "name": "NFS-DOOR SEAL HAUSMANN FD B2 RUBBER1MX39MM BROWN ALU.HOLDER",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008745",
+     "name": "NFS-DOOR SEAL HAUSMANN FD C1 BRUSH 1MX45MM TRANSPARENT PVC HOLDER",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008769",
+     "name": "NFS-DOOR SEAL HAUSMANN FD C1 BRUSH 1MX45MM BROWN PVC HOLDER",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008783",
+     "name": "DOOR SEAL HAUSMANN DHF1123-FYRG03 TRANSPARENT PVC VISIBLE",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008776",
+     "name": "DOOR SEAL HAUSMANN DHF1123-FYRG03 BROWN PVC VISIBLE",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008813",
+     "name": "DOOR SEAL HAUSMANN DHF1123-OC-1 BLACK OXFORD CLOTH 600D & EPE VISIBLE",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008790",
+     "name": "DOOR SEAL HAUSMANN DHF1123-OC-1 GREY OXFORD CLOTH 600D & EPE VISIBLE",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008806",
+     "name": "DOOR SEAL HAUSMANN DHF1123-OC-1 BROWN OXFORD CLOTH 600D & EPE VISIBLE",
+     "category": "Door Seal"
+    },
+    {
+     "sku": "2080101008400",
+     "name": "DOOR CLOSER HAUSMANN DHO1123-103CDC 54.5X10.9X4CM SILVER ALUMINIUM",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008417",
+     "name": "DOOR CLOSER HAUSMANN DHO1123-FR40 29.6X13.8X8.4CM GREY IRON",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008431",
+     "name": "DOOR CLOSER HAUSMANN DHO1123-FR50 29.6X13.8X8.4CM GREY IRON",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008349",
+     "name": "DOOR CLOSER HAUSMANN OS #602 25-45KG SILVER",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008332",
+     "name": "DOOR CLOSER HAUSMANN OS #603 40-65KG SILVER",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008356",
+     "name": "DOOR CLOSER HAUSMANN OS #604 60-85KG SILVER",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008363",
+     "name": "DOOR CLOSER HAUSMANN DHO0423-602 25-45KG 148X37X57.5MM BLACK ALUMINUM",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008370",
+     "name": "DOOR CLOSER HAUSMANN DHO0423-603 40-65KG 186X44.5X67MM BLACK ALUMINUM",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008387",
+     "name": "DOOR CLOSER HAUSMANN DHO0423-604 60-85KG 223X44.5X72.5MM BLACK ALUMINUM",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008394",
+     "name": "DOOR CLOSER HAUSMANN GY WNS-02 25KG ALUMINUM",
+     "category": "Door Closer"
+    },
+    {
+     "sku": "2080101008042",
+     "name": "BARREL BOLT HAUSMANN C646-1.5 AB 33X58MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008059",
+     "name": "BARREL BOLT HAUSMANN C646-1.5 BSN 33X58MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008103",
+     "name": "BARREL BOLT HAUSMANN DHW1022-C646-1.5IN. MATTE BLACK ZINC ALLOY",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008035",
+     "name": "BARREL BOLT HAUSMANN C605-2 AB 32X62MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008011",
+     "name": "BARREL BOLT HAUSMANN C605-2 BSN 32X62MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008097",
+     "name": "BARREL BOLT HAUSMANN DHW1022-C605-2IN. MATTE BLACK ZINC ALLOY+STEEL",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101007977",
+     "name": "BARREL BOLT HAUSMANN C605-2.5 AB 33X74MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101007984",
+     "name": "BARREL BOLT HAUSMANN C605-2.5 BSN 33X74MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008080",
+     "name": "BARREL BOLT HAUSMANN DHW1022-C605-2.5IN. MATTE BLACK ZINC ALLOY+STEEL",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101007960",
+     "name": "BARREL BOLT HAUSMANN C605-3 AB 33X87MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008004",
+     "name": "BARREL BOLT HAUSMANN C605-3 BSN 33X87MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008073",
+     "name": "BARREL BOLT HAUSMANN DHW1022-C605-3 MATTE BLACK ZINC ALLOY+STEEL",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101007991",
+     "name": "BARREL BOLT HAUSMANN C605-4 AB 33X112MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008028",
+     "name": "BARREL BOLT HAUSMANN C605-4 BSN 33X112MM",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008066",
+     "name": "BARREL BOLT HAUSMANN DHW1022-C605-4 MATTE BLACK ZINC ALLOY+STEEL",
+     "category": "Barrel Bolt"
+    },
+    {
+     "sku": "2080101008141",
+     "name": "DOOR CATCH HAUSMANN C758 AB",
+     "category": "Door Catch | Magnetic Door Catch"
+    },
+    {
+     "sku": "2080101008158",
+     "name": "DOOR CATCH HAUSMANN C758 BSN",
+     "category": "Door Catch | Magnetic Door Catch"
+    },
+    {
+     "sku": "2080101008165",
+     "name": "DOOR CATCH HAUSMANN DHW1022-C758 MATTE BLACK ZINC ALLOY+STEEL",
+     "category": "Door Catch | Magnetic Door Catch"
+    },
+    {
+     "sku": "2080101008172",
+     "name": "MAGNETIC DOOR CATCH HAUSMANN C5312 AB 40X73MM",
+     "category": "Door Catch | Magnetic Door Catch"
+    },
+    {
+     "sku": "2080101008189",
+     "name": "MAGNETIC DOOR CATCH HAUSMANN C5312 BSN 40X73MM",
+     "category": "Door Catch | Magnetic Door Catch"
+    },
+    {
+     "sku": "2080101008196",
+     "name": "MAGNETIC DOOR CATCH HAUSMANN DHW1022-C5312 MATTE BLACK ZINC ALLOY",
+     "category": "Door Catch | Magnetic Door Catch"
+    },
+    {
+     "sku": "2080101008264",
+     "name": "DOOR CHAIN HAUSMANN C1100 AB",
+     "category": "Door Chain | Door Chain and Bolt"
+    },
+    {
+     "sku": "2080101029160",
+     "name": "DOOR CHAIN HAUSMANN C1100 BSN",
+     "category": "Door Chain | Door Chain and Bolt"
+    },
+    {
+     "sku": "2080101008288",
+     "name": "DOOR CHAIN HAUSMANN DHW1022-C1100 MATTE BLACK ZINC ALLOY",
+     "category": "Door Chain | Door Chain and Bolt"
+    },
+    {
+     "sku": "2080101008257",
+     "name": "DOOR CHAIN AND BOLT HAUSMANN C715 AB",
+     "category": "Door Chain | Door Chain and Bolt"
+    },
+    {
+     "sku": "2080101008240",
+     "name": "DOOR CHAIN AND BOLT HAUSMANN C715 BSN",
+     "category": "Door Chain | Door Chain and Bolt"
+    },
+    {
+     "sku": "2080101008271",
+     "name": "DOOR CHAIN AND BOLT HAUSMANN DHW1022-C715 MATTE BLACK ZINC ALLOY",
+     "category": "Door Chain | Door Chain and Bolt"
+    },
+    {
+     "sku": "2080101008646",
+     "name": "DOOR GUARD HAUSMANN C909 AB 107X62MM",
+     "category": "Door Guard"
+    },
+    {
+     "sku": "2080101008653",
+     "name": "DOOR GUARD HAUSMANN C909 BSN 107X62MM",
+     "category": "Door Guard"
+    },
+    {
+     "sku": "2080101008660",
+     "name": "DOOR GUARD HAUSMANN DHW1022-C909 MATTE BLACK ZINC ALLOY",
+     "category": "Door Guard"
+    },
+    {
+     "sku": "2080101008882",
+     "name": "DOOR STOPPER HAUSMANN C584 AB",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008899",
+     "name": "DOOR STOPPER HAUSMANN C584 BSN",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008929",
+     "name": "DOOR STOPPER HAUSMANN DHW1022-C584 MATTE BLACK ZINC ALLOY",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008837",
+     "name": "DOOR STOPPER HAUSMANN C837 AB",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008851",
+     "name": "DOOR STOPPER HAUSMANN C837 BSN",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008912",
+     "name": "DOOR STOPPER HAUSMANN DHW1022-C837 MATTE BLACK ZINC ALLOY",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008875",
+     "name": "DOOR STOPPER HAUSMANN C884 AB 45X27MM",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008868",
+     "name": "DOOR STOPPER HAUSMANN C884 BSN 45X27MM",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101008905",
+     "name": "DOOR STOPPER HAUSMANN DHW1022-C884 MATTE BLACK ZINC ALLOY",
+     "category": "Door Stopper"
+    },
+    {
+     "sku": "2080101066509",
+     "name": "DOOR VIEWER HAUSMANN 180DEG 35-60MM 14MM MB",
+     "category": "Door Viewer"
+    },
+    {
+     "sku": "2080101066493",
+     "name": "DOOR VIEWER HAUSMANN 180DEG 35-60MM 14MM BSN",
+     "category": "Door Viewer"
+    },
+    {
+     "sku": "2080101066486",
+     "name": "DOOR VIEWER HAUSMANN 180DEG 35-60MM 14MM AB",
+     "category": "Door Viewer"
+    },
+    {
+     "sku": "2080101008998",
+     "name": "WINDOW LATCH HAUSMANN ZHC720D AB",
+     "category": "Window Latch"
+    },
+    {
+     "sku": "2080101009001",
+     "name": "WINDOW LATCH HAUSMANN ZHC720D BSN",
+     "category": "Window Latch"
+    },
+    {
+     "sku": "2080101009018",
+     "name": "WINDOW LATCH HAUSMANN DHW1022-C720D MATTE BLACK ZINC ALLOY",
+     "category": "Window Latch"
+    },
+    {
+     "sku": "2080101009049",
+     "name": "WINDOW LOCK HAUSMANN C862 AB",
+     "category": "Window Lock"
+    },
+    {
+     "sku": "2080101009032",
+     "name": "WINDOW LOCK HAUSMANN C862 BSN",
+     "category": "Window Lock"
+    },
+    {
+     "sku": "2080101009056",
+     "name": "WINDOW LOCK HAUSMANN DHW1022-C862 MATTE BLACK ZINC ALLOY",
+     "category": "Window Lock"
+    },
+    {
+     "sku": "2080101008547",
+     "name": "SCB-FLUSH BOLT HAUSMANN ZHC711-10IN. AB",
+     "category": "Flush Bolt"
+    },
+    {
+     "sku": "2080101018997",
+     "name": "PANIC EXIT BAR HAUSMANN PHO0122 1510P PUSH TYPE 17X9X105CM SILVER STEEL BAR 1050MM",
+     "category": "Exit Bar"
+    },
+    {
+     "sku": "2080101019000",
+     "name": "PANIC EXIT HANDLE HAUSMANN PHO0122 016F FOR 1510 SERIES 18X8X6.35CM SILVER ZINC",
+     "category": "Exit Bar"
+    },
+    {
+     "sku": "2080101008684",
+     "name": "+DOOR HOLDER HAUSMANN ZHC898L AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008677",
+     "name": "+DOOR HOLDER HAUSMANN ZHC898L BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008943",
+     "name": "+DOOR STOPPER HAUSMANN DHW1022-C898L MATTE BLACK ZINC ALLOY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008820",
+     "name": "+DOOR STOPPER HAUSMANN ZHC830 AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008844",
+     "name": "+DOOR STOPPER HAUSMANN ZHC830 BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008936",
+     "name": "+DOOR STOPPER HAUSMANN DHW1022-C830 MATTE BLACK ZINC ALLOY",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008974",
+     "name": "+DOOR VIEWER HAUSMANN OI 1012/35-55 12MM SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008981",
+     "name": "+DOOR VIEWER HAUSMANN OI 1012/35-55 12MM AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008110",
+     "name": "+BARREL BOLT HAUSMANN C605-6 AB 33X162MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008127",
+     "name": "+BARREL BOLT HAUSMANN C605-6 BSN 33X162MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008134",
+     "name": "+BARREL BOLT HAUSMANN C605-6 SC 33X162MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008226",
+     "name": "+MAGNETIC DOOR CATCH HAUSMANN C891 BROWN 45X75MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008233",
+     "name": "+MAGNETIC DOOR CATCH HAUSMANN C5312 SC 40X73MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008509",
+     "name": "+FLANGE HAUSMANN C900-15MMD CHROME",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008493",
+     "name": "+FLANGE HAUSMANN C900-19MMD CHROME",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008516",
+     "name": "+FLANGE HAUSMANN C900-25MMD CHROME",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008486",
+     "name": "+FLANGE SLICK C900-15MMD CHROME",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008530",
+     "name": "+FLANGE SLICK C900-19MMD CHROME",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008523",
+     "name": "+FLANGE SLICK C900-25MMD CHROME",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008950",
+     "name": "+DOOR STOPPER HAUSMANN C885 AB 79X39MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008967",
+     "name": "+DOOR STOPPER HAUSMANN C885 BSN 78X39MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101009063",
+     "name": "+DOOR STOPPER HAUSMANN C831 SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008202",
+     "name": "+DOOR CATCH HAUSMANN C5307 AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008219",
+     "name": "+DOOR CATCH HAUSMANN C5307 BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008295",
+     "name": "+DOOR CHAIN HAUSMANN ZHC905 AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008301",
+     "name": "+DOOR CHAIN HAUSMANN ZHC905 BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008318",
+     "name": "+DOOR CHAIN HAUSMANN ZHC905 SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008325",
+     "name": "+DOOR CHAIN HAUSMANN C1094 SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008448",
+     "name": "+COAT HOOK HAUSMANN C738 AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008455",
+     "name": "+COAT HOOK HAUSMANN C738 BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008479",
+     "name": "+COAT HOOK HAUSMANN C809 AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008462",
+     "name": "+COAT HOOK HAUSMANN C809 BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008578",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-6IN. AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008585",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-6IN. BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008639",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-6IN. SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008554",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-8IN. AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008592",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-8IN. BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008608",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-8IN. SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008561",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-10IN. AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008622",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-10IN. BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008615",
+     "name": "+FLUSH BOLT HAUSMANN ZHC711-10IN. SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008691",
+     "name": "+DOOR HOLDER HAUSMANN ZHC898L SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008707",
+     "name": "+DOOR LATCH HAUSMANN ZHC717 AB",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008714",
+     "name": "+DOOR LATCH HAUSMANN ZHC717 BSN",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101008721",
+     "name": "+DOOR LATCH HAUSMANN ZHC717 SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101009025",
+     "name": "+WINDOW LATCH HAUSMANN ZHC720D SC",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101021959",
+     "name": "+FLOOR HINGE HAUSMANN OS FR39",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078861",
+     "name": "COAT HOOK HAUSMANN C744 SATIN NICKEL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078854",
+     "name": "COAT HOOK HAUSMANN C744 ANTIQUE BRASS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078847",
+     "name": "COAT HOOK HAUSMANN C815 SATIN NICKEL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078830",
+     "name": "COAT HOOK HAUSMANN C815 ANTIQUE BRASS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078823",
+     "name": "DOOR CATCH HAUSMANN C5313 SATIN NICKEL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078816",
+     "name": "DOOR CATCH HAUSMANN C5313 ANTIQUE BRASS",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101078809",
+     "name": "DOOR CHAIN HAUSMANN A1100 SATIN CHROME",
+     "category": "Phased Out"
+    }
+   ]
+  },
+  {
+   "id": "batch-3",
+   "name": "Batch 3",
+   "products": [
+    {
+     "sku": "2080101018515",
+     "name": "PADLOCK SOTER BC9020 20MM BRASS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018522",
+     "name": "PADLOCK SOTER BC9025 25MM BRASS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018539",
+     "name": "PADLOCK SOTER BC9030 30MM BRASS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018546",
+     "name": "PADLOCK SOTER BC9040 40MM BRASS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018553",
+     "name": "PADLOCK SOTER BC9050 50MM BRASS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018560",
+     "name": "PADLOCK SOTER BC9060 60MM BRASS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018577",
+     "name": "NFS PADLOCK SOTER PSB1119 BC9020*2 20MM BRASS 2PCS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018584",
+     "name": "NFS PADLOCK SOTER PSB1119 BC9025*2 25MM BRASS 2PCS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018591",
+     "name": "NFS PADLOCK SOTER PSB1119 BC9030*2 30MM BRASS 2PCS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018607",
+     "name": "NFS PADLOCK SOTER PSB1119 BC9040*2 40MM BRASS 2PCS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018614",
+     "name": "NFS PADLOCK SOTER PSB1119 BC9020*4 20MM BRASS 4PCS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018621",
+     "name": "NFS PADLOCK SOTER PSB1119 BC9040*4 40MM BRASS 4PCS",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018638",
+     "name": "PADLOCK SOTER PSB1119 BC9030L 30MM BRASS LONG SHACKLE",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018645",
+     "name": "PADLOCK SOTER PSB1119 BC9040L 40MM BRASS LONG SHACKLE",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018652",
+     "name": "PADLOCK SOTER PSB1119 BC9050L 50MM BRASS LONG SHACKLE",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018669",
+     "name": "PADLOCK SOTER QC0230 LAMINATED 30MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018676",
+     "name": "PADLOCK SOTER QC0240 LAMINATED 40MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018683",
+     "name": "PADLOCK SOTER QC0250 LAMINATED 50MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018690",
+     "name": "PADLOCK SOTER LS3240 DISC MECHANISM IRON 40MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018706",
+     "name": "PADLOCK SOTER LS3250 DISC MECHANISM IRON 50MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018713",
+     "name": "PADLOCK SOTER LS3260 DISC MECHANISM IRON 60MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018720",
+     "name": "PADLOCK SOTER LS3240L LONG SHACKLE DISC MECHANISM IRON 40MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018737",
+     "name": "PADLOCK SOTER LS3250L LONG SHACKLE DISC MECHANISM IRON 50MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018744",
+     "name": "PADLOCK SOTER LS3260L LONG SHACKLE DISC MECHANISM IRON 60MM",
+     "category": "Padlocks"
+    },
+    {
+     "sku": "2080101018751",
+     "name": "BOX CASH SOTER CB-15 80X150X120MM MATT BLACK",
+     "category": "Cash Box"
+    },
+    {
+     "sku": "2080101018768",
+     "name": "BOX CASH SOTER CB-25 90X250X180MM MATT BLACK",
+     "category": "Cash Box"
+    },
+    {
+     "sku": "2080101018775",
+     "name": "NFS-STORAGE KEY SOTER STEEL BLACK WALL MOUNTABLE",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018782",
+     "name": "VAULT ELECTRONIC SOTER VSS1019 E4501E 200X310X200",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018799",
+     "name": "VAULT ELECTRONIC SOTER VSS1019 E4505E 500X350X310",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018805",
+     "name": "VAULT ELECTRONIC SOTER VSS1019 195-RE 195X437X380 HOTEL",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018812",
+     "name": "VAULT ELECTRONIC SOTER VS0120 E4502E 250X350X250",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018829",
+     "name": "VAULT ELECTRONIC SOTER VS0120 E4506E 270X430X350",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018836",
+     "name": "VAULT FIRE SOTER RATED VSS0820 FP1801E 354X496X390MM",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018843",
+     "name": "VAULT FIRE RATED SOTER VSS0820 FP1802E 530X460X470MM",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018850",
+     "name": "VAULT FIRE RATED SOTER VSS0820 FP1803E 600X480X470MM",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101161501",
+     "name": "VAULT ELECTRONIC SOTER F4202S FINGER PRINT MATTE BLACK 25X35X25CM",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101161495",
+     "name": "VAULT MECHANICAL SOTER M0104K KEYED MATTE BLACK 25X35X25CM",
+     "category": "Vaults"
+    },
+    {
+     "sku": "2080101018959",
+     "name": "+SAFETY VAULT HAUSMANN 250X350X250MM 25BM MECHANICAL",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018973",
+     "name": "+SAFETY VAULT HAUSMANN 600X460X470MM YB-530A FIRE RATED",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018980",
+     "name": "+SAFETY VAULT HAUSMANN 770X500X490MM YB-700A FIRE RATED",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018911",
+     "name": "+SAFETY VAULT FIRST ALERT 2096F-BD 2.10CU.FT. FIRERATED AND WATERPROOF 500X342X352MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018928",
+     "name": "+SAFETY VAULT FIRST ALERT 2087F-BD 0.94CU.FT. FIRERATED AND WATERPROOF 327X263X311MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018935",
+     "name": "+SAFETY VAULT FIRST ALERT 2092F-BD 1.31CU.FT. FIRERATED AND WATERPROOF 346X336X317MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018867",
+     "name": "+NFS-VAULT ELECTRONIC SOTER 25-EZ 250X350X250MM MATT BLACK",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018874",
+     "name": "+NFS-VAULT ELECTRONIC SOTER 27-EZ 270X430X350MM MATT BLACK",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018881",
+     "name": "+NFS VAULT FIRE RATED SOTER VSS1019 YB-350A 355X496X390 COMBINATION SAFE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018898",
+     "name": "+NFS VAULT FIRE RATED SOTER VSS1019 YB-530A 530X460X470COMBINATION SAFE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018904",
+     "name": "+NFS VAULT FIRE RATED SOTER VSS1019 YB-600A 600X480X470 COMBINATION SAFE",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018942",
+     "name": "+SAFETY CHEST FIRST ALERT 2030F 0.39CU.FT. FIRERATED AND WATERPROOF 324X413X228MM",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101018966",
+     "name": "+SAFETY VAULT HAUSMANN 380X495X390MM YB-350AS FIRE RATED",
+     "category": "Phased Out"
+    },
+    {
+     "sku": "2080101066172",
+     "name": "CURTAIN ROD SLICK WC001 9/11MM 70-120CM WHITE",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066189",
+     "name": "CURTAIN ROD SLICK WC001 9/11MM 70-120CM GOLD",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066196",
+     "name": "CURTAIN ROD SLICK WC001 9/11MM 70-120CM CHROME",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066219",
+     "name": "CURTAIN ROD SLICK WF009 16/19MM 120-210CM SATIN NICKEL",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066226",
+     "name": "CURTAIN ROD SLICK WF009 16/19MM 120-210CM ANTIQUE BRASS",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066233",
+     "name": "CURTAIN ROD SLICK WF025 16/19MM 120-210CM SATIN NICKEL",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066240",
+     "name": "CURTAIN ROD SLICK WF025 16/19MM 120-210CM ANTIQUE BRASS",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066257",
+     "name": "CURTAIN ROD SLICK WF027 16/19MM 120-210CM SATIN NICKEL",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101066264",
+     "name": "CURTAIN ROD SLICK WF027 16/19MM 120-210CM ANTIQUE BRASS",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101179148",
+     "name": "SHOWER CURTAIN ROD SLICK SCR-102 WHITE STEEL",
+     "category": "Curtain Rods"
+    },
+    {
+     "sku": "2080101145556",
+     "name": "CURTAIN SLICK 55X85IN SHEER CLOUD WHISPE WHITE XL-13",
+     "category": "Curtains"
+    },
+    {
+     "sku": "2080101145563",
+     "name": "CURTAIN SLICK 55X85IN SEMI-BLACKOUT BRIGHT PEARL WHITE XL-269",
+     "category": "Curtains"
+    },
+    {
+     "sku": "2080101145570",
+     "name": "CURTAIN SLICK 55X85IN SEMI-BLACKOUT MORNING MIST LIGHT GRAY XL-269",
+     "category": "Curtains"
+    },
+    {
+     "sku": "2080101145587",
+     "name": "CURTAIN SLICK 55X85IN SEMI-BLACKOUT STORM GRAY DARK GRAY XL-269",
+     "category": "Curtains"
+    },
+    {
+     "sku": "2080101145594",
+     "name": "CURTAIN SLICK 55X85IN SEMI-BLACKOUT WARM SAND BEIGE XL-269",
+     "category": "Curtains"
+    },
+    {
+     "sku": "2080101145600",
+     "name": "CURTAIN SLICK 55X85IN SEMI-BLACKOUT DEEP OCEAN DARK BLUE XL-269",
+     "category": "Curtains"
+    },
+    {
+     "sku": "2080101066202",
+     "name": "TENSION ROD SLICK WC009 10/13MM 120-200CM ALUMINUM PVC WHITE",
+     "category": "Tension Rods"
+    },
+    {
+     "sku": "2080100989465",
+     "name": "NFS-TUBE STAINLESS SLICK GS1119 GS 12.7X0.5X3100M SS201 ROUND",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080100989489",
+     "name": "NFS-TUBE STAINLESS SLICK GS1119 GS 19.1X0.5X3100M SS201 ROUND",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080100989472",
+     "name": "NFS-TUBE STAINLESS SLICK GS1119 GS 25.4X0.5X3100M SS201 ROUND",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080101078793",
+     "name": "TUBE STAINLESS SLICK GG 12.7X0.5X3100M",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080101087702",
+     "name": "TUBE STAINLESS SLICK SQ 15X30X.5X3000MM OVAL CHROME ANTIQUE",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080101087689",
+     "name": "TUBE STAINLESS SLICK SQ 25X.5X3000MM RND.CHROME",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080101087672",
+     "name": "TUBE STAINLESS SLICK SQ 19X0.5X3000MM RND.CHROME",
+     "category": "Stainless Tubes"
+    },
+    {
+     "sku": "2080101066028",
+     "name": "BRACKET SLICK WB005 16/19MM PLATED 2S SATIN NICKEL",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101066158",
+     "name": "BRACKET SLICK WB005 16/19MM PLATED 2S ANTIQUE BRASS",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101115061",
+     "name": "BRACKET SLICK WBD008-19 19MM DOUBLE SATIN NICKEL",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101115092",
+     "name": "BRACKET SLICK WBD008-25 25MM DOUBLE SATIN NICKEL",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101115115",
+     "name": "BRACKET SLICK WBD008-25 25MM SATIN NICKEL",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101115139",
+     "name": "BRACKET SLICK WBD008-25 25MM ANTIQUE BRASS",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101066165",
+     "name": "CURTAIN RING SLICK WR006 16/19MM PLATED WITH CLIP 10S",
+     "category": "Brackets and Rings"
+    },
+    {
+     "sku": "2080101114361",
+     "name": "FLANGE SLICK RFC12 12MM CLOSE STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114736",
+     "name": "FLANGE SLICK RFC19 19MM CLOSE STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114859",
+     "name": "FLANGE SLICK RFC25 25MM CLOSE STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114880",
+     "name": "FLANGE SLICK HFR12 12MM OPEN STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114897",
+     "name": "FLANGE SLICK HFR19 19MM OPEN STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114903",
+     "name": "FLANGE SLICK HFR25 25MM OPEN STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114910",
+     "name": "FLANGE SLICK HFO OVAL ALUMINUM 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114934",
+     "name": "ACORN ENDS SLICK AE12 12MM SILVER 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114965",
+     "name": "ACORN ENDS SLICK AE19 19MM SILVER 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101114996",
+     "name": "ACORN ENDS SLICK AE25 25MM SILVER 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101115016",
+     "name": "CENTER POST SLICK CP12 12MM STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101115047",
+     "name": "CENTER POST SLICK CP19 19MM STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101115054",
+     "name": "CENTER POST SLICK CP25 25MM STAINLESS STEEL 2S",
+     "category": "Flanges"
+    },
+    {
+     "sku": "2080101078779",
+     "name": "CURTAIN ACCS SLICK GS TM-C 19MM CHROME",
+     "category": "Misc"
+    },
+    {
+     "sku": "2080101078755",
+     "name": "CURTAIN ACCS SLICK GS TM-C 19MM GOLD",
+     "category": "Misc"
+    },
+    {
+     "sku": "2080100989625",
+     "name": "+NFS-RAIL MODULAR SLICK TR16180PH 16X1800MM CHROME TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989632",
+     "name": "+NFS-RAIL MODULAR SLICK TR16360PH 16X3600MM CHROME TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989649",
+     "name": "+NFS-RAIL MODULAR SLICK TR19180PH 19X1800MM CHROME TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989656",
+     "name": "+NFS-RAIL MODULAR SLICK TR25180PH 25X1800MM CHROME TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989663",
+     "name": "+NFS-RAIL MODULAR SLICK WR16180PH 16X1800MM WHITE TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989687",
+     "name": "+NFS-RAIL MODULAR SLICK WR16360PH 16X3600MM WHITE TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989564",
+     "name": "+NFS-POWDER COATED ROD SLICK WR19180PH 19MMX1800MM WHITE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989571",
+     "name": "+NFS-POWDER COATED ROD SLICK WR19360PH 19MMX3600MM WHITE",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989588",
+     "name": "+NFS-POWDER COATED ROD SLICK WR25180PH 25MMX1800MM WHITE",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989601",
+     "name": "+NFS-POWDER COATED ROD SLICK WR25360PH 25MMX3600MM WHITE",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989618",
+     "name": "+NFS-RAIL MODULAR SLICK BR16180PH 16X1800MM BLACK TUBE (WITH 2 STICKER)",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989694",
+     "name": "+NFS-RAIL MODULAR TUBE SLICK BR19180PH 19MMX1800MM BLACK",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989700",
+     "name": "+NFS-RAIL MODULAR TUBE SLICK BR19360PH 19MMX3600MM BLACK",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989717",
+     "name": "+NFS-RAIL MODULAR TUBE SLICK BR25180PH 25MMX1800MM BLACK",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100989724",
+     "name": "+NFS-RAIL MODULAR TUBE SLICK BR25360PH 25MMX3600MM BLACK",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080101127521",
+     "name": "NFS-RAIL MODULAR SLICK 19X1800MM CRM TUBE W/2 STICKER",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080101127729",
+     "name": "NFS-RAIL MODULAR SLICK TR16360PH 16X3600MM CHROME",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080101127576",
+     "name": "NFS-POWDER COATED SLICK S WR19360PH 19MMX3600MM WHITE",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080101128740",
+     "name": "NFS-RAIL MODULAR SLICK BR25360PH 25MMX3600MM BLACK",
+     "category": "Newly Phased Out"
+    },
+    {
+     "sku": "2080100990539",
+     "name": "+NFS-ROD MODULAR SLICK CFF16PH 16MM CHROME FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990546",
+     "name": "+NFS-ROD MODULAR SLICK CFF19PH 19MM CHROME FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990553",
+     "name": "+NFS-ROD MODULAR SLICK CFF25PH 25MM CHROME FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990614",
+     "name": "+NFS-ROD MODULAR SLICK WFF16PH 16MM WHITE FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990621",
+     "name": "+NFS-ROD MODULAR SLICK WFF19PH 19MM WHITE FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990638",
+     "name": "+NFS-ROD MODULAR SLICK WFF25PH 25MM WHITE FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990430",
+     "name": "+NFS-ROD MODULAR SLICK BFF16PH 16MM BLACK FITTINGS ROUND FLANGES PK2",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990362",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFF19PH 19MM ROUND FLANGES BLACK",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990379",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFF25PH 25MM ROUND FLANGES BLACK",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990669",
+     "name": "+POWDER COATED FITTINGS SLICK WFF19 19MM ROUND FLANGES WHITE",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990676",
+     "name": "+POWDER COATED FITTINGS SLICK WFF25PH 25MM ROUND FLANGES WHITE",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080101126371",
+     "name": "NFS-ROD MODULAR SLICK BFF16PH 16MM BLACK FITTINGS",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080101131245",
+     "name": "NFS-ROD MDLR FTTNGS SLICK BFF19PH 19MM ROUND FLANGES BLK",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080101131252",
+     "name": "NFS-ROD MODULAR SLICK WFF25PH 25MM WHT ROUND FLANGES",
+     "category": "Round Flanges"
+    },
+    {
+     "sku": "2080100990508",
+     "name": "+NFS-ROD MODULAR SLICK CFF016PH 16MM CHROME FITTINGS OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990515",
+     "name": "+NFS-ROD MODULAR SLICK CFF019PH 19MM CHROME FITTINGS OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990522",
+     "name": "+NFS-ROD MODULAR SLICK CFF025PH 25MM CHROME FITTINGS OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990607",
+     "name": "+NFS-ROD MODULAR SLICK WFF016PH 16MM WHITE FITTINGS OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100989540",
+     "name": "+NFS-POWDER COATED FITTINGS SLICK WFFO19PH 19MM OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100989557",
+     "name": "+NFS-POWDER COATED FITTINGS SLICK WFFO25PH 25MM OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990423",
+     "name": "+NFS-ROD MODULAR SLICK BFF016PH 16MM BLACK FITTINGS OVAL FLANGES PK2",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990386",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFFO19PH 19MM OVAL FLANGES BLACK",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990393",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFFO25PH 25MM OVAL FLANGES BLACK",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080101131269",
+     "name": "NFS-ROD MODULAR SLICK CFF016PH 16MM CRM OVAL FLANGES",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080101126012",
+     "name": "NFS-ROD MODULAR SLICK CFF019PH 19MM CHROME FITTINGS",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080101132143",
+     "name": "NFS-POWDER COATED SLICK WFFO19PH 19MM OVAL FLANGES",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080101128306",
+     "name": "NFS-ROD MODULAR SLICK BFFO19PH 19MM OVAL FLANGES",
+     "category": "Oval Flanges"
+    },
+    {
+     "sku": "2080100990478",
+     "name": "+NFS-ROD MODULAR SLICK CFE16PH 16MM CHROME FITTINGS PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990485",
+     "name": "+NFS-ROD MODULAR SLICK CFE19PH 19MM CHROME FITTINGS PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990492",
+     "name": "+NFS-ROD MODULAR SLICK CFE25PH 25MM CHROME FITTINGS PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990591",
+     "name": "+NFS-ROD MODULAR SLICK WFE16PH 16MM WHITE FITTINGS PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100989526",
+     "name": "+NFS-POWDER COATED FITTINGS SLICK WFE19PH 19MM PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100989533",
+     "name": "+NFS-POWDER COATED FITTINGS SLICK WFE25PH 25MM PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990416",
+     "name": "+NFS-ROD MODULAR SLICK BFE16PH 16MM BLACK FITTINGS PILLAR ENDS PK2",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990348",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFE19PH 19MM PILLAR ENDS BLACK",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990355",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFE25PH 25MM PILLAR ENDS BLACK",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080101126029",
+     "name": "NFS-ROD MODULAR SLICK CFE25PH 25MM CHROME FITTINGS",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080101126005",
+     "name": "NFS-ROD MODULAR FTNG SLICK BFE19PH 19MM PILLAR ENDS BLK",
+     "category": "Pillar Ends"
+    },
+    {
+     "sku": "2080100990447",
+     "name": "+NFS-ROD MODULAR SLICK CFC16PH 16MM CHROME FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990454",
+     "name": "+NFS-ROD MODULAR SLICK CFC19PH 19MM CHROME FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990461",
+     "name": "+NFS-ROD MODULAR SLICK CFC25PH 25MM CHROME FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990560",
+     "name": "+NFS-ROD MODULAR SLICK WFC16PH 16MM WHITE FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990577",
+     "name": "+NFS-ROD MODULAR SLICK WFC19PH 19MM WHITE FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990584",
+     "name": "+NFS-ROD MODULAR SLICK WFC25PH 25MM WHITE FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990409",
+     "name": "+NFS-ROD MODULAR SLICK BFC16PH 16MM BLACK FITTINGS CENTRE PILLAR PK1",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100989731",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFC19PH 19MM CENTRE PILLAR BLACK",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100989748",
+     "name": "+NFS-ROD MODULAR FITTINGS SLICK BFC25PH 25MM CENTRE PILLAR BLACK",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990645",
+     "name": "+POWDER COATED FITTINGS SLICK WCF19PH 19MM CENTRE PILLAR WHITE",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100990652",
+     "name": "+POWDER COATED FITTINGS SLICK WCF25PH 25MM CENTRE PILLAR WHITE",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080101127743",
+     "name": "NFS-ROD MODULAR SLICK WFC16PH 16MM WHITE FITTINGS",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080101127736",
+     "name": "NFS-ROD MODULAR SLICK WFC25PH 25MM WHITE FITTINGS",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080101133829",
+     "name": "NFS-ROD SLICK BFC25PH 25MM CENTRE PILLAR BLK",
+     "category": "Center Pillar"
+    },
+    {
+     "sku": "2080100989236",
+     "name": "+CURTAIN ACCS SLICK JD-D01 1/2FT. CENTER POST DOUBLE CHROME 2s",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989243",
+     "name": "+CURTAIN ACCS SLICK JD-D02 1/2FT. END POST DOUBLE CHROME 2s",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989212",
+     "name": "+CURTAIN ACCS SLICK JD-D03 3/4FT. CENTER POST DOUBLE CHROME 2s",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989366",
+     "name": "+CURTAIN ACCS SLICK JD-D04 3/4FT. END POST DOUBLE CHROME 2s",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989229",
+     "name": "+CURTAIN ACCS SLICK JD-D05 1FT. CENTER POST DOUBLE CHROME 2s",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989380",
+     "name": "+CURTAIN ACCS SLICK JD-D06 1FT. END POST DOUBLE CHROME 2s",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989199",
+     "name": "+CURTAIN ACCS SLICK JD-B001 13X53MM (1/2IN.) 22G CENTER POST CHROME",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989182",
+     "name": "+CURTAIN ACCS SLICK JD-B01 13X53MM (1/2IN.) 30G END POST CHROME",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989403",
+     "name": "+CURTAIN ACCS SLICK JD-B04 19X70MM (3/4IN.) 41G CENTER POST CHROME",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989458",
+     "name": "+CURTAIN ACCS SLICK JD-B05 19X70MM (3/4IN.) 44G END POST CHROME",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989434",
+     "name": "+CURTAIN ACCS SLICK JD-B08 25X86MM (1IN.) 71G CENTER POST CHROME",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989205",
+     "name": "+CURTAIN ACCS SLICK JD-B09 25X86MM (1IN.) 77G END POST CHROME",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990683",
+     "name": "+NFS- ROUND TUBE ACCS. WFC19 19MM CENTRE PILLAR POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990690",
+     "name": "+NFS- ROUND TUBE ACCS. WFC25 25MM CENTRE PILLAR POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990706",
+     "name": "+NFS- ROUND TUBE ACCS. WFE19 19MM PILLAR ENDS POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990713",
+     "name": "+NFS- ROUND TUBE ACCS. WFE25 25MM PILLAR ENDS POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990720",
+     "name": "+NFS- ROUND TUBE ACCS. WFF019 19MM OVAL FLANGES POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990737",
+     "name": "+NFS- ROUND TUBE ACCS. WFF025 25MM OVAL FLANGES POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990744",
+     "name": "+NFS- ROUND TUBE ACCS. WFF19 19MM ROUND FLANGES POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990751",
+     "name": "+NFS- ROUND TUBE ACCS. WFF25 25MM ROUND FLANGES POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990768",
+     "name": "+NFS- ROUND TUBE WR19180 19MMX1800MM POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990775",
+     "name": "+NFS- ROUND TUBE WR19360 19MMX3600MM POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990782",
+     "name": "+NFS- ROUND TUBE WR25180 25MMX1800MM POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100990799",
+     "name": "+NFS- ROUND TUBE WR25360 25MMX3600MM POWDER COATED WHITE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989502",
+     "name": "+NFS-TUBE STAINLESS SLICK SSG720 12.7X0.5X3100M SS201 SQUARE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989496",
+     "name": "+NFS-TUBE STAINLESS SLICK SSG720 19X0.5X3100M SS201 SQUARE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080100989519",
+     "name": "+NFS-TUBE STAINLESS SLICK SSG720 25X0.5X3100M SS201 SQUARE",
+     "category": "Old Phased Out"
+    },
+    {
+     "sku": "2080101153230",
+     "name": "CASTER SWIVEL HAUSMANN 24025NY FC NYLON 2.5CM",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153247",
+     "name": "CASTER SWIVEL HAUSMANN 24030NY FC NYLON 1.25IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153254",
+     "name": "CASTER SWIVEL HAUSMANN 24040NY FC NYLON 1.5IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153261",
+     "name": "CASTER SWIVEL HAUSMANN 24050NY FC NYLON 2IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153278",
+     "name": "CASTER SWIVEL HAUSMANN 24065NY FC NYLON 2.5IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153285",
+     "name": "CASTER SWIVEL HAUSMANN 24075NY FC NYLON 3IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153292",
+     "name": "CASTER FIXED HAUSMANN 24030NYF FC NYLON 1.25IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153308",
+     "name": "CASTER FIXED HAUSMANN 24040NYF FC NYLON 1.5IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153315",
+     "name": "CASTER FIXED HAUSMANN 24050NYF FC NYLON 2IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153322",
+     "name": "CASTER FIXED HAUSMANN 24065NYF FC NYLON 2.5IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101154855",
+     "name": "CASTER FIXED HAUSMANN 24075NYF FC NYLON 3IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153339",
+     "name": "CASTER SWIVEL HAUSMANN 24040NYB FC NYLON WITH BRAKE 1.5IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153346",
+     "name": "CASTER SWIVEL HAUSMANN 24050NYB FC NYLON WITH BRAKE 2IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153353",
+     "name": "CASTER SWIVEL HAUSMANN 24065NYB FC NYLON WITH BRAKE 2.5IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153360",
+     "name": "CASTER SWIVEL HAUSMANN 24075NYB FC NYLON WITH BRAKE 3IN.",
+     "category": "Nylon"
+    },
+    {
+     "sku": "2080101153377",
+     "name": "CASTER SWIVEL HAUSMANN 24040 FC RUBBER 1.5IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101153384",
+     "name": "CASTER SWIVEL HAUSMANN 24050 FC RUBBER 2IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101153391",
+     "name": "CASTER SWIVEL HAUSMANN 24065 FC RUBBER 2.5IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101153414",
+     "name": "CASTER SWIVEL HAUSMANN 24075 FC RUBBER 3IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101153421",
+     "name": "CASTER FIXED HAUSMANN 24050F FC RUBBER 2IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101154817",
+     "name": "CASTER FIXED HAUSMANN 24065F FC RUBBER 2.5IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101153438",
+     "name": "CASTER FIXED HAUSMANN 24075F FC RUBBER 3IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101154893",
+     "name": "CASTER SWIVEL HAUSMANN 24040B FC RUBBER WITH BRAKE 1.5IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101154824",
+     "name": "CASTER SWIVEL HAUSMANN 24050B FC RUBBER WITH BRAKE 2IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101154831",
+     "name": "CASTER SWIVEL HAUSMANN 24065B FC RUBBER WITH BRAKE 2.5IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101154848",
+     "name": "CASTER SWIVEL HAUSMANN 24075B FC RUBBER WITH BRAKE 3IN.",
+     "category": "Rubber"
+    },
+    {
+     "sku": "2080101153445",
+     "name": "CASTER SWIVEL HAUSMANN 11100 FC INDUSTRIAL RUBBER 4IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153452",
+     "name": "CASTER SWIVEL HAUSMANN 11125 FC INDUSTRIAL RUBBER 5IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153469",
+     "name": "CASTER SWIVEL HAUSMANN 11160 FC INDUSTRIAL RUBBER 6IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153476",
+     "name": "CASTER FIXED HAUSMANN 11100F FC INDUSTRIAL RUBBER 4IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153483",
+     "name": "CASTER FIXED HAUSMANN 11125F FC INDUSTRIAL RUBBER 5IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101154909",
+     "name": "CASTER FIXED HAUSMANN 11160F FC INDUSTRIAL RUBBER 6IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153490",
+     "name": "CASTER SWIVEL HAUSMANN 11100B FC INDUSTRIAL RUBBER WITH BRAKE 4IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153506",
+     "name": "CASTER SWIVEL HAUSMANN 11125B FC INDUSTRIAL RUBBER WITH BRAKE 5IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153513",
+     "name": "CASTER SWIVEL HAUSMANN 11160B FC INDUSTRIAL RUBBER WITH BRAKE 6IN.",
+     "category": "Industrial Rubber"
+    },
+    {
+     "sku": "2080101153544",
+     "name": "CASTER SWIVEL HAUSMANN 19050C FC CAST IRON 2IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101154961",
+     "name": "CASTER SWIVEL HAUSMANN 19065C FC CAST IRON 2.5IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153551",
+     "name": "CASTER SWIVEL HAUSMANN 19075C FC CAST IRON 3IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153568",
+     "name": "CASTER FIXED HAUSMANN 19050CF FC CAST IRON 2IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153575",
+     "name": "CASTER FIXED HAUSMANN 19065CF FC CAST IRON 2.5IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153582",
+     "name": "CASTER FIXED HAUSMANN 19075CF FC CAST IRON 3IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153599",
+     "name": "CASTER SWIVEL HAUSMANN 19050CB FC CAST IRON WITH BRAKE 2IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153605",
+     "name": "CASTER SWIVEL HAUSMANN 19065CB FC CAST IRON WITH BRAKE 2.5IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101153612",
+     "name": "CASTER SWIVEL HAUSMANN 19075CB FC CAST IRON WITH BRAKE 3IN.",
+     "category": "Cast Iron"
+    },
+    {
+     "sku": "2080101154978",
+     "name": "CASTER SWIVEL HAUSMANN 24030J FC TPR WITH SINGLE BALL BEARING 1.25IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101154985",
+     "name": "CASTER SWIVEL HAUSMANN 24040J FC TPR WITH SINGLE BALL BEARING 1.5IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153643",
+     "name": "CASTER SWIVEL HAUSMANN 24050J FC TPR WITH SINGLE BALL BEARING 2IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153650",
+     "name": "CASTER FIXED HAUSMANN 24030JF FC TPR WITH SINGLE BALL BEARING 1.25IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153667",
+     "name": "CASTER FIXED HAUSMANN 24040JF FC TPR WITH SINGLE BALL BEARING 1.5IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101154992",
+     "name": "CASTER FIXED HAUSMANN 24050JF FC TPR WITH SINGLE BALL BEARING 2IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153674",
+     "name": "CASTER SWIVEL HAUSMANN 24030JB FC TPR SINGLE BALL BEARING WITH BRAKE 1.25IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101155005",
+     "name": "CASTER SWIVEL HAUSMANN 24040JB FC TPR SINGLE BALL BEARING WITH BRAKE 1.5IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153681",
+     "name": "CASTER SWIVEL HAUSMANN 24050JB FC TPR SINGLE BALL BEARING WITH BRAKE 2IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153520",
+     "name": "CASTER SWIVEL HAUSMANN BPD FC TPR BALL 1.5IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101154947",
+     "name": "CASTER SWIVEL HAUSMANN BPD FC TPR BALL 2IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153537",
+     "name": "CASTER SWIVEL HAUSMANN BTD FC TPR BALL 1.5IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101154954",
+     "name": "CASTER SWIVEL HAUSMANN BTD FC TPR BALL 2IN.",
+     "category": "TPR / Ball Bearing"
+    },
+    {
+     "sku": "2080101153698",
+     "name": "WHEEL SWIVEL HAUSMANN TWP-40 FC TWIN PLATE TYPE NYLON 1.5IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101154862",
+     "name": "WHEEL SWIVEL HAUSMANN TWP-50 FC TWIN PLATE TYPE NYLON 2IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101153728",
+     "name": "WHEEL SWIVEL HAUSMANN TWPB-40 FC TWIN PLATE TYPE NYLON WITH BRAKE 1.5IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101153735",
+     "name": "WHEEL SWIVEL HAUSMANN TWPB-50 FC TWIN PLATE TYPE NYLON WITH BRAKE 2IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101153704",
+     "name": "WHEEL SWIVEL HAUSMANN TWT-40 FC TWIN SCREW TYPE NYLON 1.5IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101154879",
+     "name": "WHEEL SWIVEL HAUSMANN TWT-50 FC TWIN SCREW TYPE NYLON 2IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101154916",
+     "name": "WHEEL SWIVEL HAUSMANN TWTB-40 FC TWIN SCREW TYPE NYLON WITH BRAKE 1.5IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101154923",
+     "name": "WHEEL SWIVEL HAUSMANN TWTB-50 FC TWIN SCREW TYPE NYLON WITH BRAKE 2IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101153711",
+     "name": "WHEEL SWIVEL HAUSMANN TWG-40 FC PIN TYPE WHEEL NYLON 1.5IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101154886",
+     "name": "WHEEL SWIVEL HAUSMANN TWG-50 FC PIN TYPE WHEEL NYLON 2IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101153742",
+     "name": "WHEEL SWIVEL HAUSMANN FC PIN TYPE WHEEL NYLON WITH BRAKE TWGB-40 1.5IN.",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101154930",
+     "name": "WHEEL SWIVEL HAUSMANN FC PIN TYPE WHEEL NYLON WITH BRAKE 2IN. TWGB-50",
+     "category": "Twin Wheel"
+    },
+    {
+     "sku": "2080101153629",
+     "name": "CASTER FIXED HAUSMANN 60260F FC PNEUMATIC 10IN.",
+     "category": "Pneumatic"
+    },
+    {
+     "sku": "2080101153636",
+     "name": "CASTER FIXED HAUSMANN 60300F FC PNEUMATIC 12IN.",
+     "category": "Pneumatic"
+    },
+    {
+     "sku": "2080101153759",
+     "name": "NFS CASTER SWIVEL HAUSMANN CHF1020 31200 SCAFFOLDING RUBBER WITH BRAKE 8IN.",
+     "category": "Scaffolding"
+    }
+   ]
+  }
+ ]
+}

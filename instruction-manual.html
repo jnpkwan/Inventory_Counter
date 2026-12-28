@@ -172,6 +172,8 @@
   .container { max-width: 680px; margin: 0 auto; padding: 0 16px 64px; }
 
   /* SECTION */
+  /* Incoming Orders is hidden in the app for now. Delete this rule when it returns. */
+  .orders-off { display: none !important; }
   .guide-section { margin-top: 48px; }
   .section-header {
     display: flex;
@@ -541,7 +543,7 @@
   <div class="hero-badge">📋 User Guide · Taglish Edition</div>
   <div class="hero-icon"></div>
   <h1>AcaciaHBC<br>Inventory App</h1>
-  <p>Dalawa ang trabaho ng app na ito — <strong>Incoming Orders</strong> at <strong>Cycle Count</strong>. Nandito ang parehong gabay.</p>
+  <p>Dito ka magbibilang ng stock sa shelf at magpapadala ng Excel report. Nandito ang buong gabay.</p>
 </div>
 
 <!-- TABLE OF CONTENTS -->
@@ -552,13 +554,14 @@
     <li><a href="#install">📲 I-install</a></li>
     <li><a href="#login">🔑 Log In</a></li>
     <li><a href="#hub">🏠 Home</a></li>
-    <li><a href="#orders">🚚 A · Incoming Orders</a></li>
-    <li><a href="#count">📦 B1 · Count</a></li>
-    <li><a href="#damages">⚠️ B2 · Damages</a></li>
-    <li><a href="#review">✅ B3 · Review &amp; Export</a></li>
+    <li class="orders-off"><a href="#orders">🚚 A · Incoming Orders</a></li>
+    <li><a href="#batch">🗂 Pumili ng Batch</a></li>
+    <li><a href="#count">📦 1 · Count</a></li>
+    <li><a href="#damages">⚠️ 2 · Damages</a></li>
+    <li><a href="#review">✅ 3 · Review &amp; Export</a></li>
     <li><a href="#tips">💡 Tips</a></li>
     <li><a href="#quickref">📌 Quick Reference</a></li>
-    <li><a href="#forsc">👥 Para sa SC at IA</a></li>
+    <li class="orders-off"><a href="#forsc">👥 Para sa SC at IA</a></li>
   </ul>
 </div>
 
@@ -576,12 +579,10 @@
 
   <div class="card">
     <p style="font-size:14px;color:var(--text2);margin-bottom:16px;">
-      Ang <span class="hl">AcaciaHBC Inventory App</span> ay may <strong>dalawang magkahiwalay na trabaho</strong>.
-      Pagkatapos mong mag-log in, ikaw ang pipili kung alin sa dalawa ang gagawin mo ngayon.
-      <strong>Walang kinalaman ang isa sa isa.</strong>
+      Ang <span class="hl">AcaciaHBC Inventory App</span> ang gagamitin mo sa pagbibilang ng stock sa tindahan. Pumili ng batch, bilangin ang bawat produkto, tapos i-export ang Excel file.
     </p>
 
-    <div class="pick-mock amber">
+    <div class="pick-mock amber orders-off">
       <div class="pick-ico">🚚</div>
       <div>
         <div class="pick-kick">Incoming orders</div>
@@ -595,11 +596,11 @@
       <div>
         <div class="pick-kick">Cycle count</div>
         <div class="pick-head">Bilangin ang stock sa shelf</div>
-        <div class="pick-sub">Count → Damages → Review &amp; Export</div>
+        <div class="pick-sub">Batch → Count → Damages → Review &amp; Export</div>
       </div>
     </div>
 
-    <div class="callout info" style="margin-top:14px;">
+    <div class="callout info orders-off" style="margin-top:14px;">
       <div class="callout-icon">ℹ️</div>
       <div class="callout-body">
         <div class="callout-title">Hiwalay ang dalawa</div>
@@ -621,7 +622,7 @@
     <div class="callout-icon">📶</div>
     <div class="callout-body">
       <div class="callout-title">Internet — kailangan sa simula at sa pagpapadala lang!</div>
-      <strong>Sa simula:</strong> Kailangan ng internet nang buksan mo ang app para ma-download ang listahan ng mga produkto, stores, delivery list, at system count data. Kapag na-load na ito, <strong>pwede ka nang magtrabaho kahit walang signal</strong> — offline na ang lahat ng counting at encoding.<br><br>
+      <strong>Sa simula:</strong> Kailangan ng internet nang buksan mo ang app para ma-download ang listahan ng mga produkto, at stores. Kapag na-load na ito, <strong>pwede ka nang magtrabaho kahit walang signal</strong> — offline na ang lahat ng counting at encoding.<br><br>
       <strong>Sa pagpapadala:</strong> Kailangan ulit ng internet kapag ise-share mo ang file via Messenger o ibang app.
     </div>
   </div>
@@ -727,7 +728,7 @@
     <div class="section-num">🔑</div>
     <div class="section-title-wrap">
       <div class="section-title">Log In — Pangalan at Code</div>
-      <div class="section-sub">Ito ang unang makikita mo tuwing bubuksan mo ang app</div>
+      <div class="section-sub">Isang beses kada araw</div>
     </div>
   </div>
 
@@ -743,14 +744,14 @@
       <div class="step-bubble">2</div>
       <div class="step-body">
         <div class="step-label">Ilagay ang iyong access code</div>
-        <div class="step-desc">Ang code na binigay sa iyo ng supervisor mo. Ganito ang hitsura: <span class="hl-blue">AAA-1111</span>. Kung mali, sasabihin sa iyo agad.</div>
+        <div class="step-desc">Ang code na binigay sa iyo ng Sales Coordinator mo. Ganito ang hitsura: <span class="hl-blue">AHBC-1234</span>. Kung mali, sasabihin sa iyo agad. Nakalimutan? I-tap ang <span class="hl">Forgot your code?</span> para makita kung kanino magtatanong.</div>
       </div>
     </div>
     <div class="step-item">
       <div class="step-bubble">3</div>
       <div class="step-body">
         <div class="step-label">Tapos na — dadalhin ka sa Home</div>
-        <div class="step-desc">Hindi ka na mag-lo-log in ulit sa susunod. Nakatago na sa phone mo ang session.</div>
+        <div class="step-desc">Isang beses kada araw ang log in. Pagdating ng hatinggabi, hihingin ulit ang pangalan at code mo. Hindi nabubura ang mga nabilang mo.</div>
       </div>
     </div>
   </div>
@@ -759,7 +760,7 @@
     <div class="callout-icon">🏬</div>
     <div class="callout-body">
       <div class="callout-title">Nakatali sa code mo ang tindahan</div>
-      Ang code mo ang nagsasabi kung <strong>aling tindahan</strong> ang hawak mo. Hindi mo makikita ang delivery o count ng ibang store —
+      Ang code mo ang nagsasabi kung <strong>aling tindahan</strong> ang hawak mo. Hindi mo makikita ang ibang store —
       at hindi mo rin ito mababago. Kung may hawak kang <strong>higit sa isang tindahan</strong>, nakalagay na rin iyon sa code mo,
       at makakapili ka sa kanila sa Home page.
     </div>
@@ -811,8 +812,8 @@
     <div class="step-item">
       <div class="step-bubble">3</div>
       <div class="step-body">
-        <div class="step-label">Ang dalawang pagpipilian</div>
-        <div class="step-desc">Incoming Orders o Cycle Count. I-tap kung alin ang gagawin mo ngayon.</div>
+        <div class="step-label">Ang Cycle count</div>
+        <div class="step-desc">I-tap ito para pumili ng batch at magsimulang magbilang.</div>
       </div>
     </div>
 
@@ -821,7 +822,7 @@
       <div class="ui-field">Juan dela Cruz</div>
       <div class="ui-field">DAHICAN ▾</div>
       <div class="ui-field">17 Sep 2026, 15:03</div>
-      <div class="pick-mock amber" style="margin-top:12px;">
+      <div class="pick-mock amber orders-off" style="margin-top:12px;">
         <div class="pick-ico">🚚</div>
         <div>
           <div class="pick-kick">Incoming orders</div>
@@ -834,7 +835,7 @@
         <div>
           <div class="pick-kick">Cycle count</div>
           <div class="pick-head">Count stock on shelf</div>
-          <div class="pick-sub">September 2026 · 253 SKUs loaded</div>
+          <div class="pick-sub">September 2026 · 3 batches to choose from</div>
         </div>
       </div>
     </div>
@@ -843,10 +844,10 @@
   <div class="callout danger">
     <div class="callout-icon">🏬</div>
     <div class="callout-body">
-      <div class="callout-title">Kapag pinalitan mo ang tindahan, <u>parehong</u> lilipat</div>
-      Susunod ang <strong>Incoming Orders</strong> at ang <strong>Cycle Count</strong> sa piniling tindahan — iisa lang ang store sa buong app.
+      <div class="callout-title">Siguraduhing tama ang tindahan</div>
+      Ang store na nakalagay sa Home ang lalabas sa Excel file mo.
       Magtatanong muna ito bago palitan.<br><br>
-      <strong>Hindi mabubura ang nabilang mo na</strong> — pero mapupunta ito sa <em>bagong</em> tindahan. Kaya siguraduhing tama ang store bago ka magsimulang mag-count.
+      <strong>Hindi mabubura ang nabilang mo na</strong> — pero mapupunta ito sa <em>bagong</em> tindahan. Kaya siguraduhing tama ang store bago ka magsimulang mag-count. Kung mag-e-export ka ng count na sinimulan sa ibang store, magtatanong muna ang app.
     </div>
   </div>
 
@@ -854,7 +855,7 @@
     <div class="callout-icon">🏠</div>
     <div class="callout-body">
       <div class="callout-title">Palaging may Home tab sa ibaba</div>
-      Nasaan ka man sa app, ang <strong>🏠 Home</strong> ang unang tab sa ibaba. Ito ang balikan mo para lumipat sa kabilang trabaho.
+      Nasaan ka man sa app, ang <strong>🏠 Home</strong> ang unang tab sa ibaba. Ito ang balikan mo para magpalit ng batch o tindahan.
     </div>
   </div>
 
@@ -862,13 +863,14 @@
     <div class="callout-icon">🔄</div>
     <div class="callout-body">
       <div class="callout-title">Nagbabago ang mga tab sa ibaba</div>
-      Sa <strong>Incoming Orders</strong>: 🏠 Home · 🚚 Incoming Orders.<br>
-      Sa <strong>Cycle Count</strong>: 🏠 Home · 1 Count · 2 Damages · 3 Review.<br>
+      <span class="orders-off">Sa <strong>Incoming Orders</strong>: 🏠 Home · 🚚 Incoming Orders.<br></span>
+      Sa <strong>Cycle Count</strong>: 🏠 Home · 1 Count · 2 Damages · 3 Review (lalabas pagkapili mo ng batch).<br>
       Normal ito — ipinapakita lang ng app ang kailangan mo sa ginagawa mo ngayon.
     </div>
   </div>
 </div>
 
+<div class="orders-off">
 <div class="aud-break" style="margin:48px 0 0;background:var(--gradient);background-image:var(--gradient);">
   <div class="ab-eyebrow" style="color:rgba(255,255,255,0.75);">Part A</div>
   <div class="ab-title">Incoming Orders</div>
@@ -890,7 +892,7 @@
       <div class="step-bubble">1</div>
       <div class="step-body">
         <div class="step-label">Buksan ang Incoming Orders</div>
-        <div class="step-desc">Sa <span class="hl-blue">🏠 Home</span>, i-tap ang <strong>kahel na card</strong> na nagsasabi kung ilang order ang dapat i-check. Kung walang paparating, <span class="hl">Nothing on the way</span> ang nakalagay at hindi ito matatap.</div>
+        <div class="step-desc">Sa <span class="hl-blue">🏠 Home</span>, i-tap ang <strong>kahel na card</strong> na nagsasabi kung ilang order ang dapat i-check. Kung walang iche-check, <span class="hl">Nothing to check</span> ang nakalagay at hindi ito matatap.</div>
       </div>
     </div>
     <div class="step-item">
@@ -911,7 +913,7 @@
       <div class="step-bubble">4</div>
       <div class="step-body">
         <div class="step-label">Ipadala</div>
-        <div class="step-desc">Kapag kumpleto lahat ng linya, magiging berde ang export button. Bubukas ang share sheet — parehong paraan sa cycle count. <strong>Mag-message sa IA pagkatapos</strong> — walang ini-notify ang app.</div>
+        <div class="step-desc">Kapag kumpleto lahat ng linya, mapipindot mo na ang <span class="hl">Send Order Check Report</span>. Bubukas ang share sheet — parehong paraan sa cycle count. <strong>Mag-message sa IA pagkatapos</strong> — walang ini-notify ang app.</div>
       </div>
     </div>
   </div>
@@ -944,10 +946,11 @@
       <table class="free">
         <thead><tr><th>Kung…</th><th>Gawin</th></tr></thead>
         <tbody>
-          <tr><td>May dumating na wala sa CDF</td><td>Gamitin ang <strong>Add an item not on the CDF</strong>. Ikaw ang magta-type ng code at description.</td></tr>
+          <tr class="orders-off"><td>May dumating na wala sa CDF</td><td>Gamitin ang <strong>Add an item not on the CDF</strong>. Ikaw ang magta-type ng code at description.</td></tr>
           <tr><td>Kakaiba ang numero</td><td>Maglagay ng note. Mas malaki ang halaga ng <em>"5 pcs bent, box crushed"</em> kaysa hubad na 5.</td></tr>
           <tr><td>May nalaktawan ka</td><td>Pindutin ang <strong>Next unchecked</strong> — dadalhin ka nito sa unang linyang walang laman.</td></tr>
-          <tr><td>Hindi mapindot ang export</td><td>May linyang walang laman pa. Hindi bug ito.</td></tr>
+          <tr><td>Hindi mapindot ang Send Order Check Report</td><td>May linyang walang laman pa. Hindi bug ito.</td></tr>
+          <tr><td>"This delivery list is … days old"</td><td>Luma na ang listahan at baka may kulang na delivery. Magtanong sa Sales Coordinator mo.</td></tr>
           <tr><td>Pulang banner</td><td>Hindi ma-load ang listahan — kadalasan walang signal. <strong>Hindi ito ibig sabihing walang delivery.</strong> Maghanap ng signal, buksan muli.</td></tr>
         </tbody>
       </table>
@@ -1002,16 +1005,80 @@
   <div class="callout warn">
     <div class="callout-icon">📅</div>
     <div class="callout-body">
-      <div class="callout-title">20 araw ang tanda ng app</div>
-      Nakatago ang mga na-check mo nang <strong>20 araw</strong>. Kaya kung may tanong ang IA tungkol sa isang delivery noong isang linggo, mabubuksan mo pa ito at maipapakita.
+      <div class="callout-title">Mababalikan mo ang na-check mo na</div>
+      Hangga't nasa listahan ang CDF, nandoon ang mga numerong inilagay mo. Kung may tanong ang IA, buksan mo lang ulit at ipakita.
     </div>
   </div>
 </div>
+</div>
 
 <div class="aud-break" style="margin:48px 0 0;background:var(--gradient);background-image:var(--gradient);">
-  <div class="ab-eyebrow" style="color:rgba(255,255,255,0.75);">Part B</div>
+  <div class="ab-eyebrow orders-off" style="color:rgba(255,255,255,0.75);">Part B</div>
   <div class="ab-title">Cycle Count</div>
-  <div class="ab-sub" style="color:rgba(255,255,255,0.85);">Ang buwanang bilangan ng stock sa shelf. Tatlong tab: Count → Damages → Review.</div>
+  <div class="ab-sub" style="color:rgba(255,255,255,0.85);">Ang bilangan ng stock sa shelf. Pumili ng batch, tapos: Count → Damages → Review.</div>
+</div>
+
+<!-- ═══════════ B · BATCH ═══════════ -->
+<div class="guide-section" id="batch">
+  <div class="section-header">
+    <div class="section-num green">🗂</div>
+    <div class="section-title-wrap">
+      <div class="section-title">Pumili ng batch</div>
+      <div class="section-sub">Home → Cycle count → Choose a batch</div>
+    </div>
+  </div>
+
+  <div class="card">
+    <div class="step-item">
+      <div class="step-bubble">1</div>
+      <div class="step-body">
+        <div class="step-label">I-tap ang Cycle count sa Home</div>
+        <div class="step-desc">Lalabas ang <span class="hl">Choose a batch</span> at ang lahat ng batch na pwedeng bilangin.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-bubble">2</div>
+      <div class="step-body">
+        <div class="step-label">Piliin ang batch na ipinabibilang sa iyo</div>
+        <div class="step-desc">Hindi sigurado kung alin? <strong>Magtanong muna sa Sales Coordinator mo</strong> bago magsimula.</div>
+      </div>
+    </div>
+    <div class="step-item">
+      <div class="step-bubble">3</div>
+      <div class="step-body">
+        <div class="step-label">Magbilang</div>
+        <div class="step-desc">Nakasulat sa itaas kung aling batch ang bukas. Para lumipat, i-tap ang <span class="hl-blue">Change</span>.</div>
+      </div>
+    </div>
+
+    <div class="t-wrap">
+      <table class="free">
+        <thead><tr><th>Nakasulat</th><th>Ibig sabihin</th></tr></thead>
+        <tbody>
+          <tr><td>Not started</td><td>Wala ka pang nabibilang dito</td></tr>
+          <tr><td>In progress</td><td>May nabilang ka na, hindi pa tapos</td></tr>
+          <tr><td>Ready to export</td><td>Kumpleto na, hindi pa nae-export</td></tr>
+          <tr><td>Exported</td><td>Na-export mo na, kasama ang petsa</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </div>
+
+  <div class="callout tip">
+    <div class="callout-icon">💾</div>
+    <div class="callout-body">
+      <div class="callout-title">Hiwalay ang bilang ng bawat batch</div>
+      Pwede kang lumipat ng batch kahit hindi pa tapos ang isa. Nakasave ang bawat isa, at <strong>hiwalay din ang Excel file</strong> kada batch.
+    </div>
+  </div>
+
+  <div class="callout warn">
+    <div class="callout-icon">🔁</div>
+    <div class="callout-body">
+      <div class="callout-title">Bibilangin ulit ang batch na na-export na?</div>
+      Magtatanong ang app. Piliin ang <strong>Start a new count</strong> para magsimula sa simula, o <strong>Open the exported count</strong> kung titingnan o itatama mo lang ang naipadala mo.
+    </div>
+  </div>
 </div>
 
 <div class="guide-section">
@@ -1023,7 +1090,7 @@
       <div class="nav-mock-tab"><span class="ni">⚠️</span>2 · Damages</div>
       <div class="nav-mock-tab"><span class="ni">✅</span>3 · Review</div>
     </div>
-    <div style="font-size:14px;color:var(--text2);">Sundan mo ang order — 1, 2, 3. Ang <strong>🏠 Home</strong> ang balikan mo kung lilipat ka sa Incoming Orders.</div>
+    <div style="font-size:14px;color:var(--text2);">Sundan mo ang order — 1, 2, 3. Ang <strong>🏠 Home</strong> ang balikan mo para magpalit ng batch o tindahan.</div>
   </div>
 </div>
 <div class="guide-section" id="count">
@@ -1069,8 +1136,8 @@
       <div class="callout warn">
         <div class="callout-icon">❌</div>
         <div class="callout-body">
-          <div class="callout-title">Kung lalabas ang "SKU Not Found"</div>
-          Ibig sabihin, ang na-scan na barcode ay hindi nasa listahan ng produkto. Subukang i-scan ulit, o gamitin ang manual na search. Kung lagi itong hindi mahanap, i-report sa iyong supervisor.
+          <div class="callout-title">Kung hindi makita ang na-scan</div>
+          <strong>"This item is in Batch 2, not Batch 1"</strong> — nasa ibang batch ang produkto. Huwag itong isama sa binibilang mo ngayon.<br><br><strong>"SKU not found"</strong> — wala ito sa kahit anong batch. Subukang i-scan ulit, o gamitin ang manual na search. Kung lagi itong hindi mahanap, i-report sa iyong supervisor.
         </div>
       </div>
     </div>
@@ -1151,8 +1218,8 @@
       <div class="step-item">
         <div class="step-bubble">✏️</div>
         <div class="step-body">
-          <div class="step-label">Nagkamali sa count? I-delete muna, tapos idagdag ulit</div>
-          <div class="step-desc">Hindi pwedeng direktang baguhin ang count ng isang item na naidagdag na. Kung may mali ka, i-tap ang <span class="hl-red">✕</span> button para i-delete ang item, tapos hanapin ulit at idagdag ng tamang bilang.</div>
+          <div class="step-label">Nagkamali sa count? Hanapin ulit at palitan</div>
+          <div class="step-desc">Hanapin o i-scan ulit ang item, ilagay ang tamang bilang, at i-tap ang <span class="hl">Update Count</span>. Para tanggalin nang tuluyan, i-tap ang <span class="hl-red">✕</span>.</div>
         </div>
       </div>
     </div>
@@ -1185,7 +1252,7 @@
       <div class="callout-icon">🔴</div>
       <div class="callout-body">
         <div class="callout-title">Mag-ingat sa "Clear All Data"!</div>
-        May pulang button sa ibaba na <span class="hl-red">🗑 Clear All Data</span>. Huwag itong i-tap maliban kung <strong>talagang</strong> gusto mong burahin ang lahat ng nai-count mo. Hindi ito marecover!
+        May pulang button sa ibaba na <span class="hl-red">🗑 Clear All Data</span>. Huwag itong i-tap maliban kung <strong>talagang</strong> gusto mong burahin ang lahat ng nai-count mo sa batch na bukas. Hindi ito marecover!
       </div>
     </div>
   </div>
@@ -1288,7 +1355,7 @@
         <div class="step-bubble">2</div>
         <div class="step-body">
           <div class="step-label">Tingnan ang detalye mo</div>
-          <div class="step-desc">I-check kung tama ang iyong pangalan, store, at count period. Kung may mali — bumalik sa 🏠 Home at baguhin ang tindahan doon.</div>
+          <div class="step-desc">I-check kung tama ang batch, pangalan, store, at count period. Kung may mali — bumalik sa 🏠 Home at baguhin ang tindahan doon.</div>
         </div>
       </div>
       <div class="step-item">
@@ -1327,7 +1394,7 @@
         <div class="step-bubble">3</div>
         <div class="step-body">
           <div class="step-label">Na-download na ang file! ✅</div>
-          <div class="step-desc">Awtomatikong dina-download ang Excel file sa iyong phone. Ang pangalan nito ay katulad nito: <em>IC_SM Mall of Asia_28Mar2026_1045.xlsx</em></div>
+          <div class="step-desc">Awtomatikong dina-download ang Excel file sa iyong phone. Ang pangalan nito ay katulad nito: <em>IC_DAHICAN_28Mar2027_1045_Batch 1.xlsx</em></div>
         </div>
       </div>
     </div>
@@ -1374,7 +1441,7 @@
       <div class="callout-icon">📶</div>
       <div class="callout-body">
         <div class="callout-title">I-connect sa internet MUNA bago pumasok sa tindahan!</div>
-        Bago ka pumunta sa store, buksan ang app habang may internet ka pa. Kailangan nito ng koneksyon sa simula para ma-download ang mga produkto, listahan ng stores, at system count. Kapag na-load na — offline ka na pwedeng mag-count nang walang signal. Huwag kalimutang mag-connect ulit kapag magse-share na ng file.
+        Bago ka pumunta sa store, buksan ang app habang may internet ka pa. Kailangan nito ng koneksyon sa simula para ma-download ang mga produkto, at listahan ng stores. Kapag na-load na — offline ka na pwedeng mag-count nang walang signal. Huwag kalimutang mag-connect ulit kapag magse-share na ng file.
       </div>
     </div>
 
@@ -1397,8 +1464,8 @@
     <div class="callout warn">
       <div class="callout-icon">📅</div>
       <div class="callout-body">
-        <div class="callout-title">20 araw lang ang buhay ng data!</div>
-        Awtomatikong nababura ang data pagkalipas ng <strong>20 araw</strong> mula noong huli kang nag-export. Kaya siguraduhing nai-export mo na ang file bago lumipas ang 20 araw!
+        <div class="callout-title">20 araw pagkatapos ng export, buburahin ang bilang</div>
+        Kusang nabubura ang bilang ng isang batch <strong>20 araw</strong> pagkatapos mo itong i-export, para malinis ang susunod. <strong>Hindi nabubura ang hindi pa nae-export.</strong>
       </div>
     </div>
 
@@ -1406,7 +1473,7 @@
       <div class="callout-icon">🚫</div>
       <div class="callout-body">
         <div class="callout-title">Huwag i-tap ang "Clear All Data" nang walang dahilan!</div>
-        Ang pula na <strong>🗑 Clear All Data</strong> button ay permanenteng nagbubura ng lahat ng iyong nai-count. Walang undo. I-tap lang ito kung talaga kang nagsisimula ng bagong count at sigurado kang tapos na ang dati.
+        Ang pula na <strong>🗑 Clear All Data</strong> button ay permanenteng nagbubura ng lahat ng nai-count mo sa batch na bukas. Walang undo. I-tap lang ito kung talaga kang nagsisimula ng bagong count at sigurado kang tapos na ang dati.
       </div>
     </div>
 
@@ -1442,13 +1509,13 @@
           <tr><td>I-install ang app</td><td>Instruction Manual → I-install → Sundan ang steps</td></tr>
           <tr><td>Mag-log in</td><td>Pangalan → Access code → Home</td></tr>
           <tr><td>Palitan ang tindahan</td><td>🏠 Home → Store dropdown → Confirm</td></tr>
-          <tr><td><strong>Mag-check ng delivery</strong></td><td>🏠 Home → kahel na card → piliin ang CDF</td></tr>
-          <tr><td>Maglagay ng linya</td><td>Received good + Damaged → basahin ang math sa ilalim</td></tr>
-          <tr><td>Walang dumating na linya</td><td>0 at 0 — huwag iwang blangko</td></tr>
-          <tr><td>May dumating na wala sa CDF</td><td>Add an item not on the CDF → code + description</td></tr>
-          <tr><td>May nalaktawan</td><td>Next unchecked</td></tr>
-          <tr><td>Ipadala ang OC report</td><td>Export → share sheet → <strong>mag-message sa IA</strong></td></tr>
-          <tr><td><strong>Magsimula ng cycle count</strong></td><td>🏠 Home → Cycle count card</td></tr>
+          <tr class="orders-off"><td><strong>Mag-check ng delivery</strong></td><td>🏠 Home → kahel na card → piliin ang CDF</td></tr>
+          <tr class="orders-off"><td>Maglagay ng linya</td><td>Received good + Damaged → basahin ang math sa ilalim</td></tr>
+          <tr class="orders-off"><td>Walang dumating na linya</td><td>0 at 0 — huwag iwang blangko</td></tr>
+          <tr class="orders-off"><td>May dumating na wala sa CDF</td><td>Add an item not on the CDF → code + description</td></tr>
+          <tr class="orders-off"><td>May nalaktawan</td><td>Next unchecked</td></tr>
+          <tr class="orders-off"><td>Ipadala ang OC report</td><td>Send Order Check Report → share sheet → <strong>mag-message sa IA</strong></td></tr>
+          <tr><td><strong>Magsimula ng cycle count</strong></td><td>🏠 Home → Cycle count card → piliin ang batch</td></tr>
           <tr><td>Mag-scan ng barcode</td><td>1 · Count → Scan Barcode → I-point sa shelf label</td></tr>
           <tr><td>Magdagdag ng SKU count</td><td>1 · Count → Search o Scan → Qty → Add to Count</td></tr>
           <tr><td>Walang stock na SKU</td><td>Hanapin pa rin → qty <strong>0</strong> → Add to Count</td></tr>
@@ -1464,6 +1531,7 @@
   <div class="closer">Bold. <b>Rooted.</b> Trusted.</div>
 </div>
 
+<div class="orders-off">
 <!-- ═══════════════ AUDIENCE BREAK ═══════════════ -->
 <div class="aud-break" id="forsc">
   <div class="ab-eyebrow">Dito na tapos ang gabay ng merchandiser</div>
@@ -1483,7 +1551,7 @@
 
   <div class="card">
     <p style="font-size:14px;color:var(--text2);margin-bottom:14px;">
-      Pangalawang function ito ng inventory app. <strong>Walang kinalaman sa buwanang count.</strong>
+      Pangalawang function ito ng inventory app. <strong>Walang kinalaman sa cycle count.</strong>
       Nakikita ng merchandiser ang mga paparating na delivery sa <strong>Home</strong> screen. Pagdating, che-check niya ito linya por linya, tapos magpapadala ng Excel report sa IA.
     </p>
     <div class="who"><span class="who-tag t-mgt">Mgt</span><span class="who-txt">Ina-upload ang delivery list. <strong>Kada linggo.</strong></span></div>
@@ -1554,6 +1622,7 @@
     <div class="qr-item"><div class="qr-dot"></div><div class="qr-txt"><strong style="color:#fff;">Nakatali sa code ang store</strong> — hindi mapapalitan ng merchandiser</div></div>
     <div class="qr-item" style="margin-bottom:0;"><div class="qr-dot"></div><div class="qr-txt"><strong style="color:#fff;">Bug report:</strong> sino · aling CDF · ano ang ginawa · ano ang nangyari</div></div>
   </div>
+</div>
 </div>
 
 </div>

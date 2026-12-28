@@ -1,6 +1,6 @@
 // Bump SW_VERSION on every deploy — changing these bytes is what tells the
 // browser a new service worker exists and forces installed PWAs to update.
-const SW_VERSION = '2026-12-16-2';
+const SW_VERSION = '2026-12-28-1';
 const CACHE_NAME = 'ahbc-inventory-' + SW_VERSION;
 
 // Precache is a convenience, not a requirement: the fetch handler is network-first
@@ -8,11 +8,10 @@ const CACHE_NAME = 'ahbc-inventory-' + SW_VERSION;
 const ASSETS = [
   './inventory-count.html',
   './instruction-manual.html',
-  './deliveries.json',
   // Sign-in needs these. Without them in the new cache, the first offline open
   // after an update could not load the user list and nobody could log in.
   './auth.json',
-  './products.json',
+  './batches.json',
   './locations.json',
   './manifest.json',
   './logo.png',
